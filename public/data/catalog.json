@@ -1,0 +1,612 @@
+{
+  "schema_version": "1.0",
+  "course": "UX/UI Dizayn (I–IV boblar)",
+  "schema_file": "schema.json",
+  "chapters": [
+    {
+      "id": "bob-1",
+      "chapter": 1,
+      "title": "I bob. UX/UI dizaynning zamonaviy konsepsiyasi",
+      "topics": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4"
+      ]
+    },
+    {
+      "id": "bob-2",
+      "chapter": 2,
+      "title": "II bob. UX tadqiqotlari va foydalanuvchi ehtiyojlarini aniqlash",
+      "topics": [
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4"
+      ]
+    },
+    {
+      "id": "bob-3",
+      "chapter": 3,
+      "title": "III bob. UI dizayn elementlari va vizual ierarxiya",
+      "topics": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4"
+      ]
+    },
+    {
+      "id": "bob-4",
+      "chapter": 4,
+      "title": "IV bob. Prototiplash va Wireframe yaratish",
+      "topics": [
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4"
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "b1-t1.1",
+      "chapter": 1,
+      "topic": "1.1",
+      "title": "UX dizaynning strategik roli va biznes maqsadlari bilan uyg‘unlashuvi",
+      "file": "tests/bob-1/1.1.json",
+      "source_md": "chapters/topics/1.1.md",
+      "variants": [
+        1,
+        2
+      ],
+      "recommended_time_min": 10,
+      "question_count": 20,
+      "variant_counts": {
+        "1": 10,
+        "2": 10
+      }
+    },
+    {
+      "id": "b1-t1.2",
+      "chapter": 1,
+      "topic": "1.2",
+      "title": "Foydalanuvchiga yo‘naltirilgan dizayn (User-Centered Design)",
+      "file": "tests/bob-1/1.2.json",
+      "source_md": "chapters/topics/1.2.md",
+      "variants": [
+        1,
+        2
+      ],
+      "recommended_time_min": 10,
+      "question_count": 20,
+      "variant_counts": {
+        "1": 10,
+        "2": 10
+      }
+    },
+    {
+      "id": "b1-t1.3",
+      "chapter": 1,
+      "topic": "1.3",
+      "title": "Interfeys dizaynida asosiy tamoyillar: foydalanishga yaroqlilik, qulaylik, oddiylik (usability, accessibility, simplicity)",
+      "file": "tests/bob-1/1.3.json",
+      "source_md": "chapters/topics/1.3.md",
+      "variants": [
+        1,
+        2
+      ],
+      "recommended_time_min": 10,
+      "question_count": 20,
+      "variant_counts": {
+        "1": 10,
+        "2": 10
+      }
+    },
+    {
+      "id": "b1-t1.4",
+      "chapter": 1,
+      "topic": "1.4",
+      "title": "Veb-ilova uchun foydalanuvchi yo‘lini (user journey) chizish",
+      "file": "tests/bob-1/1.4.json",
+      "source_md": "chapters/topics/1.4.md",
+      "variants": [
+        1,
+        2
+      ],
+      "recommended_time_min": 10,
+      "question_count": 20,
+      "variant_counts": {
+        "1": 10,
+        "2": 10
+      }
+    },
+    {
+      "id": "b2-t2.1",
+      "chapter": 2,
+      "topic": "2.1",
+      "title": "Foydalanuvchi tadqiqot usullari: intervyu, so‘rov, kuzatish",
+      "file": "tests/bob-2/2.1.json",
+      "source_md": "chapters/topics/2.1.md",
+      "variants": [
+        1,
+        2
+      ],
+      "recommended_time_min": 10,
+      "question_count": 20,
+      "variant_counts": {
+        "1": 10,
+        "2": 10
+      }
+    },
+    {
+      "id": "b2-t2.2",
+      "chapter": 2,
+      "topic": "2.2",
+      "title": "Persona va empatiya xaritasini yaratish",
+      "file": "tests/bob-2/2.2.json",
+      "source_md": "chapters/topics/2.2.md",
+      "variants": [
+        1,
+        2
+      ],
+      "recommended_time_min": 10,
+      "question_count": 20,
+      "variant_counts": {
+        "1": 10,
+        "2": 10
+      }
+    },
+    {
+      "id": "b2-t2.3",
+      "chapter": 2,
+      "topic": "2.3",
+      "title": "Foydalanuvchi tarixi va ssenariysini yozish",
+      "file": "tests/bob-2/2.3.json",
+      "source_md": "chapters/topics/2.3.md",
+      "variants": [
+        1,
+        2
+      ],
+      "recommended_time_min": 10,
+      "question_count": 20,
+      "variant_counts": {
+        "1": 10,
+        "2": 10
+      }
+    },
+    {
+      "id": "b2-t2.4",
+      "chapter": 2,
+      "topic": "2.4",
+      "title": "Ma’lumotlardan foydalanuvchi yo‘li xaritasi chizish (User Journey Map)",
+      "file": "tests/bob-2/2.4.json",
+      "source_md": "chapters/topics/2.4.md",
+      "variants": [
+        1,
+        2
+      ],
+      "recommended_time_min": 10,
+      "question_count": 20,
+      "variant_counts": {
+        "1": 10,
+        "2": 10
+      }
+    },
+    {
+      "id": "b3-t3.1",
+      "chapter": 3,
+      "topic": "3.1",
+      "title": "Ranglar psixologiyasi va tipografiya",
+      "file": "tests/bob-3/3.1.json",
+      "source_md": "chapters/topics/3.1.md",
+      "variants": [
+        1,
+        2
+      ],
+      "recommended_time_min": 10,
+      "question_count": 20,
+      "variant_counts": {
+        "1": 10,
+        "2": 10
+      }
+    },
+    {
+      "id": "b3-t3.2",
+      "chapter": 3,
+      "topic": "3.2",
+      "title": "Grid tizimlari va kompozitsiya",
+      "file": "tests/bob-3/3.2.json",
+      "source_md": "chapters/topics/3.2.md",
+      "variants": [
+        1,
+        2
+      ],
+      "recommended_time_min": 10,
+      "question_count": 20,
+      "variant_counts": {
+        "1": 10,
+        "2": 10
+      }
+    },
+    {
+      "id": "b3-t3.3",
+      "chapter": 3,
+      "topic": "3.3",
+      "title": "Ikonka, tugma va navigatsiya elementlarini dizayni",
+      "file": "tests/bob-3/3.3.json",
+      "source_md": "chapters/topics/3.3.md",
+      "variants": [
+        1,
+        2
+      ],
+      "recommended_time_min": 10,
+      "question_count": 16,
+      "variant_counts": {
+        "1": 8,
+        "2": 8
+      }
+    },
+    {
+      "id": "b3-t3.4",
+      "chapter": 3,
+      "topic": "3.4",
+      "title": "UI kit (style guide) ishlab chiqish",
+      "file": "tests/bob-3/3.4.json",
+      "source_md": "chapters/topics/3.4.md",
+      "variants": [
+        1,
+        2
+      ],
+      "recommended_time_min": 10,
+      "question_count": 8,
+      "variant_counts": {
+        "1": 4,
+        "2": 4
+      }
+    },
+    {
+      "id": "b4-t4.1",
+      "chapter": 4,
+      "topic": "4.1",
+      "title": "Prototip va ularning turlari (past, o‘rta, yuqori aniqlikdagi)",
+      "file": "tests/bob-4/4.1.json",
+      "source_md": "chapters/topics/4.1.md",
+      "variants": [
+        1,
+        2
+      ],
+      "recommended_time_min": 10,
+      "question_count": 20,
+      "variant_counts": {
+        "1": 10,
+        "2": 10
+      }
+    },
+    {
+      "id": "b4-t4.2",
+      "chapter": 4,
+      "topic": "4.2",
+      "title": "UX flow diagrammalari",
+      "file": "tests/bob-4/4.2.json",
+      "source_md": "chapters/topics/4.2.md",
+      "variants": [
+        1,
+        2
+      ],
+      "recommended_time_min": 10,
+      "question_count": 16,
+      "variant_counts": {
+        "1": 8,
+        "2": 8
+      }
+    },
+    {
+      "id": "b4-t4.3",
+      "chapter": 4,
+      "topic": "4.3",
+      "title": "Figma yoki Adobe XDda interaktiv Wireframe yaratish",
+      "file": "tests/bob-4/4.3.json",
+      "source_md": "chapters/topics/4.3.md",
+      "variants": [
+        1,
+        2
+      ],
+      "recommended_time_min": 10,
+      "question_count": 12,
+      "variant_counts": {
+        "1": 6,
+        "2": 6
+      }
+    },
+    {
+      "id": "b4-t4.4",
+      "chapter": 4,
+      "topic": "4.4",
+      "title": "Mobil ilova uchun prototip tayyorlash",
+      "file": "tests/bob-4/4.4.json",
+      "source_md": "chapters/topics/4.4.md",
+      "variants": [
+        1,
+        2
+      ],
+      "recommended_time_min": 10,
+      "question_count": 16,
+      "variant_counts": {
+        "1": 8,
+        "2": 8
+      }
+    }
+  ],
+  "presets": [
+    {
+      "id": "bob-1-test-1",
+      "title": "I bob — 1-nazorat testi (1-variant)",
+      "kind": "chapter_control",
+      "chapter": 1,
+      "topics": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4"
+      ],
+      "selection": {
+        "mode": "by_variant",
+        "variant": 1,
+        "shuffle_questions": true,
+        "shuffle_options": false
+      },
+      "recommended_time_min": 25
+    },
+    {
+      "id": "bob-1-test-2",
+      "title": "I bob — 2-nazorat testi (2-variant)",
+      "kind": "chapter_control",
+      "chapter": 1,
+      "topics": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4"
+      ],
+      "selection": {
+        "mode": "by_variant",
+        "variant": 2,
+        "shuffle_questions": true,
+        "shuffle_options": false
+      },
+      "recommended_time_min": 25
+    },
+    {
+      "id": "bob-1-mixed",
+      "title": "I bob — Aralash mashq",
+      "kind": "chapter_practice",
+      "chapter": 1,
+      "topics": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4"
+      ],
+      "selection": {
+        "mode": "random_balanced",
+        "variants": "all",
+        "per_topic": 4,
+        "total_questions": 16,
+        "shuffle_questions": true,
+        "shuffle_options": true
+      },
+      "recommended_time_min": 20
+    },
+    {
+      "id": "bob-2-test-1",
+      "title": "II bob — 1-nazorat testi (1-variant)",
+      "kind": "chapter_control",
+      "chapter": 2,
+      "topics": [
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4"
+      ],
+      "selection": {
+        "mode": "by_variant",
+        "variant": 1,
+        "shuffle_questions": true,
+        "shuffle_options": false
+      },
+      "recommended_time_min": 25
+    },
+    {
+      "id": "bob-2-test-2",
+      "title": "II bob — 2-nazorat testi (2-variant)",
+      "kind": "chapter_control",
+      "chapter": 2,
+      "topics": [
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4"
+      ],
+      "selection": {
+        "mode": "by_variant",
+        "variant": 2,
+        "shuffle_questions": true,
+        "shuffle_options": false
+      },
+      "recommended_time_min": 25
+    },
+    {
+      "id": "bob-2-mixed",
+      "title": "II bob — Aralash mashq",
+      "kind": "chapter_practice",
+      "chapter": 2,
+      "topics": [
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4"
+      ],
+      "selection": {
+        "mode": "random_balanced",
+        "variants": "all",
+        "per_topic": 4,
+        "total_questions": 16,
+        "shuffle_questions": true,
+        "shuffle_options": true
+      },
+      "recommended_time_min": 20
+    },
+    {
+      "id": "bob-3-test-1",
+      "title": "III bob — 1-nazorat testi (1-variant)",
+      "kind": "chapter_control",
+      "chapter": 3,
+      "topics": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4"
+      ],
+      "selection": {
+        "mode": "by_variant",
+        "variant": 1,
+        "shuffle_questions": true,
+        "shuffle_options": false
+      },
+      "recommended_time_min": 25
+    },
+    {
+      "id": "bob-3-test-2",
+      "title": "III bob — 2-nazorat testi (2-variant)",
+      "kind": "chapter_control",
+      "chapter": 3,
+      "topics": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4"
+      ],
+      "selection": {
+        "mode": "by_variant",
+        "variant": 2,
+        "shuffle_questions": true,
+        "shuffle_options": false
+      },
+      "recommended_time_min": 25
+    },
+    {
+      "id": "bob-3-mixed",
+      "title": "III bob — Aralash mashq",
+      "kind": "chapter_practice",
+      "chapter": 3,
+      "topics": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4"
+      ],
+      "selection": {
+        "mode": "random_balanced",
+        "variants": "all",
+        "per_topic": 4,
+        "total_questions": 16,
+        "shuffle_questions": true,
+        "shuffle_options": true
+      },
+      "recommended_time_min": 20
+    },
+    {
+      "id": "bob-4-test-1",
+      "title": "IV bob — 1-nazorat testi (1-variant)",
+      "kind": "chapter_control",
+      "chapter": 4,
+      "topics": [
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4"
+      ],
+      "selection": {
+        "mode": "by_variant",
+        "variant": 1,
+        "shuffle_questions": true,
+        "shuffle_options": false
+      },
+      "recommended_time_min": 25
+    },
+    {
+      "id": "bob-4-test-2",
+      "title": "IV bob — 2-nazorat testi (2-variant)",
+      "kind": "chapter_control",
+      "chapter": 4,
+      "topics": [
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4"
+      ],
+      "selection": {
+        "mode": "by_variant",
+        "variant": 2,
+        "shuffle_questions": true,
+        "shuffle_options": false
+      },
+      "recommended_time_min": 25
+    },
+    {
+      "id": "bob-4-mixed",
+      "title": "IV bob — Aralash mashq",
+      "kind": "chapter_practice",
+      "chapter": 4,
+      "topics": [
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4"
+      ],
+      "selection": {
+        "mode": "random_balanced",
+        "variants": "all",
+        "per_topic": 4,
+        "total_questions": 16,
+        "shuffle_questions": true,
+        "shuffle_options": true
+      },
+      "recommended_time_min": 20
+    },
+    {
+      "id": "final-mock",
+      "title": "Yakuniy sinov (I–IV boblar, teng ulush)",
+      "kind": "final_mock",
+      "chapter": null,
+      "topics": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4"
+      ],
+      "selection": {
+        "mode": "random_balanced",
+        "variants": "all",
+        "per_topic": 2,
+        "total_questions": 32,
+        "shuffle_questions": true,
+        "shuffle_options": true
+      },
+      "recommended_time_min": 40
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "schema_version": "1.0",
+  "chapter": 3,
+  "topic": "3.2",
+  "title": "Grid tizimlari va kompozitsiya",
+  "source_md": "chapters/topics/3.2.md",
+  "questions": [
+    {
+      "id": "b3-t3.2-v1-01",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "Manuscript Grid (qo‘lyozma panjarasi) qanday tuzilishga ega?",
+      "options": {
+        "A": "12 ustunli murakkab responsiv veb-panjara tizimi",
+        "B": "Bir ustunli oddiy panjara (an’anaviy kitoblar tuzilmasi)",
+        "C": "Millionlab mayda piksellardan tashkil topgan to‘r",
+        "D": "Tartibsiz joylashgan noan’anaviy modullar tizimi"
+      },
+      "correct": "B",
+      "explanation": "Manuscript Grid — bir ustunli oddiy panjara bo‘lib, matn sahifaning qayerida joylashishini belgilaydi; an’anaviy kitoblar tuzilmasi shunday.",
+      "source": "III bob, 3.2 (Manuscript Grid)"
+    },
+    {
+      "id": "b3-t3.2-v1-02",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "Hierarchical Grid (iyerarxik panjara) nima sababli ko‘plab zamonaviy veb-saytlarda ishlatiladi?",
+      "options": {
+        "A": "U barcha bloklarni faqat bitta tor ustunga majburan joylaydi",
+        "B": "U rasmni faqat pikselma-piksel kattalashtirib tahrirlaydi",
+        "C": "Dizaynga «qutilar ichida qolib ketgan» ko‘rinish bermaydi",
+        "D": "U sahifadagi barcha margin va bo‘shliqlarni bekor qiladi"
+      },
+      "correct": "C",
+      "explanation": "Hierarchical Grid tarkib ehtiyojidan kelib chiqib shakllanadi va dizaynga «qutilar ichida qolib ketgan» ko‘rinish bermagani uchun zamonaviy saytlarda keng qo‘llanadi.",
+      "source": "III bob, 3.2 (Hierarchical Grid)"
+    },
+    {
+      "id": "b3-t3.2-v1-03",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "Raqamli dizaynda gridlar estetikadan tashqari qaysi to‘rtta vazifani bajaradi?",
+      "options": {
+        "A": "Rang tanlash, matn yozish, reklama berish, narx belgilash",
+        "B": "SEO sozlash, domen olish, rasm chizish, video montaj qilish",
+        "C": "Responsiv dizayn, moslashuvchanlik, tekislik/tartib, kodga o‘tkazish",
+        "D": "Intervyu olish, so‘rov tuzish, kuzatish, persona yaratish"
+      },
+      "correct": "C",
+      "explanation": "Matnga ko‘ra, gridlar responsiv dizayn, qurilmalar bo‘yicha moslashuvchanlik, aniq tekislik va tartib hamda kodga oson o‘tkazish uchun muhim.",
+      "source": "III bob, 3.2 (Grid vazifalari)"
+    },
+    {
+      "id": "b3-t3.2-v1-04",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "Figmada mobil va desktop ekranlari uchun qaysi ustunli grid yondashuvi misol qilib keltirilgan?",
+      "options": {
+        "A": "Mobil uchun 3 ustunli, desktop uchun 12 ustunli grid",
+        "B": "Mobil uchun 12 ustunli, desktop uchun 1 ustunli grid",
+        "C": "Mobil uchun 8 ustunli, desktop uchun 2 ustunli grid",
+        "D": "Ikkala ekran uchun ham doim faqat 6 ustunli grid"
+      },
+      "correct": "A",
+      "explanation": "3.2-mavzuda mobil uchun 3 ustunli gridda boshlanib, desktop uchun 12 ustunli gridga o‘tish Figmadagi asosiy yondashuv sifatida keltirilgan.",
+      "source": "III bob, 3.2 (Responsiv grid)"
+    },
+    {
+      "id": "b3-t3.2-v1-05",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "hard",
+      "question": "UX/UI dizaynda «Gutter» tushunchasi nimani anglatadi va u nima uchun kerak?",
+      "options": {
+        "A": "Sahifaning eng yuqori qismidagi navigatsiya menyusi panelidir",
+        "B": "Ustunlar orasidagi bo‘shliq — faqat elementlarni ajratish uchun",
+        "C": "Asosiy sarlavhalar tagidagi dekorativ rangli chiziq qismidir",
+        "D": "Ustunlar orasidagi kichik tugmalar va ikonkalarni joylash zonasi"
+      },
+      "correct": "B",
+      "explanation": "Gutter — ustunlar orasidagi bo‘shliq bo‘lib, u faqat ajratish uchun xizmat qiladi, element joylashtirish uchun emas.",
+      "source": "III bob, 3.2 (Gutter)"
+    },
+    {
+      "id": "b3-t3.2-v1-06",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "easy",
+      "question": "Manuscript Grid va Hierarchical Grid o‘zaro tuzilishi bilan qanday farqlanadi?",
+      "options": {
+        "A": "Manuscript bir ustunli oddiy, Hierarchical tarkibga mos noan’anaviy",
+        "B": "Manuscript tartibsiz murakkab, Hierarchical esa faqat bitta ustunlidir",
+        "C": "Manuscript veb-sayt uchun, Hierarchical esa faqat bosma kitob uchundir",
+        "D": "Ikkala grid turi ham piksellar bo‘yicha kattalashtirib ishlanadigan to‘r"
+      },
+      "correct": "A",
+      "explanation": "Manuscript Grid — bir ustunli oddiy panjara (an’anaviy kitoblar), Hierarchical Grid esa tartibsiz/noan’anaviy bo‘lib tarkib ehtiyojiga qarab shakllanadi.",
+      "source": "III bob, 3.2 (Grid turlari)"
+    },
+    {
+      "id": "b3-t3.2-v1-07",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "Pixel Grid bilan Manuscript Grid qo‘llanilish jihatidan nimasi bilan ajralib turadi?",
+      "options": {
+        "A": "Pixel Grid faqat kitob sahifasida, Manuscript Grid esa Photoshopda ishlatiladi",
+        "B": "Pixel Grid ustunlar orasini o‘lchaydi, Manuscript Grid esa hover holatni beradi",
+        "C": "Pixel Grid kod yozishga, Manuscript Grid esa server tezligiga javob beradi",
+        "D": "Pixel Grid piksel darajasida, Manuscript Grid matn joylashuvida ishlatiladi"
+      },
+      "correct": "D",
+      "explanation": "Pixel Grid raqamli ekranlarning piksellari bo‘yicha ishlashda (masalan, Photoshopda yaqinlashtirganda), Manuscript Grid esa matnning sahifadagi bir ustunli tuzilmasida ishlatiladi.",
+      "source": "III bob, 3.2 (Grid turlari)"
+    },
+    {
+      "id": "b3-t3.2-v1-08",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "3.2-mavzuga ko‘ra, mobil va desktop gridlarining ustunlar soni o‘rtasidagi munosabat qanday?",
+      "options": {
+        "A": "Mobil 12 ustundan boshlanib, desktopda 3 ustunga qisqartiriladi",
+        "B": "Mobil 3 ustundan boshlanib, desktopda 12 ustunga kengaytiriladi",
+        "C": "Mobil va desktopda doim faqat 8 ustunli bitta grid qo‘llanadi",
+        "D": "Mobilda umuman grid ishlatilmaydi, faqat desktopda 4 ustun bo‘ladi"
+      },
+      "correct": "B",
+      "explanation": "Matnda mobil uchun 3 ustunli gridda boshlanib, desktop uchun 12 ustunli gridga o‘tish Figmada ishlatiladigan asosiy yondashuv deb yozilgan.",
+      "source": "III bob, 3.2 (Responsiv grid)"
+    },
+    {
+      "id": "b3-t3.2-v1-09",
+      "variant": 1,
+      "type": "case",
+      "difficulty": "medium",
+      "question": "Dizayner Photoshopda rasmni juda yaqin kattalashtirganda mayda katakchali to‘rni ko‘rdi va pikselma-piksel tahrirlamoqda. Bu qaysi grid?",
+      "options": {
+        "A": "Manuscript Grid (qo‘lyozma panjarasi)",
+        "B": "Hierarchical Grid (iyerarxik panjara)",
+        "C": "Pixel Grid (pikselli panjara)",
+        "D": "Gutter Grid (ustunlar oralig‘i panjarasi)"
+      },
+      "correct": "C",
+      "explanation": "3.2-mavzuda Photoshopda rasmni juda yaqin kattalashtirganda ko‘rinadigan panjara Pixel Grid (pikselli panjara) deb atalgan.",
+      "source": "III bob, 3.2 (Pixel Grid)"
+    },
+    {
+      "id": "b3-t3.2-v1-10",
+      "variant": 1,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Gutter va 8px grid yondashuvining to‘g‘ri qo‘llanilishi qaysi afzalliklarni beradi?",
+      "options": {
+        "A": "Retina ekranlarda ranglar o‘chib, barcha matnlar qalinlashib ketadi",
+        "B": "Elementlar bir-biriga yopishib, sahifaning kodga o‘tishi qiyinlashadi",
+        "C": "Margin va chegaralar keraksiz bo‘lib, faqat bitta ustun qoladi",
+        "D": "Retina ekranlarda aniqlik, proporsionallik va oson responsivlik"
+      },
+      "correct": "D",
+      "explanation": "3.2-mavzuda retina ekranlarda aniq chiqishi, elementlar o‘zaro proporsional bo‘lishi va dizaynni responsiv qilishni osonlashtirishi ta’kidlangan.",
+      "source": "III bob, 3.2 (Gutter, 3.9-rasm)"
+    },
+    {
+      "id": "b3-t3.2-v2-01",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "3.2-mavzuda nima uchun dizaynerlar ba’zan Pixel Grid bo‘yicha ishlashi tushuntirilgan?",
+      "options": {
+        "A": "An’anaviy bosma kitoblar faqat katta piksellardan tashkil topgani uchun",
+        "B": "Grid marginlari faqat qog‘oz maketlarda ko‘rinib turgani uchun",
+        "C": "Raqamli ekranlar millionlab piksellardan tashkil topgani uchun",
+        "D": "Tailwind kutubxonasi faqat piksel panjarasiz ishlashi sababli"
+      },
+      "correct": "C",
+      "explanation": "Matnda raqamli ekranlar millionlab piksellardan tashkil topgani uchun dizaynerlar ba’zida piksel bo‘yicha ishlashi yozilgan.",
+      "source": "III bob, 3.2 (Pixel Grid)"
+    },
+    {
+      "id": "b3-t3.2-v2-02",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "Grid tamoyillariga asoslanadigan qaysi front-end texnologiyalar 3.2-mavzuda sanab o‘tilgan?",
+      "options": {
+        "A": "Tailwind, Flexbox va CSS Grid texnologiyalari",
+        "B": "PostgreSQL, MongoDB va Redis ma’lumotlar bazalari",
+        "C": "Python, Django va Flask server freymvorklari",
+        "D": "Photoshop, Illustrator va CorelDRAW dasturlari"
+      },
+      "correct": "A",
+      "explanation": "Matnda «Frontend texnologiyalar — tailwind, flexbox, CSS grid — bularning barchasi grid tamoyillariga asoslanadi» deyilgan.",
+      "source": "III bob, 3.2 (Grid va front-end)"
+    },
+    {
+      "id": "b3-t3.2-v2-03",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "Matnlarning sahifadagi uyg‘unligini oshirish uchun 3.2-mavzuda qaysi amaliy maslahat berilgan?",
+      "options": {
+        "A": "Har bir abzatsni turlicha qalinlik va tasodifiy ranglarda yozish",
+        "B": "Matnlarning pastki qismidagi chiziqlar bir-biriga mos bo‘lishi",
+        "C": "Barcha sarlavhalarni gutter bo‘shlig‘i ichiga zich joylashtirish",
+        "D": "Sahifa marginlarini butunlay nolga tenglashtirib qo‘yish"
+      },
+      "correct": "B",
+      "explanation": "3.2-mavzuda «Matnlarning pastki qismidagi chiziqlar bir-biriga mos bo‘lsa, dizayn ancha uyg‘un ko‘rinadi» degan maslahat berilgan.",
+      "source": "III bob, 3.2 (5 ta maslahat, 3.8-rasm)"
+    },
+    {
+      "id": "b3-t3.2-v2-04",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "3.9-rasmda UX/UI dizaynida qaysi o‘lchamli griddan foydalanish ko‘rsatilgan?",
+      "options": {
+        "A": "5px o‘lchamli grid tizimidan foydalanish",
+        "B": "8px o‘lchamli grid tizimidan foydalanish",
+        "C": "15px o‘lchamli grid tizimidan foydalanish",
+        "D": "25px o‘lchamli grid tizimidan foydalanish"
+      },
+      "correct": "B",
+      "explanation": "3.9-rasm sarlavhasida «UX/UI dizaynda 8px griddan foydalanish» deb ko‘rsatilgan.",
+      "source": "III bob, 3.2 (3.9-rasm)"
+    },
+    {
+      "id": "b3-t3.2-v2-05",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "hard",
+      "question": "Gridning sahifadagi joylashuvi bo‘yicha 3.2-mavzuda qaysi unsurlar natijaga katta ta’sir qilishi aytilgan?",
+      "options": {
+        "A": "Chegaralar va marginlar natijaga katta ta’sir qiladi",
+        "B": "Faqat sayt logotipining rangi va nomi ta’sir qiladi",
+        "C": "Veb-brauzer kengaytmalari va xosting tezligi ta’sir qiladi",
+        "D": "Dasturlash muhiti shrifti va fon rangi ta’sir qiladi"
+      },
+      "correct": "A",
+      "explanation": "Matnda «Gridning sahifadagi joylashuvi (chegaralar, marginlar) natijaga katta ta’sir qiladi» deyilgan.",
+      "source": "III bob, 3.2 (5 ta maslahat, 3.5-rasm)"
+    },
+    {
+      "id": "b3-t3.2-v2-06",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "easy",
+      "question": "Har loyihada bir xil odatiy gridni ishlatish bilan 3.2-mavzudagi maslahat o‘rtasidagi farq nimada?",
+      "options": {
+        "A": "Hamma loyihada doim faqat bitta Manuscript Grid ishlatish shart",
+        "B": "Gridni umuman ishlatmasdan elementlarni tasodifiy joylash kerak",
+        "C": "Odatiy grid o‘rniga loyihaga mos yangi grid ishlab chiqish tavsiya etiladi",
+        "D": "Har loyihada ustunlarni olib tashlab faqat gutter qoldirish lozim"
+      },
+      "correct": "C",
+      "explanation": "3.2-mavzu maslahatida «Har loyihada odatdagi gridni ishlatish o‘rniga, loyihaga mos yangi gridni ishlab chiqing» deb yozilgan.",
+      "source": "III bob, 3.2 (5 ta maslahat, 3.6-rasm)"
+    },
+    {
+      "id": "b3-t3.2-v2-07",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "Gutter bo‘shlig‘ining to‘g‘ri vazifasi va noto‘g‘ri ishlatilishi qaysi javobda aniq solishtirilgan?",
+      "options": {
+        "A": "To‘g‘ri: tugma joylash; noto‘g‘ri: ustunlarni bir-biridan ajratish",
+        "B": "To‘g‘ri: rasm qo‘yish; noto‘g‘ri: sahifa marginlarini belgilash",
+        "C": "To‘g‘ri: matn yozish; noto‘g‘ri: elementlarni proporsional saqlash",
+        "D": "To‘g‘ri: ustunlarni ajratish; noto‘g‘ri: ichiga element joylashtirish"
+      },
+      "correct": "D",
+      "explanation": "Matnda aniq yozilgan: «Gutter — ustunlar orasidagi bo‘shliq. U faqat ajratish uchun, element joylashtirish uchun emas.»",
+      "source": "III bob, 3.2 (Gutter)"
+    },
+    {
+      "id": "b3-t3.2-v2-08",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "Hierarchical Grid va Pixel Grid qaysi vaziyatlarda ishlatilishi bilan farqlanadi?",
+      "options": {
+        "A": "Hierarchical veb-tarkibga mos, Pixel Grid piksel aniqligidagi tahrirda",
+        "B": "Hierarchical bosma kitoblarda, Pixel Grid esa Flexbox kodida ishlatiladi",
+        "C": "Hierarchical rasm kattalashtirishda, Pixel Grid esa menyu tuzishda kerak",
+        "D": "Ikkala panjara ham faqat mobil ekranlar uchun 3 ustunli qilib yasaladi"
+      },
+      "correct": "A",
+      "explanation": "Hierarchical Grid zamonaviy veb-saytlarda tarkib ehtiyojiga mos noan’anaviy maket yaratishda, Pixel Grid esa ekran piksellari bo‘yicha aniq ishlashda qo‘llanadi.",
+      "source": "III bob, 3.2 (Grid turlari)"
+    },
+    {
+      "id": "b3-t3.2-v2-09",
+      "variant": 2,
+      "type": "case",
+      "difficulty": "medium",
+      "question": "Zamonaviy veb-sayt dizayneri bloklar bir xil «qutilar ichida qolib ketgan» ko‘rinmasligi uchun qaysi grid turini tanlashi eng ma’qul?",
+      "options": {
+        "A": "Manuscript Grid — matnni bitta tekis ustunda ushlab turish",
+        "B": "Pixel Grid — rasmni kattalashtirib piksellarni sanash",
+        "C": "Hierarchical Grid — tarkib ehtiyojidan kelib chiqib qurish",
+        "D": "Faqat bo‘shliq qoldirmaydigan ustunsiz oddiy sahifa"
+      },
+      "correct": "C",
+      "explanation": "Matnda Hierarchical Grid tarkib ehtiyojidan kelib chiqishi va dizaynga «qutilar ichida qolib ketgan» ko‘rinish bermasligi bilan zamonaviy saytlarda ishlatilishi ko‘rsatilgan.",
+      "source": "III bob, 3.2 (Hierarchical Grid)"
+    },
+    {
+      "id": "b3-t3.2-v2-10",
+      "variant": 2,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "O‘quvchi maketda kichik ikonka va tugmalarni ustunlar orasidagi Gutter bo‘shlig‘i ichiga joylab qo‘ydi. 3.2-mavzuga ko‘ra bu xatomi?",
+      "options": {
+        "A": "Yo‘q, gutter aynan mayda ikonka va tugmalarni joylash uchun yaratilgan",
+        "B": "Yo‘q, agar tugmalar 8px bo‘lsa ularni gutterga qo‘yish majburiydir",
+        "C": "Ha, chunki gutter faqat desktop ekranida ishlatilishi kerak bo‘ladi",
+        "D": "Ha, gutter faqat ajratish uchun bo‘lib, unga element joylashtirilmaydi"
+      },
+      "correct": "D",
+      "explanation": "3.2-mavzudagi qoidaga ko‘ra, gutter ustunlar orasidagi bo‘shliq bo‘lib, u faqat ajratish uchun xizmat qiladi, element joylashtirish uchun emas.",
+      "source": "III bob, 3.2 (Gutter)"
+    }
+  ]
+}

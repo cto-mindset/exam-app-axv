@@ -1,0 +1,329 @@
+{
+  "schema_version": "1.0",
+  "chapter": 2,
+  "topic": "2.4",
+  "title": "Ma’lumotlardan foydalanuvchi yo‘li xaritasi chizish (User Journey Map)",
+  "source_md": "chapters/topics/2.4.md",
+  "questions": [
+    {
+      "id": "b2-t2.4-v1-01",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "User Journey Map chizish uchun 2.4-mavzuda tavsiya etilgan dasturlar to‘plami qaysi?",
+      "options": {
+        "A": "Google Docs/Word, Miro/Canva, Figma/Figma Jam, PDF ko‘ruvchi",
+        "B": "Visual Studio Code, Git, Node.js va Docker vositalari",
+        "C": "Adobe Premiere, After Effects va Audition dasturlari",
+        "D": "Microsoft Excel, PowerPoint, Access va Publisher dasturlari"
+      },
+      "correct": "A",
+      "explanation": "2.4-mavzuning dasturiy vositalari: Google Docs / Word, Miro yoki Canva, Figma yoki Figma Jam, PDF ko‘ruvchi.",
+      "source": "II bob, 2.4 (Kerakli vositalar)"
+    },
+    {
+      "id": "b2-t2.4-v1-02",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "1-bosqichga ko‘ra, tadqiqot obyekti sifatida nima uchun online internet do‘koni tanlangan?",
+      "options": {
+        "A": "Unda faqat bitta sahifa bo‘lib, hech qanday foydalanuvchi qarori yo‘qligi uchun",
+        "B": "Kichik noqulaylik ham xarid jarayoniga salbiy ta’sir ko‘rsatishi mumkinligi uchun",
+        "C": "Online do‘konlarda dizayn va interfeys qulayligi mutlaqo muhim emasligi uchun",
+        "D": "Faqat shunday saytlarda reklama bannerlarisiz ishlash imkoni mavjudligi uchun"
+      },
+      "correct": "B",
+      "explanation": "1-bosqichda online do‘konlarda foydalanuvchi tajribasi juda muhimligi va kichik noqulaylik ham xarid jarayoniga salbiy ta’sir ko‘rsatishi yozilgan.",
+      "source": "II bob, 2.4 (1-bosqich)"
+    },
+    {
+      "id": "b2-t2.4-v1-03",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "3-bosqichda tasvirlangan Jamshid personasining qurilmadan foydalanish odati qanday?",
+      "options": {
+        "A": "Faqat statsionar kompyuter va qog‘oz katalog orqali xarid qiladi",
+        "B": "Internetga faqat planshet va aqlli soat orqali ulanib turadi",
+        "C": "Asosan mobil telefondan, ba’zan esa noutbukdan foydalanadi",
+        "D": "Faqat do‘konga borib, internet xizmatlaridan umuman foydalanmaydi"
+      },
+      "correct": "C",
+      "explanation": "3-bosqichda Jamshid (24 yosh) asosan mobil telefon orqali internetdan foydalanishi, ba’zi hollarda esa noutbukdan ham foydalanishi yozilgan.",
+      "source": "II bob, 2.4 (3-bosqich)"
+    },
+    {
+      "id": "b2-t2.4-v1-04",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "2.8-jadvalga ko‘ra, foydalanuvchi yo‘lining 8 ta bosqichi to‘g‘ri ketma-ketligini belgilang.",
+      "options": {
+        "A": "Saytga kirish → Muammoni anglash → To‘lov → Qidirish → Tanlash → Savat → Checkout → Natija",
+        "B": "Muammoni anglash → Qidirish → Savat → Saytga kirish → Tanlash → Checkout → To‘lov → Natija",
+        "C": "Muammoni anglash → Saytga kirish → Qidirish → Tanlash → Savat → Checkout → To‘lov → Natija",
+        "D": "Qidirish → Saytga kirish → Muammoni anglash → Savat → Tanlash → To‘lov → Checkout → Natija"
+      },
+      "correct": "C",
+      "explanation": "2.8-jadvaldagi 8 bosqich: 1) Muammoni anglash, 2) Saytga kirish, 3) Mahsulotni qidirish, 4) Mahsulotni tanlash, 5) Savatga qo‘shish, 6) Buyurtmani rasmiylashtirish (Checkout), 7) To‘lov, 8) Yakuniy natijani ko‘rish.",
+      "source": "II bob, 2.4 (2.8-jadval)"
+    },
+    {
+      "id": "b2-t2.4-v1-05",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "hard",
+      "question": "2.8-jadvalda 1-bosqich (Muammoni anglash) qiyinchiliklari (pain points) qatorida nimalar keltirilgan?",
+      "options": {
+        "A": "Sayt sekin yuklanishi, reklama ko‘pligi va menyu tushunarsizligi",
+        "B": "To‘lov oynasining noaniqligi va tasdiqlash xatoliklari chiqishi",
+        "C": "SMS xabarnoma kelmasligi va tracking bo‘limi ko‘rinmasligi",
+        "D": "Ishonchsizlik, narxlar farqi va mahsulot sifati haqida shubha"
+      },
+      "correct": "D",
+      "explanation": "2.8-jadval 1-qatorida «Muammoni anglash» qiyinchiliklari: ishonchsizlik, narxlar farqi va mahsulot sifati haqida shubha.",
+      "source": "II bob, 2.4 (2.8-jadval)"
+    },
+    {
+      "id": "b2-t2.4-v1-06",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "easy",
+      "question": "2.8-jadvalda 2-bosqich (Saytga kirish) va 3-bosqich (Qidirish) pain pointlari qanday farqlanadi?",
+      "options": {
+        "A": "2-bosqichda sekin yuklanish/reklama, 3-bosqichda sust qidiruv/filtr yo‘qligi",
+        "B": "2-bosqichda to‘lov xatosi, 3-bosqichda esa SMS xabarnoma kelmasligi berilgan",
+        "C": "2-bosqichda miqdor xatoligi, 3-bosqichda esa kafolat ma’lumoti yashiringani",
+        "D": "Ikkala bosqichda ham faqat checkout maydonlari ko‘pligi muammo bo‘lgan"
+      },
+      "correct": "A",
+      "explanation": "2-bosqichda sayt sekin yuklanishi, reklama ko‘pligi va tushunarsiz menyu; 3-bosqichda esa sust qidiruv, filtr/sort ko‘rinmasligi va natijalar ko‘pligi ko‘rsatilgan.",
+      "source": "II bob, 2.4 (2.8-jadval)"
+    },
+    {
+      "id": "b2-t2.4-v1-07",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "2.8-jadvalda 6-bosqich (Checkout) bilan 7-bosqich (To‘lov) qiyinchiliklari nimasi bilan ajralib turadi?",
+      "options": {
+        "A": "6-bosqichda sifat shubhasi bo‘ladi, 7-bosqichda esa menyu tushunarsiz chiqadi",
+        "B": "6-bosqichda uzun forma/ortiqcha maydon, 7-bosqichda noaniq to‘lov oynasi",
+        "C": "6-bosqichda review yetishmaydi, 7-bosqichda esa savat tugmasi ko‘rinmaydi",
+        "D": "6-bosqichda reklama ko‘pligi, 7-bosqichda esa natijalar saralanmagani turadi"
+      },
+      "correct": "B",
+      "explanation": "6-bosqichda checkout uzunligi, ortiqcha maydonlar va qayta-qayta tasdiqlash; 7-bosqichda esa to‘lov oynasi tushunarsizligi, noaniq tasdiqlash va xatoliklar ko‘rsatilgan.",
+      "source": "II bob, 2.4 (2.8-jadval)"
+    },
+    {
+      "id": "b2-t2.4-v1-08",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "Foydalanuvchi yo‘li xaritasini tuzishda 4-bosqich (bosqichlarga ajratish) va 5-bosqich (vizual chizma) nimasi bilan farqlanadi?",
+      "options": {
+        "A": "4-bosqichda ma’lumot yig‘iladi, 5-bosqichda esa persona tanlab olinadi",
+        "B": "4-bosqichda reklama joylanadi, 5-bosqichda esa kodlar tekshirib chiqiladi",
+        "C": "4-bosqichda to‘lov sinovdan o‘tadi, 5-bosqichda loyiha obyekti tanlanadi",
+        "D": "4-bosqichda yo‘l 8 qismga bo‘linadi, 5-bosqichda xarita vizual chiziladi"
+      },
+      "correct": "D",
+      "explanation": "4-bosqichda foydalanuvchi yo‘li mantiqiy 8 bosqichga ajratilib jadvalga yoziladi; 5-bosqichda esa harakat, fikr, hissiyot va muammolar vizual xaritada aks ettiriladi.",
+      "source": "II bob, 2.4 (4–5-bosqichlar)"
+    },
+    {
+      "id": "b2-t2.4-v1-09",
+      "variant": 1,
+      "type": "case",
+      "difficulty": "medium",
+      "question": "Buyurtma berilgach mijozga SMS/notification kelmayapti va buyurtma holatini kuzatib bo‘lmayapti. 2.8-jadvalga ko‘ra bu qaysi bosqich muammosi?",
+      "options": {
+        "A": "8-bosqich — Yakuniy natijani ko‘rish (tracking ko‘rinmasligi)",
+        "B": "2-bosqich — Saytga kirish (sahifa sekin yuklanib qolishi)",
+        "C": "4-bosqich — Mahsulotni tanlash (sharhlar yetishmasligi)",
+        "D": "5-bosqich — Savatga qo‘shish (tugma ko‘rinmasligi)"
+      },
+      "correct": "A",
+      "explanation": "2.8-jadvalning 8-qatorida «Buyurtma holati (tracking) ko‘rinmasligi, SMS/notification kelmasligi» yakuniy natija bosqichi qiyinchiligi sifatida yozilgan.",
+      "source": "II bob, 2.4 (2.8-jadval)"
+    },
+    {
+      "id": "b2-t2.4-v1-10",
+      "variant": 1,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Foydalanuvchi mahsulot miqdorini o‘zgartirganda narx xato chiqdi va tugma sezilmay qoldi. 2.8-jadvalda bu holat qaysi bosqichda yozilgan?",
+      "options": {
+        "A": "1-bosqich — Muammoni anglash (narxlar farqi shubhasi)",
+        "B": "3-bosqich — Mahsulotni qidirish (filtr ko‘rinmasligi)",
+        "C": "6-bosqich — Checkout (ortiqcha maydonlar ko‘pligi)",
+        "D": "5-bosqich — Savatga qo‘shish (tugma va miqdor/narx xatosi)"
+      },
+      "correct": "D",
+      "explanation": "2.8-jadvalning 5-qatorida «Savatchaga qo‘shish tugmasi sezilmasligi, xatoliklar (miqdor/narx)» qayd etilgan.",
+      "source": "II bob, 2.4 (2.8-jadval)"
+    },
+    {
+      "id": "b2-t2.4-v2-01",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "2.4-mavzu 2-bosqichida foydalanuvchilarning real xatti-harakatlarini tushunish uchun qaysi manbalarga tayaniladi?",
+      "options": {
+        "A": "Reklama hisobotlari, ombor jadvali va yetkazish shartnomasi",
+        "B": "Intervyu, so‘rovnoma natijalari va saytda ishlashni kuzatish",
+        "C": "Faqat sayt ranglari, shrift o‘lchami va logotip shakllari",
+        "D": "Dasturlash kodi, server jurnali va domen nomi statistikasi"
+      },
+      "correct": "B",
+      "explanation": "2-bosqichda intervyu va so‘rovnoma natijalariga hamda foydalanuvchilarning sayt bilan ishlashini kuzatishga e’tibor qaratilgani yozilgan.",
+      "source": "II bob, 2.4 (2-bosqich)"
+    },
+    {
+      "id": "b2-t2.4-v2-02",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "5-bosqichdagi vizual foydalanuvchi yo‘li xaritasida har bir bosqich bo‘yicha nimalar aniq ko‘rsatiladi?",
+      "options": {
+        "A": "Server manzili, domen muddati, kesh hajmi va kod versiyasi",
+        "B": "Xodimlarning ismi, lavozimi, ish jadvali va maosh miqdori",
+        "C": "Harakat, fikr, hissiyot va muammolar aniq aks ettiriladi",
+        "D": "Faqat savdo daromadi, soliq foizi va reklama xarajatlari"
+      },
+      "correct": "C",
+      "explanation": "5-bosqichda xaritada foydalanuvchining har bir bosqichdagi harakati, fikrlari, hissiyotlari va muammolari aniq ko‘rsatilgani yozilgan.",
+      "source": "II bob, 2.4 (5-bosqich)"
+    },
+    {
+      "id": "b2-t2.4-v2-03",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "2.8-jadval 4-bosqichida (Mahsulotni tanlash) qanday harakat va qiyinchilik ko‘rsatilgan?",
+      "options": {
+        "A": "Qidiruvga nom yozadi; natijalar ko‘pligi va saralash yo‘qligi",
+        "B": "Ism-manzil kiritadi; checkout uzunligi va ortiqcha maydonlar",
+        "C": "2–3 ta mahsulotni solishtiradi; kafolat va review yetishmasligi",
+        "D": "To‘lov usulini tanlaydi; to‘lov oynasining noaniqligi va xatolik"
+      },
+      "correct": "C",
+      "explanation": "2.8-jadval 4-qatorida foydalanuvchi 2–3 ta mahsulotni ochib narx, review va yetkazishni solishtiradi; pain points: yetkazish/kafolat ko‘rinmasligi, review yetishmasligi.",
+      "source": "II bob, 2.4 (2.8-jadval)"
+    },
+    {
+      "id": "b2-t2.4-v2-04",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "2.8-jadvalda 7-bosqich (To‘lovni amalga oshirish) dagi foydalanuvchi qaror/fikri qanday yozilgan?",
+      "options": {
+        "A": "«Sayt ishonchlimi? tez ishlaydimi?»",
+        "B": "«To‘lov xavfsizmi? muammo bo‘lmaydimi?»",
+        "C": "«Kerakli mahsulotni tez topa olamanmi?»",
+        "D": "«Buyurtmam qachon yetib keladi?»"
+      },
+      "correct": "B",
+      "explanation": "2.8-jadval 7-qatorida «Decision» ustunida «To‘lov xavfsizmi? muammo bo‘lmaydimi?» savoli berilgan.",
+      "source": "II bob, 2.4 (2.8-jadval)"
+    },
+    {
+      "id": "b2-t2.4-v2-05",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "hard",
+      "question": "User Journey Map amaliy topshiriqlarida qaysi uchta vazifani bajarish so‘ralgan?",
+      "options": {
+        "A": "Persona aniqlash, asosiy maqsadni belgilash, bosqichlarni ketma-ket yozish",
+        "B": "HTML/CSS kod yozish, JavaScript ulash va saytni internetga joylashtirish",
+        "C": "Rang palitrasini tanlash, shrift juftlash va ikonka to‘plami chizish",
+        "D": "Server sozlash, domen sotib olish va reklama byudjetini hisoblab chiqish"
+      },
+      "correct": "A",
+      "explanation": "Amaliy topshiriqlar: 1) foydalanuvchi personasini aniqlash, 2) asosiy maqsadini belgilash, 3) jarayon bosqichlarini ketma-ket yozib chiqish.",
+      "source": "II bob, 2.4 (Amaliy topshiriqlar)"
+    },
+    {
+      "id": "b2-t2.4-v2-06",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "easy",
+      "question": "2.8-jadvaldagi «Action» va «Decision» ustunlari o‘zaro nimasi bilan farqlanadi?",
+      "options": {
+        "A": "Action sayt xatosini sanaydi, Decision esa foydalanuvchi yoshini ko‘rsatadi",
+        "B": "Action to‘lov kodini yozadi, Decision esa reklama bannerini almashtiradi",
+        "C": "Ikkala ustun ham faqat foydalanuvchi uchragan pain points ro‘yxatini beradi",
+        "D": "Action amaliy harakatni, Decision shu paytdagi fikr va savolni ifodalaydi"
+      },
+      "correct": "D",
+      "explanation": "2.8-jadvalda Action ustunida foydalanuvchi nima qilishi, Decision ustunida esa uning shu bosqichdagi qarori/fikri (savoli) yoziladi.",
+      "source": "II bob, 2.4 (2.8-jadval)"
+    },
+    {
+      "id": "b2-t2.4-v2-07",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "2.8-jadvalda 1-bosqich bilan 8-bosqichdagi foydalanuvchi savollari (Decision) qanday farqlanadi?",
+      "options": {
+        "A": "1-bosqichda tracking so‘raladi, 8-bosqichda to‘lov xavfsizligi tekshiriladi",
+        "B": "1-bosqichda tezlik so‘raladi, 8-bosqichda savatchadagi miqdor tekshiriladi",
+        "C": "1-bosqichda filtr izlanadi, 8-bosqichda mahsulot narxi solishtirib chiqiladi",
+        "D": "1-bosqichda qayerdan olish, 8-bosqichda buyurtma qachon kelishi so‘raladi"
+      },
+      "correct": "D",
+      "explanation": "1-bosqich savoli: «Qaerdan tez va ishonchli olsam bo‘ladi?»; 8-bosqich savoli: «Buyurtmam qachon keladi?».",
+      "source": "II bob, 2.4 (2.8-jadval)"
+    },
+    {
+      "id": "b2-t2.4-v2-08",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "2.8-jadvalda 3-bosqich (Qidirish) va 4-bosqich (Tanlash) harakatlari qaysi jihatdan farq qiladi?",
+      "options": {
+        "A": "3-bosqichda nom/filtr bilan izlanadi, 4-bosqichda 2–3 mahsulot solishtiriladi",
+        "B": "3-bosqichda to‘lov tasdiqlanadi, 4-bosqichda esa manzil maydoni to‘ldiriladi",
+        "C": "3-bosqichda savat tekshiriladi, 4-bosqichda esa sayt havolasi bosib ochiladi",
+        "D": "Ikkala bosqichda ham faqat buyurtma raqamini kuzatish amali bajariladi"
+      },
+      "correct": "A",
+      "explanation": "3-bosqichda qidiruvga nom yozilib kategoriya va filtr/sort ishlatiladi; 4-bosqichda esa 2–3 ta mahsulot kartasi ochilib narx, review va yetkazish solishtiriladi.",
+      "source": "II bob, 2.4 (2.8-jadval)"
+    },
+    {
+      "id": "b2-t2.4-v2-09",
+      "variant": 2,
+      "type": "case",
+      "difficulty": "medium",
+      "question": "Mijoz havola orqali bosh sahifaga kirdi, ammo sahifa sekin yuklanib reklama bannerlari ko‘pligidan menyuni tushunmadi. Bu qaysi bosqich?",
+      "options": {
+        "A": "1-bosqich — Muammoni anglash (mahsulot sifatiga shubha)",
+        "B": "2-bosqich — Saytga kirish (yuklanish, reklama va menyu)",
+        "C": "6-bosqich — Checkout (ortiqcha kiritish maydonlari)",
+        "D": "8-bosqich — Yakuniy natija (tracking ko‘rinmasligi)"
+      },
+      "correct": "B",
+      "explanation": "2.8-jadval 2-qatorida («Saytga kirish») pain points: sayt sekin yuklanishi, reklama ko‘pligi va menyu tushunarsizligi.",
+      "source": "II bob, 2.4 (2.8-jadval)"
+    },
+    {
+      "id": "b2-t2.4-v2-10",
+      "variant": 2,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Buyurtmani rasmiylashtirishda ortiqcha maydonlar va qayta-qayta tasdiqlash xaridorlarni charchatmoqda. 2.8-jadvalga ko‘ra bu qaysi bosqichda yozilgan?",
+      "options": {
+        "A": "3-bosqich — Mahsulotni qidirish (qidiruv natijalari ko‘pligi)",
+        "B": "4-bosqich — Mahsulotni tanlash (yetkazish va kafolat yashiringani)",
+        "C": "6-bosqich — Buyurtmani rasmiylashtirish (Checkout uzunligi)",
+        "D": "7-bosqich — To‘lovni amalga oshirish (to‘lov oynasi xatoligi)"
+      },
+      "correct": "C",
+      "explanation": "2.8-jadval 6-qatorida («Buyurtmani rasmiylashtirish — Checkout») pain points: checkout uzunligi, ortiqcha maydonlar va qayta-qayta tasdiqlash.",
+      "source": "II bob, 2.4 (2.8-jadval)"
+    }
+  ]
+}

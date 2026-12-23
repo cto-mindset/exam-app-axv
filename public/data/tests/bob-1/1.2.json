@@ -1,0 +1,329 @@
+{
+  "schema_version": "1.0",
+  "chapter": 1,
+  "topic": "1.2",
+  "title": "Foydalanuvchiga yo‘naltirilgan dizayn (User-Centered Design)",
+  "source_md": "chapters/topics/1.2.md",
+  "questions": [
+    {
+      "id": "b1-t1.2-v1-01",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "UCD jarayonining 1-bosqichida (Loyiha va foydalanuvchini aniqlash) foydalanuvchi haqida nimalar belgilanadi?",
+      "options": {
+        "A": "Bank kartasi turi, yashash manzili va oylik xarajatlar miqdori",
+        "B": "Yoshi, maqsadi va texnologiyadan foydalanish darajasi",
+        "C": "Faqat sevimli rangi, shrifti va telefon ekranining o‘lchami",
+        "D": "Kompaniyaning yillik daromadi va xodimlarning lavozim ro‘yxati"
+      },
+      "correct": "B",
+      "explanation": "1-bosqichga ko‘ra, loyiha kim uchun qilinayotganini aniqlashda foydalanuvchilarning yoshi, maqsadi va texnologiyadan foydalanish darajasi qisqacha belgilanadi.",
+      "source": "I bob, 1.2 (1-bosqich)"
+    },
+    {
+      "id": "b1-t1.2-v1-02",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "1.2-mavzuda ko‘rsatilgan dasturiy vositalar qaysi qatorda to‘g‘ri berilgan?",
+      "options": {
+        "A": "Adobe Photoshop va CorelDRAW grafik dasturlari",
+        "B": "Microsoft Excel va PowerPoint ofis dasturlari",
+        "C": "Figma yoki FigJam hamda Google Docs / Word",
+        "D": "Blender va AutoCAD 3D modellashtirish dasturlari"
+      },
+      "correct": "C",
+      "explanation": "1.2-mavzuning «Dasturiy vositalar» qismida Figma yoki FigJam hamda Google Docs / Word ko‘rsatilgan.",
+      "source": "I bob, 1.2 (Kerakli vositalar)"
+    },
+    {
+      "id": "b1-t1.2-v1-03",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "3-bosqichda (Tadqiqot o‘tkazish) qaysi usullar yordamida foydalanuvchi qiynalayotgan joylar aniqlanadi?",
+      "options": {
+        "A": "Intervyu, so‘rovnoma va foydalanish jarayonini kuzatish",
+        "B": "Faqat sayt ranglarini sinash va shriftlarni almashtirish",
+        "C": "Server yuklamasini o‘lchash va kodlarni tekshirish",
+        "D": "Raqobatchi reklama byudjetlarini qiyosiy hisoblash"
+      },
+      "correct": "A",
+      "explanation": "3-bosqichda intervyu, so‘rovnoma va saytdan foydalanish jarayonini kuzatish orqali qaysi joylarda qiyinchilik yuzaga kelayotgani yozib olinadi.",
+      "source": "I bob, 1.2 (3-bosqich)"
+    },
+    {
+      "id": "b1-t1.2-v1-04",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "5-bosqichda yaratiladigan Persona dizayn jarayonida qanday yordam beradi?",
+      "options": {
+        "A": "Saytning texnik kodini avtomatik yaratishga yordam beradi",
+        "B": "Dizaynni foydalanuvchi nuqtai nazaridan ko‘rishga yordam beradi",
+        "C": "Barcha raqobatchi do‘konlarning narxlarini bir jadvalga jamlaydi",
+        "D": "Foydalanuvchilar bilan sinov bosqichini butunlay bekor qilib beradi"
+      },
+      "correct": "B",
+      "explanation": "5-bosqichda yaratilgan o‘rtacha foydalanuvchi obrazi (Persona) yoshi, ehtiyoji, muammosi va maqsadini aks ettirib, dizaynni foydalanuvchi nuqtai nazaridan ko‘rishga yordam beradi.",
+      "source": "I bob, 1.2 (5-bosqich)"
+    },
+    {
+      "id": "b1-t1.2-v1-05",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "hard",
+      "question": "UCDning 8-bosqichida tayyorlanadigan Wireframe yoki interaktiv prototip nima uchun ishlatiladi?",
+      "options": {
+        "A": "Foydalanuvchilarning shaxsiy ma’lumotlarini saqlash uchun",
+        "B": "Saytni darhol reklama tarmoqlarida targ‘ib qilish uchun",
+        "C": "Foydalanuvchi oqimini amaliy jihatdan tekshirish uchun",
+        "D": "Yakuniy biznes daromadini aniq hisoblab chiqish uchun"
+      },
+      "correct": "C",
+      "explanation": "8-bosqichda sahifalarning soddalashtirilgan maketi (Wireframe) yoki interaktiv prototip foydalanuvchi oqimini tekshirish uchun tayyorlanadi.",
+      "source": "I bob, 1.2 (8-bosqich)"
+    },
+    {
+      "id": "b1-t1.2-v1-06",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "easy",
+      "question": "1.2-mavzuga ko‘ra, Persona (5-bosqich) bilan Empatiya xaritasi (6-bosqich) mazmuni nimasi bilan farqlanadi?",
+      "options": {
+        "A": "Persona reklama rejasini tuzadi, empatiya xaritasi esa narxlarni belgilaydi",
+        "B": "Persona prototip maketini chizadi, empatiya xaritasi esa sinov natijasini yozadi",
+        "C": "Persona rang palitrasini tanlaydi, empatiya xaritasi esa tugmalarni joylaydi",
+        "D": "Persona umumiy obrazni, empatiya xaritasi o‘y-his va shikoyatlarni ochadi"
+      },
+      "correct": "D",
+      "explanation": "Persona foydalanuvchining yoshi, ehtiyoji, muammosi va maqsadini ifodalasa, empatiya xaritasi u nimani o‘ylashi, his qilishi, qilishi va nimadan shikoyat qilishini chuqurroq tushunishga xizmat qiladi.",
+      "source": "I bob, 1.2 (5–6-bosqichlar)"
+    },
+    {
+      "id": "b1-t1.2-v1-07",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "3-bosqich (Tadqiqot o‘tkazish) bilan 4-bosqich (Ma’lumotlarni tahlil qilish) o‘rtasidagi asosiy farq qaysi?",
+      "options": {
+        "A": "3-bosqichda javob va kuzatuv yig‘iladi, 4-bosqichda umumiy xulosalar chiqariladi",
+        "B": "3-bosqichda prototip sinovdan o‘tkaziladi, 4-bosqichda loyiha mavzusi tanlab olinadi",
+        "C": "3-bosqichda yechim g‘oyalari yoziladi, 4-bosqichda intervyu savollari tuzib chiqiladi",
+        "D": "3-bosqichda persona profili tuziladi, 4-bosqichda esa empatiya xaritasi chiziladi"
+      },
+      "correct": "A",
+      "explanation": "3-bosqichda intervyu, so‘rov va kuzatish orqali ma’lumot yig‘ilsa, 4-bosqichda javoblar jamlanib eng ko‘p uchraydigan muammo va noroziliklar bo‘yicha xulosa chiqariladi.",
+      "source": "I bob, 1.2 (3–4-bosqichlar)"
+    },
+    {
+      "id": "b1-t1.2-v1-08",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "8-bosqich bilan 9-bosqich o‘rtasidagi o‘zaro bog‘liqlik va farq qaysi javobda to‘g‘ri ko‘rsatilgan?",
+      "options": {
+        "A": "8-bosqich yakuniy xulosani yozadi, 9-bosqich esa loyiha mavzusini aniqlab beradi",
+        "B": "8-bosqichda Wireframe yaratiladi, 9-bosqichda u foydalanuvchilarda sinaladi",
+        "C": "8-bosqichda tadqiqot o‘tkaziladi, 9-bosqichda esa persona profili shakllanadi",
+        "D": "8-bosqichda asosiy muammo topiladi, 9-bosqichda esa dasturiy vosita tanlanadi"
+      },
+      "correct": "B",
+      "explanation": "8-bosqichda soddalashtirilgan maket (Wireframe) yoki prototip tayyorlanadi, 9-bosqichda esa shu dizayn foydalanuvchilarga ko‘rsatilib qulayligi sinovdan o‘tkaziladi.",
+      "source": "I bob, 1.2 (8–9-bosqichlar)"
+    },
+    {
+      "id": "b1-t1.2-v1-09",
+      "variant": 1,
+      "type": "case",
+      "difficulty": "medium",
+      "question": "Tadqiqotda xaridorlar qidiruv noqulayligi va buyurtma bosqichlari ko‘pligidan norozi bo‘ldi. 7-bosqichga ko‘ra, qaysi g‘oya to‘plami eng mos?",
+      "options": {
+        "A": "Sahifaga qo‘shimcha reklama bannerlari qo‘shish va savat tugmasini kichikroq qilish",
+        "B": "Qidiruv panelini menyudan yashirish va foydalanuvchilardan qayta intervyu olish",
+        "C": "Qidiruvni soddalashtirish, savat tugmasini aniq qilish va bosqichlarni kamaytirish",
+        "D": "Buyurtma bosqichlarini ikki barobar oshirib, yangi shaxsiy anketalar kiritish"
+      },
+      "correct": "C",
+      "explanation": "7-bosqichda aynan qidiruvni soddalashtirish, savat tugmasini aniq ko‘rinadigan qilish va buyurtma bosqichlarini kamaytirish yechim g‘oyasi sifatida berilgan.",
+      "source": "I bob, 1.2 (7-bosqich)"
+    },
+    {
+      "id": "b1-t1.2-v1-10",
+      "variant": 1,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Dizayner prototipni foydalanuvchilarda sinab (9-bosqich), ularning fikrlarini yig‘di. 10-bosqich talabiga ko‘ra, navbatdagi to‘g‘ri qadam qaysi?",
+      "options": {
+        "A": "Sinov fikrlarini chetga surib, dastlabki o‘zgarishsiz maketni butunlay saqlab qolish",
+        "B": "Jarayonni butunlay to‘xtatib, yangi loyiha mavzusini boshidan qaytadan tanlash",
+        "C": "Prototipdagi barcha sahifalarni o‘chirib, faqat matnli hisobot bilan kifoyalanish",
+        "D": "Fikrlar asosida dizaynni yaxshilab, loyiha ehtiyojlarga mosligi haqida xulosa yozish"
+      },
+      "correct": "D",
+      "explanation": "10-bosqichda foydalanuvchi fikrlariga asoslanib dizayn takomillashtiriladi va loyiha ehtiyojlarga qanchalik mos kelgani haqida qisqa xulosa yoziladi.",
+      "source": "I bob, 1.2 (10-bosqich)"
+    },
+    {
+      "id": "b1-t1.2-v2-01",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "UCDning 2-bosqichida foydalanuvchi duch kelishi mumkin bo‘lgan qaysi muammolar misol sifatida keltirilgan?",
+      "options": {
+        "A": "Mahsulotni topish qiyinligi, savat noqulayligi, buyurtma murakkabligi",
+        "B": "Internet paketining qimmatligi, batareya quvvati, ekran sinishi",
+        "C": "Dasturlash tilining eskiligi, server narxi, domen band bo‘lishi",
+        "D": "Do‘kon omborining kichikligi, ishchi kamligi, soliq to‘lovi ko‘pligi"
+      },
+      "correct": "A",
+      "explanation": "2-bosqichda mahsulotni topish qiyinligi, savatga qo‘shish noqulayligi va buyurtma berish jarayoni murakkabligi misol qilib berilgan.",
+      "source": "I bob, 1.2 (2-bosqich)"
+    },
+    {
+      "id": "b1-t1.2-v2-02",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "6-bosqichda empatiya xaritasini tuzishda qaysi to‘rtta savolga javob yoziladi?",
+      "options": {
+        "A": "Qachon saytga kiradi, kim bilan keladi, qancha to‘laydi, qayerga ketadi",
+        "B": "Nimani o‘ylaydi, nimani his qiladi, nima qiladi, nimadan shikoyat qiladi",
+        "C": "Qaysi rangi yoqadi, qaysi shriftni biladi, yoshi necha, kasb-kori nima",
+        "D": "Necha marta kiradi, qaysi brauzerda ishlaydi, paroli qanday, ismi nima"
+      },
+      "correct": "B",
+      "explanation": "6-bosqichda foydalanuvchi nimani o‘ylaydi, nimani his qiladi, nima qiladi va nimadan shikoyat qiladi degan savollarga javob yoziladi.",
+      "source": "I bob, 1.2 (6-bosqich)"
+    },
+    {
+      "id": "b1-t1.2-v2-03",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "4-bosqichda (Olingan ma’lumotlarni tahlil qilish) to‘plangan javoblar ustida qanday ish bajariladi?",
+      "options": {
+        "A": "Eng ko‘p uchraydigan muammo va foydalanuvchi noroziligi aniqlanadi",
+        "B": "Darhol yakuniy interaktiv prototip yaratilib sinovga yuboriladi",
+        "C": "Sayt uchun logotip va yangi ranglar palitrasi tanlab tasdiqlanadi",
+        "D": "Har bir foydalanuvchi uchun alohida dasturiy kod bo‘lagi yoziladi"
+      },
+      "correct": "A",
+      "explanation": "4-bosqichda yig‘ilgan javoblar jamlanib, qaysi muammo eng ko‘p uchrayotgani, foydalanuvchilar nimadan norozi ekani aniqlanadi va umumiy xulosa chiqariladi.",
+      "source": "I bob, 1.2 (4-bosqich)"
+    },
+    {
+      "id": "b1-t1.2-v2-04",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "UCDning 9-bosqichi (Foydalanuvchi bilan sinov) da asosiy e’tibor nimaga qaratiladi?",
+      "options": {
+        "A": "Saytning reklama postlari nechta layk hamda izoh to‘plaganini sanashga",
+        "B": "Dasturlash muhiti va kutubxonalar versiyasini to‘liq yangilab chiqishga",
+        "C": "Foydalanuvchining dizayndan qanchalik qulay foydalanishini tekshirishga",
+        "D": "Yangi biznes maqsadlarini boshidan qayta hujjatlashtirib chiqishga"
+      },
+      "correct": "C",
+      "explanation": "9-bosqichda tayyorlangan dizayn foydalanuvchilarga ko‘rsatiladi, undan qanchalik qulay foydalana olayotgani tekshiriladi va fikrlari olinadi.",
+      "source": "I bob, 1.2 (9-bosqich)"
+    },
+    {
+      "id": "b1-t1.2-v2-05",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "hard",
+      "question": "1.2-mavzu oxiridagi «Amaliy topshiriqlar» bo‘limida qaysi vazifa ko‘rsatilmagan?",
+      "options": {
+        "A": "Foydalanuvchining 3 ta ehtiyojini aniqlash",
+        "B": "UCD asosida 3 ta yechim taklif qilish",
+        "C": "Foydalanuvchi profili (Persona) tuzish",
+        "D": "HTML5 va CSS3 da tayyor sayt kodini yozish"
+      },
+      "correct": "D",
+      "explanation": "1.2-mavzu amaliy topshiriqlari: 3 ta ehtiyoj aniqlash, UCD asosida 3 ta yechim taklif qilish, Persona tuzish va User Journey Map chizish. HTML5/CSS3 kodi kiritilmagan.",
+      "source": "I bob, 1.2 (Amaliy topshiriqlar)"
+    },
+    {
+      "id": "b1-t1.2-v2-06",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "easy",
+      "question": "UCDdagi 1-bosqich bilan 2-bosqichning vazifasi nimada farq qiladi?",
+      "options": {
+        "A": "1-bosqich loyiha kim uchunligini, 2-bosqich uning muammolarini aniqlaydi",
+        "B": "1-bosqich tadqiqot o‘tkazadi, 2-bosqich esa yakuniy xulosani chiqarib beradi",
+        "C": "1-bosqich Wireframe chizadi, 2-bosqich esa sinov fikrlarini jamlab yozadi",
+        "D": "1-bosqich empatiya xaritasi tuzadi, 2-bosqich esa persona profili yaratadi"
+      },
+      "correct": "A",
+      "explanation": "1-bosqich loyiha mavzusi va maqsadli foydalanuvchini belgilasa, 2-bosqich foydalanuvchilar duch kelayotgan aniq muammolarni aniqlaydi.",
+      "source": "I bob, 1.2 (1–2-bosqichlar)"
+    },
+    {
+      "id": "b1-t1.2-v2-07",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "7-bosqich (Yechim g‘oyalari) va 8-bosqich (Wireframe/prototip) natijalari qanday farqlanadi?",
+      "options": {
+        "A": "7-bosqichda kod yozib chiqiladi, 8-bosqichda savdo hisoboti to‘liq tayyorlanadi",
+        "B": "7-bosqichda intervyu o‘tkaziladi, 8-bosqichda so‘rovnoma varag‘i tarqatiladi",
+        "C": "7-bosqichda g‘oyalar ishlanadi, 8-bosqichda soddalashtirilgan maket yasaladi",
+        "D": "Ikkala bosqichda ham faqat foydalanuvchi yoshi va maqsadi qayd qilib qo‘yiladi"
+      },
+      "correct": "C",
+      "explanation": "7-bosqichda muammolar asosida qulaylik beruvchi g‘oyalar ishlab chiqiladi, 8-bosqichda esa shu g‘oyalar asosida Wireframe yoki interaktiv prototip tayyorlanadi.",
+      "source": "I bob, 1.2 (7–8-bosqichlar)"
+    },
+    {
+      "id": "b1-t1.2-v2-08",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "6-bosqich (Empatiya xaritasi) va 10-bosqich (Takomillashtirish va xulosa) UCD jarayonidagi o‘rni bilan qanday farqlanadi?",
+      "options": {
+        "A": "6-bosqich yakunda dizaynni yaxshilaydi, 10-bosqich esa boshida yangi mavzu tanlab beradi",
+        "B": "6-bosqich yechimdan oldin tushunishga, 10-bosqich sinovdan keyin yaxshilashga xizmat qiladi",
+        "C": "Ikkala bosqich ham faqat Wireframe chizilayotgan paytda parallel ravishda olib boriladi",
+        "D": "6-bosqich dasturiy vositani, 10-bosqich esa barcha texnik vositalarni to‘liq belgilab beradi"
+      },
+      "correct": "B",
+      "explanation": "Empatiya xaritasi yechim g‘oyalaridan oldin foydalanuvchini chuqurroq tushunish uchun tuziladi, 10-bosqich esa testingdan so‘ng dizaynni yaxshilab yakuniy xulosa beradi.",
+      "source": "I bob, 1.2 (6- va 10-bosqichlar)"
+    },
+    {
+      "id": "b1-t1.2-v2-09",
+      "variant": 2,
+      "type": "case",
+      "difficulty": "medium",
+      "question": "Jamoa o‘rtacha foydalanuvchi obrazini yaratdi, endi esa foydalanuvchi nimadan shikoyat qilishi va nimani his qilishini chuqurroq tushunmoqchi. Qaysi bosqichni bajarishi kerak?",
+      "options": {
+        "A": "1-bosqich — loyiha mavzusini qaytadan belgilash",
+        "B": "3-bosqich — faqat dastlabki texnik vositalarni yig‘ish",
+        "C": "8-bosqich — sinovsiz to‘g‘ridan-to‘g‘ri yakuniy maket chizish",
+        "D": "6-bosqich — empatiya xaritasini tuzish"
+      },
+      "correct": "D",
+      "explanation": "Persona (5-bosqich) dan keyin 6-bosqichda empatiya xaritasi tuzilib, foydalanuvchining o‘yi, his-tuyg‘usi, harakati va shikoyatlari yoziladi.",
+      "source": "I bob, 1.2 (5–6-bosqichlar)"
+    },
+    {
+      "id": "b1-t1.2-v2-10",
+      "variant": 2,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Dizaynerlar yechim g‘oyalarini (7-bosqich) ishlab chiqishdi. Foydalanuvchilar bilan sinovdan (9-bosqich) oldin foydalanuvchi oqimini tekshirish uchun ular nima qilishlari kerak?",
+      "options": {
+        "A": "Sinov bosqichini bekor qilib, barcha g‘oyalarni faqat matnli hujjatda qoldirish",
+        "B": "10-bosqichga sakrab o‘tib, yakuniy xulosani sinovdan oldin yozib qo‘yish",
+        "C": "4-bosqichga qaytib, ma’lumotlarni yig‘masdan yangi persona yaratib chiqish",
+        "D": "8-bosqichda sahifalarning Wireframe maketi yoki interaktiv prototipini tayyorlash"
+      },
+      "correct": "D",
+      "explanation": "7-bosqichdan so‘ng va 9-bosqichdagi sinovdan oldin 8-bosqich keladi: unda foydalanuvchi oqimini tekshirish uchun Wireframe yoki interaktiv prototip tayyorlanadi.",
+      "source": "I bob, 1.2 (7–9-bosqichlar)"
+    }
+  ]
+}

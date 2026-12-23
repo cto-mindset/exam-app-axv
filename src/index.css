@@ -1,0 +1,195 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+
+  /* Neutrals — Light */
+  --bg: #FAFAFA;
+  --surface: #FFFFFF;
+  --surface-subtle: #F4F4F5;
+  --surface-hover: #ECECEE;
+  --border: #E4E4E7;
+  --border-strong: #D4D4D8;
+  --text: #09090B;
+  --text-secondary: #52525B;
+  --text-muted: #63636B;
+
+  /* Primary Accent — Restrained Indigo */
+  --accent: #4F46E5;
+  --accent-hover: #4338CA;
+  --accent-soft: #EEF2FF;
+  --accent-border: #C7D2FE;
+  --accent-fg: #3730A3;
+  --accent-on: #FFFFFF;
+
+  /* Semantic Status — WCAG AA calibrated */
+  --success: #047857;
+  --success-bar: #059669;
+  --success-soft: #ECFDF5;
+  --success-border: #A7F3D0;
+  --success-fg: #065F46;
+
+  --danger: #BE123C;
+  --danger-bar: #E11D48;
+  --danger-soft: #FFF1F2;
+  --danger-border: #FECDD3;
+  --danger-fg: #9F1239;
+
+  --warning: #B45309;
+  --warning-bar: #D97706;
+  --warning-soft: #FFFBEB;
+  --warning-border: #FDE68A;
+  --warning-fg: #92400E;
+
+  /* Typography */
+  --font-sans: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Elevation — subtle offset only */
+  --shadow-xs: 0 1px 2px rgba(9, 9, 11, 0.04);
+  --shadow-overlay: 0 12px 32px -8px rgba(9, 9, 11, 0.16), 0 2px 6px rgba(9, 9, 11, 0.06);
+}
+
+.dark {
+  color-scheme: dark;
+
+  /* Neutrals — Deep eye-friendly dark (no pure #000 or harsh #FFF) */
+  --bg: #09090B;
+  --surface: #111113;
+  --surface-subtle: #18181B;
+  --surface-hover: #222226;
+  --border: #27272A;
+  --border-strong: #3F3F46;
+  --text: #F4F4F5;
+  --text-secondary: #A1A1AA;
+  --text-muted: #8B8B94;
+
+  /* Primary Accent — Indigo (Dark, AA >= 5.7:1 with #F4F4F5) */
+  --accent: #4F46E5;
+  --accent-hover: #6366F1;
+  --accent-soft: rgba(99, 102, 241, 0.14);
+  --accent-border: rgba(129, 140, 248, 0.36);
+  --accent-fg: #A5B4FC;
+  --accent-on: #F4F4F5;
+
+  /* Semantic Status — Dark */
+  --success: #34D399;
+  --success-bar: #10B981;
+  --success-soft: rgba(16, 185, 129, 0.12);
+  --success-border: rgba(52, 211, 153, 0.32);
+  --success-fg: #6EE7B7;
+
+  --danger: #FB7185;
+  --danger-bar: #F43F5E;
+  --danger-soft: rgba(244, 63, 94, 0.12);
+  --danger-border: rgba(251, 113, 133, 0.32);
+  --danger-fg: #FDA4AF;
+
+  --warning: #FBBF24;
+  --warning-bar: #F59E0B;
+  --warning-soft: rgba(245, 158, 11, 0.12);
+  --warning-border: rgba(251, 191, 36, 0.32);
+  --warning-fg: #FCD34D;
+
+  /* Elevation — subtle on dark */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-overlay: 0 16px 40px -10px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.04);
+}
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-sans);
+    caret-color: var(--accent);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: var(--accent-soft);
+    color: var(--accent-fg);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  button:not(:disabled),
+  select:not(:disabled),
+  [role="switch"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  /* Subtle themed scrollbars */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border-strong) transparent;
+  }
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.studio-shadow {
+  box-shadow: var(--shadow-xs);
+}
+
+.overlay-shadow {
+  box-shadow: var(--shadow-overlay);
+}
+
+/* Hide scrollbars on horizontal segmented tab bar while keeping scroll working */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes shimmer-pulse {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 1; }
+}
+.skeleton {
+  background-color: var(--surface-subtle);
+  animation: shimmer-pulse 1.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton {
+    animation: none;
+    opacity: 0.7;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  html,
+  body {
+    background: #FFFFFF !important;
+    color: #09090B !important;
+  }
+  .print-card {
+    background: #FFFFFF !important;
+    box-shadow: none !important;
+    border-color: #D4D4D8 !important;
+    break-inside: avoid;
+  }
+}

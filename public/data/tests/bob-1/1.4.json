@@ -1,0 +1,329 @@
+{
+  "schema_version": "1.0",
+  "chapter": 1,
+  "topic": "1.4",
+  "title": "Veb-ilova uchun foydalanuvchi yo‘lini (user journey) chizish",
+  "source_md": "chapters/topics/1.4.md",
+  "questions": [
+    {
+      "id": "b1-t1.4-v1-01",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "1-bosqichga ko‘ra, veb-ilovaning umumiy maqsadini aniqlashda qaysi jihatlar belgilanadi?",
+      "options": {
+        "A": "Saytga kirish sababi, kutilgan natija va hal qilinadigan muammo",
+        "B": "Faqat sayt ranglari, shrift turi, hoshiya va tugma balandligi",
+        "C": "Server xotirasi, dasturlash tili va domen amal qilish muddati",
+        "D": "Reklama bannerlari soni va do‘kon hamkorlarining to‘liq ro‘yxati"
+      },
+      "correct": "A",
+      "explanation": "1-bosqichda foydalanuvchi saytga nima sabab bilan kirishi, undan qanday natija kutishi va qaysi muammo hal qilinishi belgilanadi.",
+      "source": "I bob, 1.4 (1-bosqich)"
+    },
+    {
+      "id": "b1-t1.4-v1-02",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "3-bosqichda veb-ilovaga kirish nuqtasi sifatida qaysi variantlar ko‘rsatilgan?",
+      "options": {
+        "A": "Printer kabeli, fleshka yoki lokal kompyuterdagi fayl papkasi",
+        "B": "Kompyuter BIOS sozlamalari oynasi yoki tizim buyruqlar satri",
+        "C": "Faqat bosma qog‘oz katalog va oddiy telefon qo‘ng‘irog‘i",
+        "D": "Google qidiruvi, reklama havolasi, ijtimoiy tarmoq yoki manzil"
+      },
+      "correct": "D",
+      "explanation": "3-bosqichda kirish nuqtasi sifatida Google qidiruvi, reklama havolasi, ijtimoiy tarmoq yoki to‘g‘ridan-to‘g‘ri sayt manzili keltirilgan.",
+      "source": "I bob, 1.4 (3-bosqich)"
+    },
+    {
+      "id": "b1-t1.4-v1-03",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "1.2-jadvaldagi shartli foydalanuvchi Aziza Karimovaning asosiy maqsadi nima?",
+      "options": {
+        "A": "Kerakli mahsulotni 3–5 daqiqada topib sotib olish",
+        "B": "Ilovada murakkab sozlamalarni uzoq o‘rganib chiqish",
+        "C": "Kun bo‘yi barcha reklama bannerlarini ko‘rib chiqish",
+        "D": "Do‘kon uchun yangi texnik hujjatlar tayyorlab berish"
+      },
+      "correct": "A",
+      "explanation": "1.2-jadvalning «Maqsadlari» qatorida «Kerakli mahsulotni 3–5 daqiqada topib sotib olish» deb ko‘rsatilgan.",
+      "source": "I bob, 1.4 (1.2-jadval)"
+    },
+    {
+      "id": "b1-t1.4-v1-04",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "4-bosqichda keltirilgan foydalanuvchi harakatlarining to‘g‘ri ketma-ketligini tanlang.",
+      "options": {
+        "A": "Checkout → Saytga kirish → Savatcha → Qidirish → Mahsulotni ko‘rish → Sahifa",
+        "B": "Saytga kirish → Ko‘rish → Qidirish/filtrlash → Mahsulot sahifasi → Savat → Buyurtma",
+        "C": "Qidirish → Buyurtma berish → Saytga kirish → Savatga qo‘shish → Mahsulotni ko‘rish",
+        "D": "Savatga qo‘shish → Saytga kirish → Filtrlash → Buyurtma berish → Sahifani ochish"
+      },
+      "correct": "B",
+      "explanation": "4-bosqich misol bosqichlari: 1) Saytga kirish, 2) Mahsulotlarni ko‘rish, 3) Qidirish/filtrlash, 4) Mahsulot sahifasini ochish, 5) Savatchaga qo‘shish, 6) Buyurtma berish (checkout).",
+      "source": "I bob, 1.4 (4-bosqich)"
+    },
+    {
+      "id": "b1-t1.4-v1-05",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "hard",
+      "question": "7-bosqichda foydalanuvchi yo‘li vizual shaklda qaysi vosita va unsurlar yordamida chiziladi?",
+      "options": {
+        "A": "Figma, Miro yoki qog‘ozda bloklar va yo‘naltiruvchi o‘qlar bilan",
+        "B": "Faqat matnli Word hujjatida raqamsiz uzun abzats ko‘rinishida",
+        "C": "Excel jadvalida faqat moliyaviy formulalar va ustunlar bilan",
+        "D": "VS Code muharririda server konfiguratsiya fayllari yordamida"
+      },
+      "correct": "A",
+      "explanation": "7-bosqichda foydalanuvchi yo‘li Figma, Miro yoki qog‘ozda bloklar va yo‘naltiruvchi o‘qlar yordamida vizual shaklda chizilishi yozilgan.",
+      "source": "I bob, 1.4 (7-bosqich)"
+    },
+    {
+      "id": "b1-t1.4-v1-06",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "easy",
+      "question": "1.4-mavzudagi 2-bosqich bilan 3-bosqich o‘rtasidagi asosiy farq nimada?",
+      "options": {
+        "A": "2-bosqich yakuniy xulosani yozadi, 3-bosqich esa bloklarni chizadi",
+        "B": "2-bosqich foydalanuvchi turini, 3-bosqich kirish nuqtasini belgilaydi",
+        "C": "2-bosqich muammoni hal qilib beradi, 3-bosqich esa ilovani yuklaydi",
+        "D": "Ikkala bosqich ham faqat to‘lov oynasi rangini tanlab joylashtiradi"
+      },
+      "correct": "B",
+      "explanation": "2-bosqichda asosiy foydalanuvchi turi tavsiflanadi, 3-bosqichda esa uning veb-ilovaga kirish nuqtasi belgilanadi.",
+      "source": "I bob, 1.4 (2–3-bosqichlar)"
+    },
+    {
+      "id": "b1-t1.4-v1-07",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "4-bosqich bilan 5-bosqich bir-biridan qanday jihat bilan ajralib turadi?",
+      "options": {
+        "A": "4-bosqichda ranglar palitrasi, 5-bosqichda shrift o‘lchami hamda bezaklar tanlab olinadi",
+        "B": "4-bosqichda foydalanuvchi yoshi, 5-bosqichda qurilma turi hamda modeli yozib chiqiladi",
+        "C": "4-bosqichda harakatlar ketma-ketligi, 5-bosqichda holat va his-tuyg‘ular tahlil qilinadi",
+        "D": "4-bosqichda yakuniy xulosa, 5-bosqichda ijtimoiy tarmoq reklama havolasi berib o‘tiladi"
+      },
+      "correct": "C",
+      "explanation": "4-bosqichda foydalanuvchining asosiy harakatlari ketma-ket yoziladi, 5-bosqichda esa har bir qadamdagi holat, his-tuyg‘u va qulaylik/muammo aniqlanadi.",
+      "source": "I bob, 1.4 (4–5-bosqichlar)"
+    },
+    {
+      "id": "b1-t1.4-v1-08",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "User journey yaratishda 6-bosqich bilan 8-bosqichning vazifasi qanday farqlanadi?",
+      "options": {
+        "A": "6-bosqichda ilova maqsadi belgilanadi, 8-bosqichda kirish nuqtasi tanlab olinadi",
+        "B": "6-bosqichda foydalanuvchi turi tanlanadi, 8-bosqichda o‘qli bloklar chiziladi",
+        "C": "6-bosqichda jadval to‘ldiriladi, 8-bosqichda reklama byudjeti hisoblab chiqiladi",
+        "D": "6-bosqichda muammo va yaxshilash imkoniyatlari, 8-bosqichda yakuniy xulosa yoziladi"
+      },
+      "correct": "D",
+      "explanation": "6-bosqichda qaysi bosqichni soddalashtirish va qanday element qo‘shish belgilanadi, 8-bosqichda esa veb-ilovani takomillashtirish bo‘yicha yakuniy xulosa bayon etiladi.",
+      "source": "I bob, 1.4 (6- va 8-bosqichlar)"
+    },
+    {
+      "id": "b1-t1.4-v1-09",
+      "variant": 1,
+      "type": "case",
+      "difficulty": "medium",
+      "question": "Aziza Karimova (1.2-jadval) kabi smartfondan yo‘lda foydalanuvchi uchun qanday interfeys dizayni afzal ko‘rilgan?",
+      "options": {
+        "A": "Ko‘p matnli, murakkab funksiyali va kichik tugmali sahifa ko‘rinishi",
+        "B": "Faqat katta jadval va uzoq ro‘yxatlardan tashkil topgan menyu",
+        "C": "Oddiy, tushunarli, katta tugmalari bor va kam matnli interfeys",
+        "D": "Ko‘p bosqichli buyurtma va keng reklama oynalariga ega interfeys"
+      },
+      "correct": "C",
+      "explanation": "1.2-jadvalning «Afzal ko‘rgan interfeys» qatorida «Oddiy, tushunarli, katta tugmalar, kam matn» deb ko‘rsatilgan.",
+      "source": "I bob, 1.4 (1.2-jadval)"
+    },
+    {
+      "id": "b1-t1.4-v1-10",
+      "variant": 1,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Xaridor yo‘li tahlilida buyurtma berish ko‘p bosqichli ekani tushunmovchilik tug‘dirayotgani ma’lum bo‘ldi. Qaysi bosqichda uni soddalashtirish chorasi belgilanadi?",
+      "options": {
+        "A": "1-bosqich — faqat umumiy maqsadni qayta yozib tasdiqlash bosqichida",
+        "B": "3-bosqich — reklama havolasini o‘zgartirib yangilash bosqichida",
+        "C": "5-bosqich — faqat foydalanuvchining yoshini aniqlash bosqichida",
+        "D": "6-bosqich — muammolar va yaxshilash imkoniyatlarini yozishda"
+      },
+      "correct": "D",
+      "explanation": "6-bosqichda aniqlangan muammolar va yaxshilash imkoniyatlari yozilib, qaysi bosqichni soddalashtirish yoki qaysi elementni qo‘shish kerakligi belgilanadi.",
+      "source": "I bob, 1.4 (6-bosqich)"
+    },
+    {
+      "id": "b1-t1.4-v2-01",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "User journey amaliy ishini bajarish uchun tavsiya etilgan dastur qaysi?",
+      "options": {
+        "A": "Microsoft Word yoki Notepad",
+        "B": "Figma yoki FigJam",
+        "C": "Adobe Premiere yoki Audition",
+        "D": "Excel yoki PowerPoint"
+      },
+      "correct": "B",
+      "explanation": "1.4-mavzuning «Dasturiy vositalar» ro‘yxatida Figma yoki FigJam ko‘rsatilgan.",
+      "source": "I bob, 1.4 (Kerakli vositalar)"
+    },
+    {
+      "id": "b1-t1.4-v2-02",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "2-bosqichda asosiy foydalanuvchi turini tavsiflashda nimalar ko‘rsatiladi?",
+      "options": {
+        "A": "Faqat saytning texnik arxitekturasi va dasturlash tili haqida ma’lumot",
+        "B": "Kompaniyaning yillik savdo rejasi va xodimlarining umumiy soni",
+        "C": "Yoshi, tajribasi, ehtiyojlari va qurilmadan foydalanish odatlari",
+        "D": "Omborxonadagi mahsulot qoldig‘i va logistika xizmatlari narxlari"
+      },
+      "correct": "C",
+      "explanation": "2-bosqichga ko‘ra, foydalanuvchining yoshi, tajribasi, ehtiyojlari va qurilmadan foydalanish odatlari tavsiflanib, user journey kim uchun chizilayotgani aniqlanadi.",
+      "source": "I bob, 1.4 (2-bosqich)"
+    },
+    {
+      "id": "b1-t1.4-v2-03",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "1.2-jadvalga ko‘ra, Aziza Karimovaning muammolari (pain points) qatorida qaysilari keltirilgan?",
+      "options": {
+        "A": "Katta tugmalar, kam matn va tezkor qidiruv funksiyasining mavjudligi",
+        "B": "Uzoq ro‘yxatlar, chalkash menyu, ko‘p bosqichli buyurtma, sekin sayt",
+        "C": "Telegram va Instagram ilovalarining telefonda muntazam o‘rnatilganligi",
+        "D": "Mahsulotni 3–5 daqiqada topish va oson to‘lov qilish imkoniyati"
+      },
+      "correct": "B",
+      "explanation": "1.2-jadvalning «Muammolari (pain points)» qatorida uzoq ro‘yxatlar, chalkash menyu, ko‘p bosqichli buyurtma va sekin ishlaydigan sayt ko‘rsatilgan.",
+      "source": "I bob, 1.4 (1.2-jadval)"
+    },
+    {
+      "id": "b1-t1.4-v2-04",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "5-bosqichda har bir qadam bo‘yicha nimalar aniqlanadi va tahlil qilinadi?",
+      "options": {
+        "A": "Foydalanuvchining holati, his-tuyg‘usi, qulaylik va tushunmovchilik joylari",
+        "B": "Sayt sahifalarining SEO kalit so‘zlari va domen nomining bozor qiymati",
+        "C": "Faqat chizmadagi bloklarning rangi va o‘qlarning umumiy qalinlik o‘lchami",
+        "D": "Kuryerlarning mahsulotni yetkazib berish vaqti va barcha yo‘l xarajatlari"
+      },
+      "correct": "A",
+      "explanation": "5-bosqichda foydalanuvchining holati va his-tuyg‘ulari, qayerda qulaylik borligi va qayerda muammo yoki tushunmovchilik yuzaga kelishi tahlil qilinadi.",
+      "source": "I bob, 1.4 (5-bosqich)"
+    },
+    {
+      "id": "b1-t1.4-v2-05",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "hard",
+      "question": "User journey yaratishning 8-bosqichida (Yakuniy xulosa) nima bayon etiladi?",
+      "options": {
+        "A": "Foydalanuvchining yoshi va yashash manzili qayta yozib chiqiladi",
+        "B": "Faqat saytga kirish nuqtalari soni to‘liq hisoblab chiqiladi",
+        "C": "Foydalanuvchi yo‘li asosida veb-ilovani qanday takomillashtirish",
+        "D": "Tashqi reklama xarajatlari va chegirma foizlari belgilab qo‘yiladi"
+      },
+      "correct": "C",
+      "explanation": "8-bosqichda foydalanuvchi yo‘li asosida veb-ilovani qanday takomillashtirish yoki qayta dizayn qilish mumkinligi qisqacha bayon etiladi.",
+      "source": "I bob, 1.4 (8-bosqich)"
+    },
+    {
+      "id": "b1-t1.4-v2-06",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "easy",
+      "question": "1.2-jadvalda «Asosiy ehtiyojlari» va «Texnologik odatlari» qatorlari nimasi bilan farqlanadi?",
+      "options": {
+        "A": "Ikkalasi ham faqat foydalanuvchining kasbi va yoshini batafsil ko‘rsatib beradi",
+        "B": "Ehtiyojlarda tezkor xarid/to‘lov, odatlarda Telegram, Instagram va qidiruv berilgan",
+        "C": "Ehtiyojlarda smartfon modeli, odatlarda esa oylik internet to‘lov narxi yozilgan",
+        "D": "Ehtiyojlarda reklama havolasi, odatlarda esa yakuniy xulosa qisqacha qayd etilgan"
+      },
+      "correct": "B",
+      "explanation": "1.2-jadvalda asosiy ehtiyojlar — tez mahsulot topish, buyurtma va to‘lov; texnologik odatlar — Telegram, Instagram orqali ko‘rish va tezkor qidiruvdan foydalanish.",
+      "source": "I bob, 1.4 (1.2-jadval)"
+    },
+    {
+      "id": "b1-t1.4-v2-07",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "1-bosqich (umumiy maqsad) bilan 4-bosqich (harakatlar ro‘yxati) ning user journeydagi roli qanday farqlanadi?",
+      "options": {
+        "A": "1-bosqich bloklarni chizadi, 4-bosqich esa yakuniy xulosani yozadi",
+        "B": "1-bosqich kirish nuqtasini, 4-bosqich esa foydalanuvchi his-tuyg‘usini beradi",
+        "C": "1-bosqich nega kirishini, 4-bosqich saytda qaysi qadamlarni bajarishini ochadi",
+        "D": "Ikkala bosqich ham faqat jadvaldagi pain points ro‘yxatini takrorlaydi"
+      },
+      "correct": "C",
+      "explanation": "1-bosqich foydalanuvchining saytga kirish sababi va kutilgan natijasini belgilaydi, 4-bosqich esa sayt ichidagi barcha asosiy harakatlarni ketma-ket yozib chiqadi.",
+      "source": "I bob, 1.4 (1- va 4-bosqichlar)"
+    },
+    {
+      "id": "b1-t1.4-v2-08",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "User journey tuzishda 6-bosqich bilan 7-bosqichning ketma-ketlikdagi farqi qaysi javobda to‘g‘ri?",
+      "options": {
+        "A": "6-bosqichda chizma yaratiladi, 7-bosqichda esa muammolar ro‘yxati boshlanadi",
+        "B": "6-bosqichda foydalanuvchi tanlanadi, 7-bosqichda kirish nuqtasi aniqlanadi",
+        "C": "6-bosqichda yakuniy xulosa yoziladi, 7-bosqichda esa maqsad belgilanadi",
+        "D": "6-bosqichda yaxshilashlar yoziladi, 7-bosqichda yo‘l vizual shaklda chiziladi"
+      },
+      "correct": "D",
+      "explanation": "6-bosqichda muammolar va yaxshilash imkoniyatlari belgilanib, shundan so‘ng 7-bosqichda foydalanuvchi yo‘li bloklar va o‘qlar bilan vizual chiziladi.",
+      "source": "I bob, 1.4 (6–7-bosqichlar)"
+    },
+    {
+      "id": "b1-t1.4-v2-09",
+      "variant": 2,
+      "type": "case",
+      "difficulty": "medium",
+      "question": "Talaba Instagram’dagi reklama havolasini bosib onlayn do‘konga kirdi va mahsulotlarni ko‘ra boshladi. Havolani bosish bosqichi 1.4-mavzuda qanday nomlanadi?",
+      "options": {
+        "A": "Veb-ilovaga kirish nuqtasi (3-bosqich)",
+        "B": "Foydalanuvchi his-tuyg‘usi tahlili (5-bosqich)",
+        "C": "Vizual chizma yaratish qismi (7-bosqich)",
+        "D": "Yakuniy xulosa chiqarish (8-bosqich)"
+      },
+      "correct": "A",
+      "explanation": "3-bosqichga ko‘ra, ijtimoiy tarmoq yoki reklama havolasi foydalanuvchining veb-ilovaga kirish nuqtasi hisoblanadi.",
+      "source": "I bob, 1.4 (3-bosqich)"
+    },
+    {
+      "id": "b1-t1.4-v2-10",
+      "variant": 2,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "O‘rta tajribali mobil foydalanuvchi uchun maktab elektron jurnali user journey’sini tuzayotganda 1.2-jadval namunasi asosida qaysi yondashuv to‘g‘ri?",
+      "options": {
+        "A": "Ko‘p bosqichli menyu va mayda matnli murakkab shakllar qo‘shish",
+        "B": "Uzoq ro‘yxatlarni kengaytirib, qidiruv funksiyasini olib tashlash",
+        "C": "Faqat katta kompyuter ekraniga mos qilib, smartfonni inobatga olmaslik",
+        "D": "Tezkor kirish, oddiy navigatsiya va kam matnli katta tugmalar qo‘llash"
+      },
+      "correct": "D",
+      "explanation": "1.2-jadvalda o‘rta tajribali mobil foydalanuvchi murakkab funksiyalarni yoqtirmasligi, oddiy, tushunarli, katta tugmali, kam matnli va tezkor qidiruvli interfeysni afzal ko‘rishi yozilgan.",
+      "source": "I bob, 1.4 (1.2-jadval, Amaliy topshiriq)"
+    }
+  ]
+}

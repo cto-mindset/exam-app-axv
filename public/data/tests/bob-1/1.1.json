@@ -1,0 +1,329 @@
+{
+  "schema_version": "1.0",
+  "chapter": 1,
+  "topic": "1.1",
+  "title": "UX dizaynning strategik roli va biznes maqsadlari bilan uyg‘unlashuvi",
+  "source_md": "chapters/topics/1.1.md",
+  "questions": [
+    {
+      "id": "b1-t1.1-v1-01",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "1-bob umumiy ma’lumotiga ko‘ra, UX (User Experience) dizayn qanday jarayon sifatida ta’riflangan?",
+      "options": {
+        "A": "Foydalanuvchining mahsulot bilan bog‘liq barcha tajribasini rejalashtirish jarayoni",
+        "B": "Faqat saytdagi tugmalar shakli va ranglar uyg‘unligini bezashga qaratilgan jarayon",
+        "C": "Ilova serverlari va ma’lumotlar bazasini tez ishlashi uchun sozlash texnik jarayoni",
+        "D": "Kompaniyaning barcha marketing va ijtimoiy tarmoq reklamalarini boshqarish jarayoni"
+      },
+      "correct": "A",
+      "explanation": "1-bob umumiy ma’lumotiga ko‘ra, UX dizayn foydalanuvchining mahsulot bilan bog‘liq barcha tajribasini rejalashtirish jarayonidir va faqat ranglar yoki tugmalar bilan cheklanmaydi.",
+      "source": "I bob, 1.1 (Umumiy ma’lumot)"
+    },
+    {
+      "id": "b1-t1.1-v1-02",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "1.1-mavzu amaliy qismini bajarish uchun qaysi dasturiy vositalar ko‘rsatilgan?",
+      "options": {
+        "A": "Adobe XD yoki Photoshop dasturlari",
+        "B": "Google Docs yoki Word matn muharriri",
+        "C": "Figma Jam yoki Miro taxta dasturlari",
+        "D": "Visual Studio Code muharrir dasturi"
+      },
+      "correct": "B",
+      "explanation": "1.1-mavzuning «Kerakli vositalar» bo‘limida dasturiy vosita sifatida faqat Google Docs / Word ko‘rsatilgan.",
+      "source": "I bob, 1.1 (Kerakli vositalar)"
+    },
+    {
+      "id": "b1-t1.1-v1-03",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "Online shop loyihasining 1-bosqichida belgilangan asosiy biznes maqsadlaridan biri qaysi?",
+      "options": {
+        "A": "Mahsulot sahifalaridagi texnik kod hajmini qisqartirish",
+        "B": "Reklama bannerlari sonini ikki barobarga ko‘paytirish",
+        "C": "Savatga qo‘shilgan mahsulotlar sonini ko‘paytirish",
+        "D": "Faqat kompyuter versiyasi uchun interfeys yaratish"
+      },
+      "correct": "C",
+      "explanation": "1-bosqichda belgilangan 4 ta biznes maqsadidan biri savatga qo‘shilgan mahsulotlar sonini ko‘paytirishdir.",
+      "source": "I bob, 1.1 (1-bosqich)"
+    },
+    {
+      "id": "b1-t1.1-v1-04",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "2-bosqichga ko‘ra, foydalanuvchi online shopga kirganda qaysi savollarga tez javob topishi kerak?",
+      "options": {
+        "A": "Sayt qaysi dasturlash tilida yozilgani va serveri qayerdaligi",
+        "B": "Do‘kon direktori kimligi va ofisning ish tartibi haqidagi xabar",
+        "C": "Raqobatchi saytlardagi o‘rtacha savdo hajmi va daromad ko‘rsatkichi",
+        "D": "Mahsulotni qayerdan topish, ma’lumot yetarliligi va xarid osonligi"
+      },
+      "correct": "D",
+      "explanation": "2-bosqichda foydalanuvchi mahsulotni qayerdan topish, narx va ma’lumot yetarliligi hamda xarid jarayoni qanchalik osonligiga tez javob topishi lozimligi yozilgan.",
+      "source": "I bob, 1.1 (2-bosqich)"
+    },
+    {
+      "id": "b1-t1.1-v1-05",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "hard",
+      "question": "Online shop loyihasining 4-bosqichida (Natijani baholash) UX yondashuvning asosiy samarasi nimada ko‘rinadi?",
+      "options": {
+        "A": "Foydalanuvchi kamroq harakat bilan maqsadiga yetib xaridni yakunlashida",
+        "B": "Saytda bir nechta murakkab qo‘shimcha sahifalar hamda formalar paydo bo‘lishida",
+        "C": "Interfeysda faqat dekorativ rasmlar, shriftlar va bannerlar ko‘payishida",
+        "D": "Foydalanuvchidan har bir qadamda ko‘proq shaxsiy ma’lumot so‘ralishida"
+      },
+      "correct": "A",
+      "explanation": "4-bosqichda foydalanuvchi kamroq harakat bilan kerakli mahsulotga yetib borishi va xaridni yakunlashi biznes samaradorligini oshirishi ta’kidlangan.",
+      "source": "I bob, 1.1 (4-bosqich)"
+    },
+    {
+      "id": "b1-t1.1-v1-06",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "easy",
+      "question": "Matnga ko‘ra, yaxshi rejalashtirilgan UX va noto‘g‘ri rejalashtirilgan UX biznesga ta’siri bilan qanday farqlanadi?",
+      "options": {
+        "A": "Yaxshi UX ranglarni yangilaydi, noto‘g‘ri UX esa shriftlarni kichraytiradi",
+        "B": "Yaxshi UX sotuvlarni oshiradi, noto‘g‘ri UX esa yo‘qotishlarga olib keladi",
+        "C": "Yaxshi UX sayt tezligini pasaytiradi, noto‘g‘ri UX esa trafikni oshiradi",
+        "D": "Ikkala holat ham biznes daromadi va sotuvlariga mutlaqo ta’sir ko‘rsatmaydi"
+      },
+      "correct": "B",
+      "explanation": "1-bob umumiy ma’lumotida yaxshi UX foydalanuvchilar soni va sotuvlarni oshirishi, noto‘g‘ri UX esa saytdan chiqib ketish va biznes yo‘qotishlariga olib kelishi ko‘rsatilgan.",
+      "source": "I bob, 1.1 (Umumiy ma’lumot)"
+    },
+    {
+      "id": "b1-t1.1-v1-07",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "3-bosqichda keltirilgan qidiruv paneli va soddalashtirilgan tekshirish jarayonining biznesga xizmati nimada farq qiladi?",
+      "options": {
+        "A": "Ikkalasi ham faqat saytning vizual bezagini yaxshilash vazifasini bajaradi",
+        "B": "Qidiruv paneli to‘lovni tasdiqlaydi, tekshirish jarayoni esa tovarni qidirib beradi",
+        "C": "Qidiruv mahsulot topishni tezlatadi, soddalashtirilgan tekshirish xaridni yakunlaydi",
+        "D": "Qidiruv paneli xaridni bekor qiladi, tekshirish jarayoni esa reklama oynasini ochadi"
+      },
+      "correct": "C",
+      "explanation": "3-bosqichga ko‘ra, qidiruv paneli mahsulotni tez topib savatga qo‘shish ehtimolini oshirsa, soddalashtirilgan tekshirish jarayonida foydalanuvchi charchamay xaridni yakunlaydi.",
+      "source": "I bob, 1.1 (3-bosqich)"
+    },
+    {
+      "id": "b1-t1.1-v1-08",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "Amaliy qismdagi 1-bosqich bilan 2-bosqichning asosiy e’tibor markazi qanday ajralib turadi?",
+      "options": {
+        "A": "1-bosqich dizayn ranglarini tanlaydi, 2-bosqich esa yakuniy xulosani tayyorlaydi",
+        "B": "1-bosqich server xotirasini sozlaydi, 2-bosqich esa savdo hisobotini tuzadi",
+        "C": "1-bosqich prototip chizadi, 2-bosqich esa mobil ilovani sinovdan o‘tkazib beradi",
+        "D": "1-bosqich biznes maqsadlarini, 2-bosqich foydalanuvchi ehtiyojlarini belgilaydi"
+      },
+      "correct": "D",
+      "explanation": "1-bosqich loyihaning biznes maqsadlarini aniqlashga, 2-bosqich esa foydalanuvchi ehtiyojlari va kutgan natijalarini tahlil qilishga qaratilgan.",
+      "source": "I bob, 1.1 (1–2-bosqichlar)"
+    },
+    {
+      "id": "b1-t1.1-v1-09",
+      "variant": 1,
+      "type": "case",
+      "difficulty": "medium",
+      "question": "Internet-do‘kon texnik jihatdan xatosiz ishlayapti, biroq mahsulotni topish va to‘lov bosqichlari chalkash. Matnga ko‘ra, bu qanday oqibatga olib keladi?",
+      "options": {
+        "A": "Foydalanuvchilar saytni tark etib, biznes uchun yo‘qotishlar yuzaga keladi",
+        "B": "Foydalanuvchilar qiziqishi ortib, saytda ko‘proq xaridlar amalga oshiriladi",
+        "C": "Texnik barqarorlik tufayli foydalanuvchilar chalkashliklarga e’tibor bermaydi",
+        "D": "Saytdagi barcha mahsulotlar avtomatik tarzda savatga qo‘shilib boraveradi"
+      },
+      "correct": "A",
+      "explanation": "Matnga ko‘ra, texnik ishlashning o‘zi yetarli emas; mahsulotni topish qiyin yoki xarid jarayoni murakkab bo‘lsa, foydalanuvchi saytdan chiqib ketadi va biznes yo‘qotishga uchraydi.",
+      "source": "I bob, 1.1 (Umumiy ma’lumot, 2-bosqich)"
+    },
+    {
+      "id": "b1-t1.1-v1-10",
+      "variant": 1,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Online shop egasi sotuvlar sonini ko‘paytirmoqchi va 3-bosqich tamoyiliga amal qilmoqda. Qaysi interfeys qarori bu biznes maqsadiga bevosita xizmat qiladi?",
+      "options": {
+        "A": "Mahsulot sahifasiga qo‘shimcha bezakli matnlar va reklama bloklari qo‘yish",
+        "B": "Foydalanuvchini xaridga undaydigan aniq “savatga qo‘shish” tugmasini joylash",
+        "C": "Xarid tugmasini menyuning chuqur qismiga yashirib, sahifani kengaytirish",
+        "D": "Har bir mahsulot haqida faqat qisqa nom qoldirib, narx ma’lumotini olib tashlash"
+      },
+      "correct": "B",
+      "explanation": "3-bosqichda aniq “savatga qo‘shish” tugmasi foydalanuvchini xaridga undashi va sotuvlar ko‘payishiga olib kelishi to‘g‘ridan-to‘g‘ri ko‘rsatilgan.",
+      "source": "I bob, 1.1 (3-bosqich)"
+    },
+    {
+      "id": "b1-t1.1-v2-01",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "Nima uchun bugungi raqamli davrda veb va mobil ilovalarning faqat texnik jihatdan ishlashi yetarli emas?",
+      "options": {
+        "A": "Foydalanuvchilar ko‘plab o‘xshash saytlardan eng qulay va tushunarlisini tanlaydi",
+        "B": "Texnik jihatdan ishlaydigan saytlarda internet tezligi doim juda past bo‘lib qoladi",
+        "C": "Mobil ilovalar faqat rangli animatsiyalar borligida ochilishi mumkin deb qaraladi",
+        "D": "Barcha raqamli xizmatlar bir xil yagona interfeys shablonida ishlashi majburiydir"
+      },
+      "correct": "A",
+      "explanation": "1-bob umumiy ma’lumotida bir xil xizmat taklif qiluvchi saytlar ko‘pligi sabab foydalanuvchilar eng qulay va tushunarli bo‘lganini tanlashi ta’kidlangan.",
+      "source": "I bob, 1.1 (Umumiy ma’lumot)"
+    },
+    {
+      "id": "b1-t1.1-v2-02",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "1.1-mavzuda ko‘rsatilgan texnik vositalar to‘plamini belgilang.",
+      "options": {
+        "A": "Planshet, rangli printer va sinf proyektor qurilmalari",
+        "B": "Kompyuter yoki noutbuk, internet aloqasi, smartfon",
+        "C": "Grafik planshet, mikrofon va veb-kamera to‘plami",
+        "D": "Server bloki, tarmoq routeri va tashqi qattiq disk"
+      },
+      "correct": "B",
+      "explanation": "1.1-mavzuning «Texnik vositalar» ro‘yxatida kompyuter yoki noutbuk, internet aloqasi va smartfon keltirilgan.",
+      "source": "I bob, 1.1 (Kerakli vositalar)"
+    },
+    {
+      "id": "b1-t1.1-v2-03",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "1-bob umumiy ma’lumotiga ko‘ra, UX dizayn qaysi asosiy savollarga javob beradi?",
+      "options": {
+        "A": "Logotip shrifti qaysi oilaga kirishi va fon rangi nechta piksel ekanligi haqida",
+        "B": "Sayt necha soatda ishga tushishi va xosting to‘lovi qancha bo‘lishi haqida",
+        "C": "Foydalanuvchi mahsulotni qanday topishi, qaror qilishi va maqsadga erishishiga",
+        "D": "Mahsulot omborida nechta zaxira nusxa qolgani va yetkazish narxi haqida"
+      },
+      "correct": "C",
+      "explanation": "Matnda UX dizayn foydalanuvchi mahsulotni qanday topishi, qanday qaror qabul qilishi va maqsadiga erishadimi yoki yo‘qmi degan savollarga javob berishi ko‘rsatilgan.",
+      "source": "I bob, 1.1 (Umumiy ma’lumot)"
+    },
+    {
+      "id": "b1-t1.1-v2-04",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "Online shop amaliy qismining 2-bosqichida foydalanuvchi ehtiyojlari asosida qaysi jihatlar rejalashtirilgan?",
+      "options": {
+        "A": "Omborxona hisobi, kuryerlar grafigi va soliq hujjatlari",
+        "B": "Reklama byudjeti, hamkorlik shartnomasi va chegirma kvotasi",
+        "C": "Interfeys tuzilmasi, navigatsiya va funksional elementlar",
+        "D": "Server xavfsizligi, zaxira nusxa va domen nomi muddati"
+      },
+      "correct": "C",
+      "explanation": "2-bosqichda aniqlangan ehtiyojlar asosida interfeys tuzilmasi, navigatsiya va funksional elementlar rejalashtirilgani yozilgan.",
+      "source": "I bob, 1.1 (2-bosqich)"
+    },
+    {
+      "id": "b1-t1.1-v2-05",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "hard",
+      "question": "1.1-mavzudagi amaliy qism bosqichlarining to‘g‘ri ketma-ketligini aniqlang.",
+      "options": {
+        "A": "Natijani baholash → Ehtiyojlarni tahlil qilish → Biznes maqsadlari → UX qarorlar",
+        "B": "Ehtiyojlarni tahlil qilish → UX qarorlar → Natijani baholash → Biznes maqsadlari",
+        "C": "UX qarorlar → Biznes maqsadlari → Natijani baholash → Ehtiyojlarni tahlil qilish",
+        "D": "Biznes maqsadlari → Ehtiyojlarni tahlil qilish → UX qarorlar → Natijani baholash"
+      },
+      "correct": "D",
+      "explanation": "Amaliy qism ketma-ketligi: 1) Biznes maqsadlarini aniqlash, 2) Foydalanuvchi ehtiyojlarini tahlil qilish, 3) UX qarorlarini biznes maqsadlariga bog‘lash, 4) Natijani baholash.",
+      "source": "I bob, 1.1 (1–4-bosqichlar)"
+    },
+    {
+      "id": "b1-t1.1-v2-06",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "easy",
+      "question": "Bugungi kunda UX dizaynga eski tor qarash bilan hozirgi yondashuv o‘rtasidagi farq nimada?",
+      "options": {
+        "A": "Ilgari uni kod yozish deb bilishgan, hozir esa faqat grafik rasm deyiladi",
+        "B": "Ilgari uni faqat printer maketi deyishgan, hozir esa ma’lumotlar bazasi deyiladi",
+        "C": "U faqat vizual dizayn emas, balki strategik biznes vositasi sifatida qaralmoqda",
+        "D": "U strategik vosita emas, balki oddiy reklama matni yozish usuli sanaladi"
+      },
+      "correct": "C",
+      "explanation": "1-bob umumiy ma’lumotida UX dizayn bugungi kunda shunchaki dizayn emas, balki strategik biznes vositasi sifatida qaralayotgani yozilgan.",
+      "source": "I bob, 1.1 (Umumiy ma’lumot)"
+    },
+    {
+      "id": "b1-t1.1-v2-07",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "3-bosqichda qidiruv paneli va aniq “savatga qo‘shish” tugmasining asosiy vazifalari qanday farqlanadi?",
+      "options": {
+        "A": "Qidiruv mahsulotni tez topishga, tugma esa xaridga undash va sotuvga xizmat qiladi",
+        "B": "Qidiruv sotuvni darhol yakunlaydi, tugma esa saytga kirish nuqtasini aniqlaydi",
+        "C": "Qidiruv foydalanuvchi fikrini yig‘adi, tugma esa foydalanuvchi profilini tuzadi",
+        "D": "Ikkala element ham faqat foydalanuvchini saytdan tezroq chiqarishga xizmat qiladi"
+      },
+      "correct": "A",
+      "explanation": "Qidiruv paneli mahsulotni tez topib savatga qo‘shish ehtimolini oshiradi, aniq “savatga qo‘shish” tugmasi esa foydalanuvchini xaridga undaydi va sotuvlarni ko‘paytiradi.",
+      "source": "I bob, 1.1 (3-bosqich)"
+    },
+    {
+      "id": "b1-t1.1-v2-08",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "Amaliy qismdagi 3-bosqich (UX qarorlarni bog‘lash) va 4-bosqich (Natijani baholash) qanday farqlanadi?",
+      "options": {
+        "A": "3-bosqichda biznes maqsadlar rad etiladi, 4-bosqichda yangi dasturlar o‘rnatilib sozlanadi",
+        "B": "3-bosqichda foydalanuvchi tadqiqoti o‘tkaziladi, 4-bosqichda loyiha mavzusi tanlab olinadi",
+        "C": "3-bosqichda so‘rovnoma javoblari yoziladi, 4-bosqichda texnik kodlar to‘liq tekshiriladi",
+        "D": "3-bosqich UX qarorni biznesga bog‘laydi, 4-bosqich erishilgan natijani baholaydi"
+      },
+      "correct": "D",
+      "explanation": "3-bosqichda har bir UX qarori aniq biznes maqsadiga bog‘lanadi, 4-bosqichda esa mazkur yondashuvning interfeys qulayligi va biznes samaradorligiga natijasi baholanadi.",
+      "source": "I bob, 1.1 (3–4-bosqichlar)"
+    },
+    {
+      "id": "b1-t1.1-v2-09",
+      "variant": 2,
+      "type": "case",
+      "difficulty": "medium",
+      "question": "Onlayn do‘kon foydalanuvchilari mahsulot narxi va tavsifi yetarli ekanligiga tez javob topolmayapti. Bu muammoni tahlil qilish 1.1-mavzuning qaysi bosqichiga tegishli?",
+      "options": {
+        "A": "1-bosqich — faqat biznesning foyda rejasini hisoblash bosqichiga",
+        "B": "2-bosqich — foydalanuvchi ehtiyojlarini tahlil qilish bosqichiga",
+        "C": "3-bosqich — qidiruv paneli dizaynini yakuniy tasdiqlash bosqichiga",
+        "D": "4-bosqich — yakuniy sotuvlar natijasini baholash bosqichiga"
+      },
+      "correct": "B",
+      "explanation": "«Narx va mahsulot haqida ma’lumot yetarlimi?» savoli aynan 2-bosqich — foydalanuvchi ehtiyojlarini tahlil qilish qismida ko‘rsatilgan.",
+      "source": "I bob, 1.1 (2-bosqich)"
+    },
+    {
+      "id": "b1-t1.1-v2-10",
+      "variant": 2,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Xaridorlar savatga mahsulot solmoqda, ammo to‘lov bosqichlari chalkashligi sababli xaridni yakunlamayapti. 1.1-mavzu asosida qanday yechim to‘g‘ri?",
+      "options": {
+        "A": "Savatdagi tugmalarni olib tashlab, buyurtmani faqat telefon orqali qabul qilish",
+        "B": "To‘lov oynasidan oldin qo‘shimcha so‘rovnoma va reklama sahifasini kiritish",
+        "C": "Sayt ranglarini yangilab, to‘lovdagi chalkash bosqichlar sonini o‘zgartirmaslik",
+        "D": "To‘lov va tekshirish jarayonini soddalashtirib, foydalanuvchini charchatmaslik"
+      },
+      "correct": "D",
+      "explanation": "Matnda to‘lov bosqichlari chalkash bo‘lmasa xaridni yakunlash ehtimoli yuqori bo‘lishi va soddalashtirilgan tekshirish jarayonida foydalanuvchi charchamasligi bayon etilgan.",
+      "source": "I bob, 1.1 (Umumiy ma’lumot, 3-bosqich)"
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "schema_version": "1.0",
+  "chapter": 3,
+  "topic": "3.3",
+  "title": "Ikonka, tugma va navigatsiya elementlarini dizayni",
+  "source_md": "chapters/topics/3.3.md",
+  "questions": [
+    {
+      "id": "b3-t3.3-v1-01",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "3.3-mavzuning 3.16-rasmida tasvirlangan interfeys dizayni qaysi jarayonga mo‘ljallangan?",
+      "options": {
+        "A": "Ro‘yxatdan o‘tkazish va avtorizatsiya qilish jarayoniga",
+        "B": "Mahsulot kartalarini narx bo‘yicha filtrlash jarayoniga",
+        "C": "Buyurtmani kuryer orqali yetkazib berishni kuzatishga",
+        "D": "Onlayn do‘kon uchun ranglar palitrasini tanlab chiqishga"
+      },
+      "correct": "A",
+      "explanation": "3.3-mavzuda mazkur dizayn foydalanuvchini ro‘yxatdan o‘tkazish va avtorizatsiya qilish jarayoni uchun mo‘ljallangani yozilgan.",
+      "source": "III bob, 3.3 (3.16-rasm)"
+    },
+    {
+      "id": "b3-t3.3-v1-02",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "Telefon raqam va Telegram bot orqali tasdiqlash usuli qanday ikki afzallik beradi?",
+      "options": {
+        "A": "Mahsulot narxini pasaytiradi va reklama sonini kamaytiradi",
+        "B": "Xavfsizlikni oshiradi va qulay foydalanuvchi tajribasi yaratadi",
+        "C": "Sahifa fonini oqartiradi va shrift o‘lchamini kattalashtiradi",
+        "D": "Barcha input maydonlarini olib tashlab faqat rasm qoldiradi"
+      },
+      "correct": "B",
+      "explanation": "Matnda telefon raqam va Telegram bot orqali tasdiqlash xavfsizlikni oshirishi hamda foydalanuvchi uchun qulay tajriba yaratishi ta’kidlangan.",
+      "source": "III bob, 3.3 (Telefon raqamini kiritish oynasi)"
+    },
+    {
+      "id": "b3-t3.3-v1-03",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "OTP tasdiqlash oynasida Telegram bot orqali nechta xonali kod keladi?",
+      "options": {
+        "A": "4 xonali bir martalik raqamli kod",
+        "B": "5 xonali harf-raqamli maxfiy kod",
+        "C": "6 xonali tasdiqlash kodi",
+        "D": "8 xonali uzoq muddatli parol"
+      },
+      "correct": "C",
+      "explanation": "Matnda foydalanuvchi Telegram bot orqali kelgan 6 xonali tasdiqlash kodini kiritishi aniq ko‘rsatilgan.",
+      "source": "III bob, 3.3 (OTP kiritish oynasi)"
+    },
+    {
+      "id": "b3-t3.3-v1-04",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "Telefon raqamini kiritish oynasida quyidagi elementlardan qaysi biri mavjud?",
+      "options": {
+        "A": "Mahsulotlar katalogi jadvali va saralash filtri tugmalari",
+        "B": "Kuryer manzili maydoni va bank kartasini bog‘lash tugmasi",
+        "C": "Foydalanuvchining eski xaridlar tarixi va sharhlari bloki",
+        "D": "Raqam inputi, Telegram izohi, «Ro‘yxatdan o‘tish» va avtorizatsiya havolasi"
+      },
+      "correct": "D",
+      "explanation": "Telefon raqam oynasi elementlari: kirituvchi maydon, Telegram bot haqida ma’lumot, «Ro‘yxatdan o‘tish» tugmasi va «Avtorizatsiyadan o‘tish» havolasi.",
+      "source": "III bob, 3.3 (Telefon raqamini kiritish oynasi)"
+    },
+    {
+      "id": "b3-t3.3-v1-05",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "«Ro‘yxatdan o‘tish» tugmasi bilan «Avtorizatsiyadan o‘tish» havolasi vazifasi qanday farqlanadi?",
+      "options": {
+        "A": "Tugma yangi ro‘yxatdan o‘tish, havola avval ro‘yxatdan o‘tganlar uchun",
+        "B": "Tugma parolni tiklaydi, havola esa Telegram botga xabar yuboradi",
+        "C": "Tugma kodni qayta jo‘natadi, havola esa profil rasmini o‘zgartiradi",
+        "D": "Ikkalasi ham bir xil vazifani bajarib, bosh sahifaga qaytaradi"
+      },
+      "correct": "A",
+      "explanation": "«Ro‘yxatdan o‘tish» asosiy harakat tugmasi, «Avtorizatsiyadan o‘tish» havolasi esa avval ro‘yxatdan o‘tgan foydalanuvchilar uchun mo‘ljallangan.",
+      "source": "III bob, 3.3 (Telefon raqamini kiritish oynasi)"
+    },
+    {
+      "id": "b3-t3.3-v1-06",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "Telefon raqam oynasi bilan Ism-familiya oynasining jarayondagi vazifasi nimasi bilan farqlanadi?",
+      "options": {
+        "A": "Telefon oynasi profil bezaydi, ism-familiya oynasi esa kod yuboradi",
+        "B": "Telefon oynasi xavfsiz tasdiqlashni, ism-familiya shaxsiylashtirishni beradi",
+        "C": "Telefon oynasi OTPni tekshiradi, ism-familiya oynasi to‘lov qabul qiladi",
+        "D": "Ikkala oynada ham faqat 6 xonali raqam kiritish maydoni joylashgan"
+      },
+      "correct": "B",
+      "explanation": "Telefon raqam oynasi Telegram bot orqali xavfsiz tasdiqlashni boshlaydi, ism-familiya bosqichi esa profil shakllantirish va shaxsiylashtirilgan tajriba yaratishga xizmat qiladi.",
+      "source": "III bob, 3.3 (3.3 amaliy qismi)"
+    },
+    {
+      "id": "b3-t3.3-v1-07",
+      "variant": 1,
+      "type": "case",
+      "difficulty": "easy",
+      "question": "Avval ro‘yxatdan o‘tgan foydalanuvchi telefon kiritish oynasini ochdi. U qaysi navigatsiya elementidan foydalanadi?",
+      "options": {
+        "A": "«Ro‘yxatdan o‘tish» asosiy tugmasidan",
+        "B": "«Telegram Bot» tezkor o‘tish tugmasidan",
+        "C": "«Avtorizatsiyadan o‘tish» havolasidan",
+        "D": "Kodni qayta yuborish taymer tugmasidan"
+      },
+      "correct": "C",
+      "explanation": "Matnda avval ro‘yxatdan o‘tgan foydalanuvchilar uchun «Avtorizatsiyadan o‘tish» havolasi mavjudligi yozilgan.",
+      "source": "III bob, 3.3 (Telefon raqamini kiritish oynasi)"
+    },
+    {
+      "id": "b3-t3.3-v1-08",
+      "variant": 1,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Foydalanuvchiga Telegram botdan tasdiqlash kodi kelmay qoldi. OTP oynasida qaysi imkoniyat ko‘zda tutilgan?",
+      "options": {
+        "A": "Tizimdan chiqib, telefon raqamini boshidan o‘chirib tashlash",
+        "B": "Qo‘llab-quvvatlash ofisiga borib ariza yozib qoldirish",
+        "C": "Tasdiqlash bosqichini o‘tkazib yuborib, parolsiz kirib ketish",
+        "D": "Ma’lum vaqt ichida kodni qayta yuborish imkoniyatidan foydalanish"
+      },
+      "correct": "D",
+      "explanation": "OTP oynasi elementlarida «Agar kod kelmasa, ma’lum vaqt ichida qayta yuborish imkoniyati» aniq ko‘rsatilgan.",
+      "source": "III bob, 3.3 (OTP kiritish oynasi)"
+    },
+    {
+      "id": "b3-t3.3-v2-01",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "Ism va familiya bilan ro‘yxatdan o‘tish bosqichi qaysi ikki maqsadga xizmat qiladi?",
+      "options": {
+        "A": "Profilni shakllantirish va shaxsiylashtirilgan tajriba yaratish",
+        "B": "Telefon raqamni yashirish va 6 xonali kodni olib tashlash",
+        "C": "Reklama bannerlarini ko‘paytirish va ranglarni almashtirish",
+        "D": "Foydalanuvchi parolini murakkablashtirish va serverni yuklash"
+      },
+      "correct": "A",
+      "explanation": "Ism-familiya kiritish bosqichi foydalanuvchi profilini shakllantirish hamda shaxsiylashtirilgan tajriba yaratish uchun xizmat qiladi.",
+      "source": "III bob, 3.3 (Ism va familiya bosqichi)"
+    },
+    {
+      "id": "b3-t3.3-v2-02",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "3.3-mavzudagi «Kerakli vositalar» ro‘yxatida qaysi prototiplash dasturlari ko‘rsatilgan?",
+      "options": {
+        "A": "Adobe Photoshop yoki CorelDRAW",
+        "B": "Figma yoki Sketch dasturlari",
+        "C": "Microsoft Word yoki Notepad",
+        "D": "Blender yoki AutoCAD muhiti"
+      },
+      "correct": "B",
+      "explanation": "3.3-mavzuning «Kerakli vositalar» ro‘yxatida prototiplash dasturi sifatida Figma yoki Sketch ko‘rsatilgan.",
+      "source": "III bob, 3.3 (Kerakli vositalar)"
+    },
+    {
+      "id": "b3-t3.3-v2-03",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "OTP kiritish oynasidagi raqam maydonlari qanday tuzilgan?",
+      "options": {
+        "A": "Bitta uzun matnli izoh maydonida vergul bilan ajratib yoziladi",
+        "B": "Kodni faqat ism-familiya kiritish satriga qo‘shib kiritiladi",
+        "C": "Har bir raqam uchun alohida input maydonlar ajratilgan",
+        "D": "Kod kiritilmaydi, faqat checkbox belgilash bilan tasdiqlanadi"
+      },
+      "correct": "C",
+      "explanation": "OTP oynasi elementlarida «Har bir raqam uchun alohida input maydonlar» deb yozilgan.",
+      "source": "III bob, 3.3 (OTP kiritish oynasi)"
+    },
+    {
+      "id": "b3-t3.3-v2-04",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "OTP oynasida foydalanuvchining botga tez o‘tishi uchun qanday element mavjud?",
+      "options": {
+        "A": "«Bosh sahifaga qaytish» kichik matnli havolasi",
+        "B": "«Savatni tozalash» asosiy qizil tugmasi",
+        "C": "«Tilni o‘zgartirish» ochiladigan menyusi",
+        "D": "«Telegram Bot» tezkor o‘tish tugmasi"
+      },
+      "correct": "D",
+      "explanation": "Matnda OTP oynasida «Telegram Bot tugmasi orqali botga tez o‘tish imkoniyati» mavjudligi ko‘rsatilgan.",
+      "source": "III bob, 3.3 (OTP kiritish oynasi)"
+    },
+    {
+      "id": "b3-t3.3-v2-05",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "Ism-familiya kiritish bosqichi bilan OTP tasdiqlash bosqichi o‘rtasidagi asosiy farq nimada?",
+      "options": {
+        "A": "Ism-familiya profil tuzadi, OTP esa Telegramdan kelgan kodni tekshiradi",
+        "B": "Ism-familiya kod jo‘natadi, OTP esa foydalanuvchi yoshini so‘rab yozadi",
+        "C": "Ism-familiya havola orqali ishlaydi, OTP esa rasm tanlashni talab qiladi",
+        "D": "Ikkala bosqich ham faqat avtorizatsiya havolasini bosishdan iborat"
+      },
+      "correct": "A",
+      "explanation": "Ism-familiya bosqichi profil va shaxsiylashtirishga xizmat qiladi; OTP oynasi esa Telegram botdan kelgan 6 xonali kodni kiritish va tasdiqlash uchun mo‘ljallangan.",
+      "source": "III bob, 3.3 (3.3 amaliy qismi)"
+    },
+    {
+      "id": "b3-t3.3-v2-06",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "OTP oynasidagi «aniq izoh» bilan «Telegram Bot» tugmasining vazifalari qanday farqlanadi?",
+      "options": {
+        "A": "Izoh kodni qayta yuboradi, tugma esa telefon raqamini o‘chiradi",
+        "B": "Izoh kod qayerdan kelishini tushuntiradi, tugma esa botga tez o‘tkazadi",
+        "C": "Izoh ism-familiyani saqlaydi, tugma esa avtorizatsiyani bekor qiladi",
+        "D": "Ikkala element ham faqat xatolik xabarini ko‘rsatishga xizmat qiladi"
+      },
+      "correct": "B",
+      "explanation": "Aniq izoh kod qayerdan kelishini tushuntirsa, «Telegram Bot» tugmasi foydalanuvchini botga tez o‘tkazish imkonini beradi.",
+      "source": "III bob, 3.3 (OTP kiritish oynasi)"
+    },
+    {
+      "id": "b3-t3.3-v2-07",
+      "variant": 2,
+      "type": "case",
+      "difficulty": "easy",
+      "question": "Foydalanuvchi telefon raqamini kiritdi va Telegram botdan 6 xonali kod oldi. U kodni qaysi oynada kiritadi?",
+      "options": {
+        "A": "Ism va familiya bilan ro‘yxatdan o‘tish oynasida",
+        "B": "Bosh sahifadagi qidiruv paneli maydonida",
+        "C": "Tasdiqlash kodi (OTP) kiritish oynasida",
+        "D": "Mahsulotlar ro‘yxati sahifasidagi filtrda"
+      },
+      "correct": "C",
+      "explanation": "6 xonali tasdiqlash kodi aynan Tasdiqlash kodi (OTP) kiritish oynasidagi alohida input maydonlarga kiritiladi.",
+      "source": "III bob, 3.3 (OTP kiritish oynasi)"
+    },
+    {
+      "id": "b3-t3.3-v2-08",
+      "variant": 2,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Yangi foydalanuvchi tasdiqlash kodi qayerdan kelishini tushunmay ikkilanib qoldi. 3.3-mavzudagi qaysi elementlar unga yordam beradi?",
+      "options": {
+        "A": "Asosiy tugmalarni yashirib, inputlarni bitta satrga birlashtirish",
+        "B": "Foydalanuvchidan ism-familiyasini qayta-qayta kiritishni so‘rash",
+        "C": "Barcha izohlarni olib tashlab faqat 6 ta bo‘sh katak qoldirish",
+        "D": "Kodni qayerdan kelishi haqida aniq izoh va «Telegram Bot» tugmasi"
+      },
+      "correct": "D",
+      "explanation": "OTP oynasida kodning qayerdan kelishi haqida aniq izoh hamda botga tez o‘tish uchun «Telegram Bot» tugmasi aynan shu qulaylikni ta’minlaydi.",
+      "source": "III bob, 3.3 (OTP kiritish oynasi)"
+    }
+  ]
+}

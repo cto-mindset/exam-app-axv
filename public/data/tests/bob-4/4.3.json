@@ -1,0 +1,201 @@
+{
+  "schema_version": "1.0",
+  "chapter": 4,
+  "topic": "4.3",
+  "title": "Figma yoki Adobe XDda interaktiv Wireframe yaratish",
+  "source_md": "chapters/topics/4.3.md",
+  "questions": [
+    {
+      "id": "b4-t4.3-v1-01",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "4.3-mavzuda interaktiv Wireframe yaratishdan oldin dastlab nima aniqlab olindi?",
+      "options": {
+        "A": "Asosiy foydalanuvchi oqimi aniqlanib olindi",
+        "B": "Yakuniy reklama banneri matnlari yozildi",
+        "C": "Do‘konning yillik soliq hisoboti tuzildi",
+        "D": "Server xotirasi va domen muddati belgilandi"
+      },
+      "correct": "A",
+      "explanation": "4.3-mavzuda interaktiv Wireframe yaratishdan oldin asosiy foydalanuvchi oqimi aniqlanib olingani yozilgan.",
+      "source": "IV bob, 4.3 (Amaliy qismi)"
+    },
+    {
+      "id": "b4-t4.3-v1-02",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "4.3-mavzu amaliy qismida online do‘kon uchun qaysi beshta sahifa frame’lari yaratildi?",
+      "options": {
+        "A": "Login, admin panel, xodimlar, hisobot, arxiv sahifalari",
+        "B": "Bosh sahifa, ro‘yxat, mahsulot, savat va buyurtma berish",
+        "C": "Blog, yangiliklar, galereya, kontakt va xarita sahifalari",
+        "D": "Katalog, reklama, soliq, kuryer va ombor sahifalari"
+      },
+      "correct": "B",
+      "explanation": "Matnda dastlab bosh sahifa, mahsulotlar ro‘yxati, mahsulot sahifasi, savat va buyurtma berish sahifalari uchun frame’lar yaratilgani ko‘rsatilgan.",
+      "source": "IV bob, 4.3 (Amaliy qismi)"
+    },
+    {
+      "id": "b4-t4.3-v1-03",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "Figmada tugmalar bosilganda qaysi sahifaga o‘tilishi qaysi rejim orqali belgilanadi?",
+      "options": {
+        "A": "Export rejimi orqali PNG fayl sifatida",
+        "B": "Inspect rejimi orqali CSS kodlari bilan",
+        "C": "Figmaning Prototype rejimi orqali",
+        "D": "Comment rejimi orqali izohlar yozib"
+      },
+      "correct": "C",
+      "explanation": "Matnda «Figmaning prototype rejimi orqali tugmalar bosilganda qaysi sahifaga o‘tilishi belgilandi» deyilgan.",
+      "source": "IV bob, 4.3 (Amaliy qismi)"
+    },
+    {
+      "id": "b4-t4.3-v1-04",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "4.3-mavzudagi interaktiv Wireframe’da asosiy e’tibor va ikkinchi darajali jihat qanday taqsimlangan?",
+      "options": {
+        "A": "Asosiy: rang va bezak; ikkinchi darajali: joylashuv va funksiya",
+        "B": "Asosiy: joylashuv va funksiya; ikkinchi darajali: rang va bezak",
+        "C": "Asosiy: animatsiya va rasm; ikkinchi darajali: tugma o‘tishlari",
+        "D": "Ikkala jihat ham interaktiv Wireframe’da umuman ko‘rib chiqilmaydi"
+      },
+      "correct": "B",
+      "explanation": "4.3-mavzuda «Bu bosqichda ranglar va dizayn detallariga emas, balki elementlarning joylashuvi va funksiyasiga e’tibor qaratildi» deyilgan.",
+      "source": "IV bob, 4.3 (Amaliy qismi)"
+    },
+    {
+      "id": "b4-t4.3-v1-05",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "Statik frame’lar yaratish bilan ularni Prototype rejimida bog‘lash nimasi bilan farqlanadi?",
+      "options": {
+        "A": "Frame’lar faqat ko‘rinish/tuzilmani, bog‘lash esa o‘tish va oqimni beradi",
+        "B": "Frame’lar tugma o‘tishini, bog‘lash esa faqat rang tanlashni ta’minlaydi",
+        "C": "Frame’lar test qiladi, bog‘lash esa qog‘ozga chop etishga tayyorlaydi",
+        "D": "Ikkala qadam ham faqat bitta bosh sahifa rasmini chizishdan iborat"
+      },
+      "correct": "A",
+      "explanation": "Dastlab asosiy sahifalar uchun frame’lar yaratilib Wireframe elementlari joylashtiriladi, so‘ng Prototype rejimida tugmalarga sahifalararo o‘tishlar qo‘shilib oqim hosil qilinadi.",
+      "source": "IV bob, 4.3 (Amaliy qismi)"
+    },
+    {
+      "id": "b4-t4.3-v1-06",
+      "variant": 1,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Dizayner barcha 5 ta sahifani Figma Prototype rejimida o‘zaro bog‘lab bo‘ldi. 4.3-mavzuga ko‘ra navbatdagi yakuniy amal qaysi?",
+      "options": {
+        "A": "Barcha bog‘lanishlarni o‘chirib, rangsiz rasm sifatida saqlash",
+        "B": "Yana qo‘shimcha rangli bannerlar va logotiplar bilan to‘ldirish",
+        "C": "Interaktivlikni sinamasdan to‘g‘ridan-to‘g‘ri qog‘ozga chop etish",
+        "D": "Interaktiv Wireframe’ni ishga tushirib, oqimni sinovdan o‘tkazish"
+      },
+      "correct": "D",
+      "explanation": "Matnda: «Barcha sahifalar o‘zaro bog‘langach, interaktiv Wireframe ishga tushirilib, foydalanuvchi oqimi sinovdan o‘tkazildi.»",
+      "source": "IV bob, 4.3 (Amaliy qismi)"
+    },
+    {
+      "id": "b4-t4.3-v2-01",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "4.3-mavzuda yaratilgan har bir sahifa frame’iga qaysi aniqlikdagi Wireframe elementlari joylashtirildi?",
+      "options": {
+        "A": "Faqat kod bilan yozilgan tayyor HTML/CSS elementlari",
+        "B": "Past yoki o‘rta aniqlikdagi Wireframe elementlari",
+        "C": "To‘liq yakuniy 3D grafik va animatsiyali modullar",
+        "D": "Faqat server tomonidagi ma’lumotlar bazasi shakllari"
+      },
+      "correct": "B",
+      "explanation": "4.3-mavzuda «Har bir sahifaga past yoki o‘rta aniqlikdagi Wireframe elementlari joylashtirildi» deb yozilgan.",
+      "source": "IV bob, 4.3 (Amaliy qismi)"
+    },
+    {
+      "id": "b4-t4.3-v2-02",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "4.3-mavzuda asosiy foydalanuvchi oqimini aniqlashdan ko‘zlangan maqsad nima edi?",
+      "options": {
+        "A": "Mahsulot topishdan buyurtmani yakunlashgacha jarayonni ko‘rsatish",
+        "B": "Faqat bosh sahifa banneri rangini foydalanuvchiga tanlatish",
+        "C": "Kompaniyaning barcha xodimlari maoshini hisoblab chiqish",
+        "D": "Saytdagi reklama narxlarini boshqa do‘konlar bilan solishtirish"
+      },
+      "correct": "A",
+      "explanation": "Matnda bu maqsad «foydalanuvchining mahsulotni topishidan boshlab buyurtmani yakunlashigacha bo‘lgan jarayonni ko‘rsatishdan iborat» deb bayon etilgan.",
+      "source": "IV bob, 4.3 (Amaliy qismi)"
+    },
+    {
+      "id": "b4-t4.3-v2-03",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "hard",
+      "question": "4.3-mavzu amaliy topshiriqlarining 4-bandida sinfda namoyish vaqtida nimalarni tushuntirish so‘ralgan?",
+      "options": {
+        "A": "Server tezligi, xosting narxi va domen muddati haqida ma’lumot",
+        "B": "Ishlatilgan dasturlash tillari va SQL so‘rovlari tuzilishi",
+        "C": "Faqat shrift oilalari ro‘yxati va rasm fayllarining hajmi",
+        "D": "Foydalanuvchi oqimi, tugmalar ishlashi va interfeys samaradorligi"
+      },
+      "correct": "D",
+      "explanation": "4-topshiriqda tayyor interaktiv Wireframe’ni sinfda namoyish qilib, foydalanuvchi oqimi, tugmalar ishlashi va interfeys samaradorligini tushuntirish so‘ralgan.",
+      "source": "IV bob, 4.3 (Amaliy topshiriqlar, 4-band)"
+    },
+    {
+      "id": "b4-t4.3-v2-04",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "easy",
+      "question": "4.3 amaliy topshiriqlarining 1-bandi bilan 2-bandi qanday farqlanadi?",
+      "options": {
+        "A": "1-bandda kod yoziladi, 2-bandda esa sinfda taqdimot qilinadi",
+        "B": "1-bandda bog‘lanish o‘chiriladi, 2-bandda rasm yuklanadi",
+        "C": "1-bandda shakl va o‘lcham, 2-bandda interaktiv bog‘lanish qo‘shiladi",
+        "D": "Ikkala bandda ham faqat ranglar palitrasini tanlash so‘ralgan"
+      },
+      "correct": "C",
+      "explanation": "1-bandda sahifalarni Figmada raqamli shaklga aylantirib o‘lcham va joylashuv ko‘rsatiladi; 2-bandda tugma, link va navigatsiyaga interaktiv bog‘lanish qo‘shiladi.",
+      "source": "IV bob, 4.3 (Amaliy topshiriqlar, 1–2-bandlar)"
+    },
+    {
+      "id": "b4-t4.3-v2-05",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "4.3-mavzudagi 2-topshiriq (bog‘lanish qo‘shish) va 3-topshiriq (test qilish) vazifasi qanday farqlanadi?",
+      "options": {
+        "A": "2-topshiriqda o‘lcham o‘lchanadi, 3-topshiriqda sahifa yaratiladi",
+        "B": "2-topshiriqda xulosa yoziladi, 3-topshiriqda tugmalar olib tashlanadi",
+        "C": "Ikkala topshiriq ham faqat ranglarni tahrirlash bilan cheklanadi",
+        "D": "2-topshiriqda o‘tishlar ulanadi, 3-topshiriqda harakat sinab ko‘riladi"
+      },
+      "correct": "D",
+      "explanation": "2-topshiriqda elementlarga interaktiv bog‘lanish qo‘shiladi; 3-topshiriqda esa foydalanuvchi harakatlari test qilinib qiyinchilik yuzaga keladigan joylar aniqlanadi.",
+      "source": "IV bob, 4.3 (Amaliy topshiriqlar, 2–3-bandlar)"
+    },
+    {
+      "id": "b4-t4.3-v2-06",
+      "variant": 2,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "O‘quvchi Figmada 5 ta Wireframe sahifa yaratdi, biroq tugmalar bosilganda boshqa sahifaga o‘tmayapti. U qaysi amalni bajarishi kerak?",
+      "options": {
+        "A": "Prototype rejimida tugmalarga kerakli sahifalarga o‘tish bog‘lanishini qo‘shish",
+        "B": "Barcha sahifa frame’larini o‘chirib, qog‘ozga qalamda qayta chizib chiqish",
+        "C": "Elementlar joylashuvini o‘zgartirmay faqat fon ranglarini qoraytirish",
+        "D": "Faylni PDF formatga eksport qilib, o‘tishlarsiz holda taqdim etish"
+      },
+      "correct": "A",
+      "explanation": "Figmada tugma bosilganda qaysi sahifaga o‘tilishi aynan Prototype rejimi orqali interaktiv bog‘lanish qo‘shish bilan sozlanadi.",
+      "source": "IV bob, 4.3 (Amaliy qismi)"
+    }
+  ]
+}

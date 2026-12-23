@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "chapter": 1,
+  "topic": "1.1",
+  "title": "UX dizaynning strategik roli va biznes maqsadlari bilan uyg‘unlashuvi",
+  "source_md": "chapters/topics/1.1.md",
+  "questions": [
+    {
+      "id": "b1-t1.1-v1-01",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "Matnga ko‘ra, UX (User Experience) dizayn qaysi jarayonni ifodalaydi?",
+      "options": {
+        "A": "Faqat tugmalar va sahifa ranglarini estetik bezash hamda joylashtirish jarayoni",
+        "B": "Foydalanuvchining mahsulot bilan bog‘liq barcha tajribasini rejalashtirish jarayoni",
+        "C": "Saytning server qismi va ma’lumotlar bazasini texnik optimallashtirish jarayoni",
+        "D": "Raqobatchi mahsulotlar narxlarini taqqoslash va reklama kampaniyasi tuzish jarayoni"
+      },
+      "correct": "B",
+      "explanation": "1-bob umumiy ma’lumotiga ko‘ra, UX dizayn foydalanuvchining mahsulot bilan bog‘liq barcha tajribasini rejalashtirish jarayoni bo‘lib, u faqat ranglar yoki tugmalar bilan cheklanmaydi.",
+      "source": "I bob, 1.1"
+    },
+    {
+      "id": "b1-t1.1-v1-02",
+      "variant": 1,
+      "type": "case",
+      "difficulty": "medium",
+      "question": "Onlayn do‘kon misolida foydalanuvchini charchatmay xaridni yakunlashiga qaysi UX qarori bevosita yordam beradi?",
+      "options": {
+        "A": "Sotuvlar oshishi uchun sahifaga ko‘proq reklama bannerlari va qo‘shimcha oynalar qo‘shish",
+        "B": "Mahsulot kartasidagi narx va tavsif ma’lumotlarini alohida yopiq sahifaga ko‘chirish",
+        "C": "Xarid bosqichlari sonini ko‘paytirib, har bir qadamda foydalanuvchidan qayta ma’lumot olish",
+        "D": "Soddalashtirilgan tekshirish jarayonini qo‘llash orqali ortiqcha qiyinchiliklarni kamaytirish"
+      },
+      "correct": "D",
+      "explanation": "1.1-mavzuning 3-bosqichida soddalashtirilgan tekshirish jarayonida foydalanuvchi charchamasligi va xarid yakunlanishi ta’kidlangan.",
+      "source": "I bob, 1.1"
+    }
+  ]
+}

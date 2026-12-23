@@ -1,0 +1,329 @@
+{
+  "schema_version": "1.0",
+  "chapter": 2,
+  "topic": "2.3",
+  "title": "Foydalanuvchi tarixi va ssenariysini yozish",
+  "source_md": "chapters/topics/2.3.md",
+  "questions": [
+    {
+      "id": "b2-t2.3-v1-01",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "Foydalanuvchi tarixi va ssenariysini yozishda qaysi matn muharriri tavsiya etilgan?",
+      "options": {
+        "A": "Google Docs / Word matn muharriri",
+        "B": "Figma Jam va Miro hamkorlik taxtasi",
+        "C": "Adobe Illustrator vektor muharriri",
+        "D": "Microsoft Excel va Access dasturlari"
+      },
+      "correct": "A",
+      "explanation": "2.3-mavzuning «Dasturiy vositalar» qismida Google Docs / Word ko‘rsatilgan.",
+      "source": "II bob, 2.3 (Kerakli vositalar)"
+    },
+    {
+      "id": "b2-t2.3-v1-02",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "2.3.1-amaliy ishning 1-bosqichida foydalanish konteksti sifatida nima belgilangan?",
+      "options": {
+        "A": "Ofisdagi katta proyektor orqali jamoaviy taqdimot o‘tkazish",
+        "B": "Mobil telefon orqali online do‘kondan mahsulot xarid qilish",
+        "C": "Qog‘oz katalogdan kod terib operator orqali buyurtma berish",
+        "D": "Kompyuter zalida yangi dasturlash tilini amaliy o‘rganib chiqish"
+      },
+      "correct": "B",
+      "explanation": "2.3.1-amaliy ish 1-bosqichida loyiha sifatida online internet do‘koni, foydalanish konteksti sifatida esa mobil telefon orqali xarid qilish belgilangan.",
+      "source": "II bob, 2.3 (2.3.1-amaliy ish, 1-bosqich)"
+    },
+    {
+      "id": "b2-t2.3-v1-03",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "2.3.1-amaliy ish 2-bosqichida tanlangan Jamshid personasining xususiyatlari qaysi javobda to‘g‘ri?",
+      "options": {
+        "A": "40 yoshda, faqat noutbuk ishlatadi, texnologiyadan yangi foydalanuvchi",
+        "B": "18 yoshda, internetdan kam foydalanadi, buyurtmani ofisdan olib ketadi",
+        "C": "24 yoshda, talaba/yosh mutaxassis, mobil telefondan faol foydalanadi",
+        "D": "35 yoshda, planshet ishlatadi, xaridlarni faqat telefon orqali qiladi"
+      },
+      "correct": "C",
+      "explanation": "2-bosqichda Jamshid 24 yoshda, talaba yoki yosh mutaxassis, texnologiyadan o‘rta va yuqori darajada hamda asosan mobil telefondan foydalanuvchi persona deb tasvirlangan.",
+      "source": "II bob, 2.3 (2.3.1-amaliy ish, 2-bosqich)"
+    },
+    {
+      "id": "b2-t2.3-v1-04",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "2.3.2-amaliy ish 3-qadamida (Mahsulotni tanlash va solishtirish) Aziza kartada qaysi ma’lumotlarni tekshiradi?",
+      "options": {
+        "A": "Faqat rasm hajmi, fon rangi, shrift nomi va sahifa kengligini",
+        "B": "Do‘kon direktori ismi, xodimlar soni va soliq ma’lumotlarini",
+        "C": "Sayt qaysi serverda turgani, domen muddati va IP manzilini",
+        "D": "Narx, chegirma, reyting/izoh, yetkazish muddati va kafolat shartlari"
+      },
+      "correct": "D",
+      "explanation": "3-qadamda Aziza 2–3 ta mahsulot kartasida narx, aksiya/chegirma, reyting va izohlar (review), yetkazish muddati hamda kafolat/qaytarish shartlarini tekshiradi.",
+      "source": "II bob, 2.3 (2.3.2-amaliy ish, 3-qadam)"
+    },
+    {
+      "id": "b2-t2.3-v1-05",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "hard",
+      "question": "2.3.2-amaliy ishning 7-qadamida (Buyurtmani yakunlash) «Tasdiqlash» bosilgach ekranda nima ko‘rinadi?",
+      "options": {
+        "A": "Mahsulot kartasidagi chegirma va yangi reklama bannerlar ro‘yxati",
+        "B": "Ishtirokchi bilan intervyu o‘tkazish haqidagi qo‘shimcha taklifnoma",
+        "C": "Buyurtma raqami, qabul qilindi xabari va kuzatish (tracking) bo‘limi",
+        "D": "Foydalanuvchining barcha oldingi qidiruv so‘rovlarining uzun jadvali"
+      },
+      "correct": "C",
+      "explanation": "7-qadamda «Tasdiqlash» tugmasi bosilgach buyurtma raqami va «Buyurtmangiz qabul qilindi» xabari chiqadi, Aziza esa tracking bo‘limini ko‘rib qo‘yadi.",
+      "source": "II bob, 2.3 (2.3.2-amaliy ish, 7-qadam)"
+    },
+    {
+      "id": "b2-t2.3-v1-06",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "easy",
+      "question": "2.3.1-amaliy ish (User Story) bilan 2.3.2-amaliy ish (Ssenariy) o‘rtasidagi asosiy farq qaysi?",
+      "options": {
+        "A": "User Story ehtiyojni qisqa ifodalaydi, ssenariy qadamlarni batafsil tasvirlaydi",
+        "B": "User Story faqat checkoutni yozadi, ssenariy esa ranglar palitrasini tanlaydi",
+        "C": "User Story Wireframe chizadi, ssenariy esa so‘rovnoma natijalarini jamlaydi",
+        "D": "Ikkala amaliy ish ham bir xil 7 bosqichli to‘lov jarayonini takrorlab beradi"
+      },
+      "correct": "A",
+      "explanation": "User Story standart formatda ehtiyoj va maqsadni qisqa ifodalaydi, ssenariy esa kirishdan buyurtmani yakunlashgacha bo‘lgan barcha qadamlarni batafsil ketma-ketlikda tasvirlaydi.",
+      "source": "II bob, 2.3 (2.3.1–2.3.2-amaliy ishlar)"
+    },
+    {
+      "id": "b2-t2.3-v1-07",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "Ssenariydagi 4-qadam (Mahsulot sahifasida qaror) va 5-qadam (Savatchani tekshirish) nimasi bilan farqlanadi?",
+      "options": {
+        "A": "4-qadamda to‘lov usuli tanlanadi, 5-qadamda esa manzil kiritilib tasdiqlanadi",
+        "B": "4-qadamda rang/miqdor va savatga qo‘shish, 5-qadamda summa/yetkazish tekshiriladi",
+        "C": "4-qadamda mahsulot qidiriladi, 5-qadamda esa reklama havolasi bosib ochiladi",
+        "D": "4-qadamda buyurtma raqami chiqadi, 5-qadamda esa reyting va izohlar o‘qiladi"
+      },
+      "correct": "B",
+      "explanation": "4-qadamda rang/komplekt/miqdor tanlanib «Savatchaga qo‘shish» bosiladi; 5-qadamda esa savatchada nomi, narxi, soni, umumiy summa va yetkazish narxi/muddati tekshiriladi.",
+      "source": "II bob, 2.3 (2.3.2-amaliy ish, 4–5-qadamlar)"
+    },
+    {
+      "id": "b2-t2.3-v1-08",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "2.3.2-amaliy ishning 1-bosqichi (shakllantirish) bilan 2-bosqichi (tekshirish) qanday farqlanadi?",
+      "options": {
+        "A": "1-bosqichda persona yaratiladi, 2-bosqichda yangi dasturlash tili tanlanadi",
+        "B": "1-bosqichda tracking yoqiladi, 2-bosqichda esa savatchaga tovarlar qo‘shiladi",
+        "C": "1-bosqichda banner chiziladi, 2-bosqichda esa intervyu savollari yoziladi",
+        "D": "1-bosqichda qadamlar yoziladi, 2-bosqichda mantiq va ortiqcha bosqich tekshiriladi"
+      },
+      "correct": "D",
+      "explanation": "1-bosqichda batafsil ssenariy qadamlari tuziladi, 2-bosqichda esa ularning mantiqiy ketma-ketligi, maqsadga mosligi va ortiqcha bosqichlar yo‘qligi tekshiriladi.",
+      "source": "II bob, 2.3 (2.3.2-amaliy ish, 1–2-bosqichlar)"
+    },
+    {
+      "id": "b2-t2.3-v1-09",
+      "variant": 1,
+      "type": "case",
+      "difficulty": "medium",
+      "question": "Aziza qidiruvga «simsiz quloqchin» yozdi, ammo natijalarda filtr topilmadi (2.3.2, 2-qadam). Ssenariyga ko‘ra u qanday harakat qiladi?",
+      "options": {
+        "A": "Darhol telefonini o‘chirib qo‘yadi va boshqa do‘konga qo‘ng‘iroq qiladi",
+        "B": "Mahsulotlarni filtrsiz ham pastga scroll qilib qo‘lda ko‘rib chiqadi",
+        "C": "Sayt egasiga xat yozib, yangi filtr qo‘shilishini bir hafta kutadi",
+        "D": "Bosh sahifadagi barcha reklama bannerlarini birma-bir bosib ko‘radi"
+      },
+      "correct": "B",
+      "explanation": "2-qadamda «Filtr topilmasa: u mahsulotlarni pastga scroll qilib ko‘rib chiqadi» deb yozilgan.",
+      "source": "II bob, 2.3 (2.3.2-amaliy ish, 2-qadam)"
+    },
+    {
+      "id": "b2-t2.3-v1-10",
+      "variant": 1,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Ssenariyning 6-qadamida (Checkout) foydalanuvchi qaysi majburiy maydonlar va tanlovlarni to‘ldirishi belgilangan?",
+      "options": {
+        "A": "Pasport seriyasi, ish joyi manzili va sevimli mahsulotlar ro‘yxati",
+        "B": "Tug‘ilgan sana, elektron pochta paroli va kuryer ismi-familiyasi",
+        "C": "Ijtimoiy tarmoq havolasi, bank kodi va mahsulot rangining eskizi",
+        "D": "Ism/familiya, telefon, manzil, yetkazish turi va to‘lov usuli"
+      },
+      "correct": "D",
+      "explanation": "6-qadamda ism/familiya, telefon raqam va manzil kiritiladi, yetkazish turi (kuryer/punkt) hamda to‘lov usuli (karta/naqd) tanlanadi.",
+      "source": "II bob, 2.3 (2.3.2-amaliy ish, 6-qadam)"
+    },
+    {
+      "id": "b2-t2.3-v2-01",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "2.3.1-amaliy ish 3-bosqichida Jamshidning online do‘kondan foydalanishdagi asosiy maqsadi nima?",
+      "options": {
+        "A": "Kerakli mahsulotni topish, ma’lumot olish va buyurtmani yakunlash",
+        "B": "Saytdagi barcha bannerlarni yuklab olib ularni tahrirlash",
+        "C": "Mobil brauzer keshini tozalash va sozlamalarini o‘zgartirish",
+        "D": "Do‘kon uchun yangi logotip va ranglar palitrasini ishlab chiqish"
+      },
+      "correct": "A",
+      "explanation": "3-bosqichda Jamshidning maqsadi kerakli mahsulotni topish, yetarli ma’lumot olish va buyurtmani muvaffaqiyatli yakunlash deb ko‘rsatilgan.",
+      "source": "II bob, 2.3 (2.3.1-amaliy ish, 3-bosqich)"
+    },
+    {
+      "id": "b2-t2.3-v2-02",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "2.3.1-amaliy ish 4-bosqichiga ko‘ra, har bir User Story nimani ifodalaydi?",
+      "options": {
+        "A": "Dasturning serverdagi ma’lumotlar bazasi jadvali tuzilmasini",
+        "B": "Foydalanuvchining ehtiyoji va maqsadini qisqa va aniq tarzda",
+        "C": "Saytning bir yillik reklama xarajatlari va sotuv rejasini",
+        "D": "Mahsulot kartasidagi barcha piksellar va shrift o‘lchamlarini"
+      },
+      "correct": "B",
+      "explanation": "4-bosqichda har bir User Story standart UX formatida yozilib, foydalanuvchining ehtiyoji va maqsadini qisqa va aniq ifodalashi ta’kidlangan.",
+      "source": "II bob, 2.3 (2.3.1-amaliy ish, 4-bosqich)"
+    },
+    {
+      "id": "b2-t2.3-v2-03",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "2.3.2-amaliy ishning 1-qadamida (Saytga kirish) Aziza onlayn do‘konga qanday kiradi?",
+      "options": {
+        "A": "Kompyuterdagi havola faylini printerdan chiqarib kiritadi",
+        "B": "SMS orqali kelgan tasdiqlash kodini ilova ichiga teradi",
+        "C": "Telegram/Instagram reklamasidagi havolani mobil brauzerda ochadi",
+        "D": "Google Maps xaritasi orqali do‘kon binosini qidirib topadi"
+      },
+      "correct": "C",
+      "explanation": "1-qadamda Aziza Telegram/Instagram’da mahsulot reklamasini ko‘rib, havolani bosib mobil brauzer orqali saytga kiradi.",
+      "source": "II bob, 2.3 (2.3.2-amaliy ish, 1-qadam)"
+    },
+    {
+      "id": "b2-t2.3-v2-04",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "2.3.2-amaliy ish 2-qadamida filtr topilganda Aziza qaysi mezonlar bo‘yicha saralaydi?",
+      "options": {
+        "A": "Narx oralig‘i, brend va reyting bo‘yicha",
+        "B": "Sotuvchining yoshi, kasbi va manzili bo‘yicha",
+        "C": "Rasm formati, sahifa rangi va shrift turi bo‘yicha",
+        "D": "To‘lov banki, kuryer raqami va oy sanasi bo‘yicha"
+      },
+      "correct": "A",
+      "explanation": "2-qadamda «Filtr topilgan bo‘lsa: narx oralig‘i, brend, reyting bo‘yicha belgilaydi» deyilgan.",
+      "source": "II bob, 2.3 (2.3.2-amaliy ish, 2-qadam)"
+    },
+    {
+      "id": "b2-t2.3-v2-05",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "hard",
+      "question": "2.3.2-amaliy ishning yakuniy 2-bosqichida User Story va ssenariy qaysi mezonlar bo‘yicha tekshiriladi?",
+      "options": {
+        "A": "Faqat matndagi imlo xatolari va sahifa shriftining kattaligi bo‘yicha",
+        "B": "Mantiqiy ketma-ketlik, maqsadga moslik va ortiqcha bosqich yo‘qligi",
+        "C": "Reklama bannerlari soni va sahifaning yuklanish hajmi ko‘rsatkichi",
+        "D": "Saytdagi ranglar kontrasti va rasmlarning alt text izohlari bo‘yicha"
+      },
+      "correct": "B",
+      "explanation": "2.3.2-amaliy ish 2-bosqichida ularning mantiqiy ketma-ketlikka egaligi, foydalanuvchi maqsadiga mos kelishi va ortiqcha bosqichlar mavjud emasligi tekshiriladi.",
+      "source": "II bob, 2.3 (2.3.2-amaliy ish, 2-bosqich)"
+    },
+    {
+      "id": "b2-t2.3-v2-06",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "easy",
+      "question": "Ssenariydagi 2-qadam (Mahsulotni izlash) va 3-qadam (Tanlash va solishtirish) qanday farqlanadi?",
+      "options": {
+        "A": "2-qadamda tracking ko‘riladi, 3-qadamda esa manzil maydonlari to‘ldiriladi",
+        "B": "2-qadamda savatcha ochiladi, 3-qadamda esa to‘lov turi belgilab olinadi",
+        "C": "Ikkala qadamda ham faqat «Tasdiqlash» tugmasini bosish vazifasi bajariladi",
+        "D": "2-qadamda qidiruv va filtr ishlatiladi, 3-qadamda 2–3 karta solishtiriladi"
+      },
+      "correct": "D",
+      "explanation": "2-qadamda qidiruv maydoni va filtr/sort orqali ro‘yxat topiladi; 3-qadamda esa 2–3 ta mos mahsulot kartasi ochilib narx, review, yetkazish va kafolat solishtiriladi.",
+      "source": "II bob, 2.3 (2.3.2-amaliy ish, 2–3-qadamlar)"
+    },
+    {
+      "id": "b2-t2.3-v2-07",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "5-qadam (Savatchani tekshirish) bilan 6-qadam (Checkout) o‘rtasidagi asosiy farq nimada?",
+      "options": {
+        "A": "5-qadamda ism-manzil kiritiladi, 6-qadamda esa rang va miqdor tanlanadi",
+        "B": "5-qadamda buyurtma raqami chiqadi, 6-qadamda esa mahsulot kartasi ochiladi",
+        "C": "5-qadamda qidiruv natijasi filtrlanadi, 6-qadamda esa reklama havolasi bosiladi",
+        "D": "5-qadamda summa/son tekshiriladi, 6-qadamda shaxsiy ma’lumot va to‘lov kiritiladi"
+      },
+      "correct": "D",
+      "explanation": "5-qadamda savatchada mahsulot nomi, narxi, soni va yetkazish muddati tekshiriladi; 6-qadamda ism, telefon, manzil, yetkazish turi va to‘lov usuli to‘ldiriladi.",
+      "source": "II bob, 2.3 (2.3.2-amaliy ish, 5–6-qadamlar)"
+    },
+    {
+      "id": "b2-t2.3-v2-08",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "6-qadam (Checkout) va 7-qadam (Buyurtmani yakunlash) natijalari qaysi jihatdan ajralib turadi?",
+      "options": {
+        "A": "6-qadamda ma’lumot kiritiladi, 7-qadamda raqam, xabar va tracking chiqadi",
+        "B": "6-qadamda mahsulot qidiriladi, 7-qadamda esa filtr mezonlari o‘zgartiriladi",
+        "C": "6-qadamda reklama ko‘riladi, 7-qadamda esa savatchaga tovar qo‘shib qo‘yiladi",
+        "D": "Ikkala qadamda ham faqat mahsulot kartasidagi sharhlar o‘qib chiqiladi"
+      },
+      "correct": "A",
+      "explanation": "6-qadam buyurtmani rasmiylashtirish ma’lumotlarini kiritish bosqichi bo‘lsa, 7-qadam tasdiqlashdan keyingi buyurtma raqami, qabul qilindi xabari va tracking bo‘limini ko‘rsatadi.",
+      "source": "II bob, 2.3 (2.3.2-amaliy ish, 6–7-qadamlar)"
+    },
+    {
+      "id": "b2-t2.3-v2-09",
+      "variant": 2,
+      "type": "case",
+      "difficulty": "medium",
+      "question": "Foydalanuvchi mahsulot sahifasida «Savatchaga qo‘shish» tugmasini bosdi (4-qadam). Ssenariyga ko‘ra ekranda qanday javob paydo bo‘lishi kerak?",
+      "options": {
+        "A": "Sahifa avtomatik yopilib, foydalanuvchi Telegram sahifasiga qaytishi",
+        "B": "Ekranda savatcha belgisi orqali mahsulot qo‘shilgani tasdiqlanishi",
+        "C": "Buyurtma raqami va tracking bo‘limi darhol ekranda paydo bo‘lishi",
+        "D": "Foydalanuvchidan parol va bank kartasi raqami darhol so‘ralishi"
+      },
+      "correct": "B",
+      "explanation": "4-qadamda «Savatchaga qo‘shish» bosilgach «Ekranda savatcha belgisi orqali mahsulot qo‘shilgani tasdiqlanadi» deb yozilgan.",
+      "source": "II bob, 2.3 (2.3.2-amaliy ish, 4-qadam)"
+    },
+    {
+      "id": "b2-t2.3-v2-10",
+      "variant": 2,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Aziza checkout formasida manzil, yetkazish turi va to‘lov usulini tanlab bo‘ldi (6-qadam). «Tasdiqlash» tugmasidan oldin ssenariyda qaysi muhim amal bajariladi?",
+      "options": {
+        "A": "Bosh sahifaga qaytib boshqa reklama bannerlarini ko‘rib chiqish",
+        "B": "Qidiruv maydonini ochib yangi mahsulot nomini qayta yozish",
+        "C": "Buyurtmani tasdiqlashdan oldin umumiy summani yana bir bor tekshirish",
+        "D": "Savatchadagi barcha ma’lumotlarni o‘chirib qaytadan kiritib chiqish"
+      },
+      "correct": "C",
+      "explanation": "6-qadamning so‘nggi bandida «Buyurtmani tasdiqlashdan oldin umumiy summani yana bir bor tekshiradi» deb ko‘rsatilgan.",
+      "source": "II bob, 2.3 (2.3.2-amaliy ish, 6-qadam)"
+    }
+  ]
+}

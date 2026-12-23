@@ -1,0 +1,265 @@
+{
+  "schema_version": "1.0",
+  "chapter": 4,
+  "topic": "4.4",
+  "title": "Mobil ilova uchun prototip tayyorlash",
+  "source_md": "chapters/topics/4.4.md",
+  "questions": [
+    {
+      "id": "b4-t4.4-v1-01",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "4.4-mavzudagi «Kerakli vositalar» ro‘yxatida qaysi vositalar to‘plami berilgan?",
+      "options": {
+        "A": "Kompyuter, internet, Figma/Sketch, brauzer, komponentlar, telefon",
+        "B": "Printer, skaner, proyektor, mikrofon va qog‘oz bloknotlar",
+        "C": "Excel, Word, PowerPoint, Access va Publisher dasturlari",
+        "D": "Photoshop, Illustrator, Premiere Pro va After Effects"
+      },
+      "correct": "A",
+      "explanation": "4.4-mavzu vositalari: kompyuter/noutbuk, internet aloqasi, Figma yoki Sketch, veb-brauzer, tayyor ikonka/komponentlar va mobil telefon.",
+      "source": "IV bob, 4.4 (Kerakli vositalar)"
+    },
+    {
+      "id": "b4-t4.4-v1-02",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "16.1-rasmdagi mobil ilova bosh sahifa prototipida qaysi asosiy elementlar joylashtirilgan?",
+      "options": {
+        "A": "Faqat to‘lov oynasi, bank kartasi maydoni va tasdiqlash kodi",
+        "B": "Asosiy mahsulotlar, qidiruv imkoniyati va navigatsiya elementlari",
+        "C": "Buyurtmani tasdiqlash xabari va kuryer telefon raqami",
+        "D": "Foydalanuvchining eski xaridlar tarixi va soliq hujjatlari"
+      },
+      "correct": "B",
+      "explanation": "16.1-rasm tavsifida bosh sahifa ilovaga kirganda birinchi ko‘rinadigan ekran bo‘lib, asosiy mahsulotlar, qidiruv imkoniyati va navigatsiya elementlari joylashgani yozilgan.",
+      "source": "IV bob, 4.4 (16.1-rasm)"
+    },
+    {
+      "id": "b4-t4.4-v1-03",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "16.3-rasmdagi savat sahifasi prototipida foydalanuvchi qaysi uchta amalni bajarishi mumkin?",
+      "options": {
+        "A": "Ilova rangini o‘zgartirish, shrift tanlash, reklama o‘chirish",
+        "B": "To‘lov turini belgilash, kuryer chaqirish, kodni tasdiqlash",
+        "C": "Tanlanganlarni ko‘rish, sonini o‘zgartirish, umumiy summani bilish",
+        "D": "Mahsulot qo‘shish, sharh yozish, buyurtma raqamini kuzatish"
+      },
+      "correct": "C",
+      "explanation": "16.3-rasm tavsifida savat sahifasida tanlangan mahsulotlarni ko‘rish, ularning sonini o‘zgartirish va umumiy buyurtma summasi bilan tanishish mumkinligi yozilgan.",
+      "source": "IV bob, 4.4 (16.3-rasm)"
+    },
+    {
+      "id": "b4-t4.4-v1-04",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "16.5-rasmdagi «To‘lovni tasdiqlash» sahifasi xarid jarayonida qanday bosqichni ifodalaydi?",
+      "options": {
+        "A": "Mahsulot qidirish va solishtirishning boshlang‘ich bosqichini",
+        "B": "Buyurtma berishdan oldingi foydalanuvchini tanlash bosqichini",
+        "C": "Savatchaga qo‘shilgan mahsulot sonini o‘zgartirish bosqichini",
+        "D": "Buyurtma muvaffaqiyatli amalga oshganini bildiruvchi yakuniy bosqich"
+      },
+      "correct": "D",
+      "explanation": "16.5-rasmda buyurtmani tasdiqlash sahifasi buyurtma muvaffaqiyatli amalga oshirilganini bildirishi hamda xarid jarayonining yakuniy bosqichini ifodalashi yozilgan.",
+      "source": "IV bob, 4.4 (16.5-rasm)"
+    },
+    {
+      "id": "b4-t4.4-v1-05",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "Mobil ilovaning Bosh sahifasi (16.1-rasm) bilan Mahsulotlar ro‘yxati sahifasi (16.2-rasm) qanday farqlanadi?",
+      "options": {
+        "A": "Bosh sahifa kirish/qidiruv/navigatsiyani, ro‘yxat esa solishtirish va tanlashni beradi",
+        "B": "Bosh sahifa to‘lovni tasdiqlaydi, ro‘yxat esa yetkazish manzilini kiritadi",
+        "C": "Bosh sahifa savat summasini ko‘rsatadi, ro‘yxat esa buyurtmani yakunlaydi",
+        "D": "Ikkala ekranda ham faqat buyurtma raqami va SMS xabari aks ettiriladi"
+      },
+      "correct": "A",
+      "explanation": "Bosh sahifa ilovaga kirganda birinchi ko‘rinadigan ekran (asosiy mahsulot, qidiruv, navigatsiya); ro‘yxat sahifasida esa mavjud mahsulotlar ko‘rilib, solishtirilib tanlanadi.",
+      "source": "IV bob, 4.4 (16.1–16.2-rasmlar)"
+    },
+    {
+      "id": "b4-t4.4-v1-06",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "Savat sahifasi (16.3-rasm) va Buyurtma berish sahifasi (16.4-rasm) vazifasi nimasi bilan ajralib turadi?",
+      "options": {
+        "A": "Savatda to‘lov qilinadi, buyurtma sahifasida mahsulotlar solishtiriladi",
+        "B": "Savatda son/summa ko‘riladi, buyurtmada yetkazish va to‘lov bajariladi",
+        "C": "Savatda manzil kiritiladi, buyurtma sahifasida esa qidiruv bajariladi",
+        "D": "Ikkala sahifa ham faqat buyurtma tasdiqlanganini bildiruvchi ekrandir"
+      },
+      "correct": "B",
+      "explanation": "Savat sahifasida mahsulotlar soni va umumiy summa ko‘rilib rasmiylashtirishga tayyorlaniladi; buyurtma berish sahifasida yetkazish ma’lumoti kiritilib to‘lov qilinadi.",
+      "source": "IV bob, 4.4 (16.3–16.4-rasmlar)"
+    },
+    {
+      "id": "b4-t4.4-v1-07",
+      "variant": 1,
+      "type": "case",
+      "difficulty": "easy",
+      "question": "Xaridor tanlagan mahsulotlar sonini o‘zgartirib, umumiy summani ko‘rmoqchi. U mobil ilovaning qaysi ekraniga o‘tadi?",
+      "options": {
+        "A": "Bosh sahifa prototipiga (16.1-rasm)",
+        "B": "Mahsulotlar ro‘yxati sahifasiga (16.2-rasm)",
+        "C": "Savat sahifasi prototipiga (16.3-rasm)",
+        "D": "To‘lovni tasdiqlash sahifasiga (16.5-rasm)"
+      },
+      "correct": "C",
+      "explanation": "16.3-rasmga ko‘ra, tanlangan mahsulotlarni ko‘rish, sonini o‘zgartirish va umumiy summa bilan tanishish Savat sahifasida amalga oshiriladi.",
+      "source": "IV bob, 4.4 (16.3-rasm)"
+    },
+    {
+      "id": "b4-t4.4-v1-08",
+      "variant": 1,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Foydalanuvchi yetkazib berish ma’lumotlarini kiritishi va to‘lovni amalga oshirishi kerak. Mobil prototipning qaysi sahifasi bunga mo‘ljallangan?",
+      "options": {
+        "A": "Bosh sahifa — qidiruv va navigatsiya oynasi",
+        "B": "Mahsulotlar ro‘yxati — solishtirish ekrani",
+        "C": "Savat sahifasi — son va summa ekrani",
+        "D": "Buyurtma berish va to‘lov sahifasi (16.4-rasm)"
+      },
+      "correct": "D",
+      "explanation": "16.4-rasm tavsifida buyurtma berish va to‘lov sahifasida foydalanuvchi yetkazib berish ma’lumotlarini kiritishi va to‘lovni amalga oshirishi yozilgan.",
+      "source": "IV bob, 4.4 (16.4-rasm)"
+    },
+    {
+      "id": "b4-t4.4-v2-01",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "16.2-rasmdagi «Mahsulotlar ro‘yxati» mobil sahifasida foydalanuvchi qaysi amallarni bajarishi mumkin?",
+      "options": {
+        "A": "Mahsulotlarni ko‘rish, solishtirish va keraklisini tanlash",
+        "B": "Yetkazish manzilini kiritish va bank kartasidan to‘lash",
+        "C": "Buyurtma raqamini kuzatish va tasdiq xabarini o‘qish",
+        "D": "Savatdagi umumiy summani to‘lovga yuborib yakunlash"
+      },
+      "correct": "A",
+      "explanation": "16.2-rasm tavsifida foydalanuvchi mavjud mahsulotlarni ko‘rishi, solishtirishi va kerakli mahsulotni tanlashi mumkinligi ko‘rsatilgan.",
+      "source": "IV bob, 4.4 (16.2-rasm)"
+    },
+    {
+      "id": "b4-t4.4-v2-02",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "Savat sahifasi (16.3-rasm) foydalanuvchini qaysi keyingi bosqichga tayyorlaydi?",
+      "options": {
+        "A": "Ilova uchun yangi ikonka va komponentlar tanlash bosqichiga",
+        "B": "Buyurtmani rasmiylashtirish bosqichiga tayyorlaydi",
+        "C": "Bosh sahifadagi qidiruv panelini qayta sozlash bosqichiga",
+        "D": "Mahsulotlarni dastlabki qog‘oz eskizda chizish bosqichiga"
+      },
+      "correct": "B",
+      "explanation": "16.3-rasm tavsifida «Ushbu sahifa foydalanuvchini buyurtmani rasmiylashtirish bosqichiga tayyorlaydi» deyilgan.",
+      "source": "IV bob, 4.4 (16.3-rasm)"
+    },
+    {
+      "id": "b4-t4.4-v2-03",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "4.4-mavzudagi 5 ta mobil prototip ekranining to‘g‘ri ketma-ketligini belgilang.",
+      "options": {
+        "A": "Savat → Bosh sahifa → Ro‘yxat → Tasdiqlash → Buyurtma",
+        "B": "Ro‘yxat → Bosh sahifa → Buyurtma → Savat → Tasdiqlash",
+        "C": "Bosh sahifa → Ro‘yxat → Savat → Buyurtma va to‘lov → Tasdiqlash",
+        "D": "Bosh sahifa → Buyurtma → Ro‘yxat → Tasdiqlash → Savat"
+      },
+      "correct": "C",
+      "explanation": "4.4-mavzudagi 5 ekran (16.1–16.5-rasmlar): Bosh sahifa → Mahsulotlar ro‘yxati → Savat → Buyurtma berish va to‘lov → To‘lovni tasdiqlash.",
+      "source": "IV bob, 4.4 (16.1–16.5-rasmlar)"
+    },
+    {
+      "id": "b4-t4.4-v2-04",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "16.4-rasmdagi buyurtma berish va to‘lov sahifasida qaysi ikki asosiy amal bajariladi?",
+      "options": {
+        "A": "Qidiruv so‘zini yozish va saralash filtrini yoqish",
+        "B": "Mahsulotlarni solishtirish va reytinglarini tekshirish",
+        "C": "Buyurtma muvaffaqiyatli tugaganini bildiruvchi xabarni o‘qish",
+        "D": "Yetkazib berish ma’lumotini kiritish va to‘lovni bajarish"
+      },
+      "correct": "D",
+      "explanation": "16.4-rasm tavsifida foydalanuvchi yetkazib berish ma’lumotlarini kiritishi va to‘lov jarayonini amalga oshirishi yozilgan.",
+      "source": "IV bob, 4.4 (16.4-rasm)"
+    },
+    {
+      "id": "b4-t4.4-v2-05",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "Mahsulotlar ro‘yxati (16.2-rasm) va Savat sahifasi (16.3-rasm) o‘rtasidagi farq nimada?",
+      "options": {
+        "A": "Ro‘yxatda ko‘rib solishtiriladi, savatda son va summa tekshiriladi",
+        "B": "Ro‘yxatda to‘lov qilinadi, savatda qidiruv paneli joylashtiriladi",
+        "C": "Ro‘yxatda tasdiq chiqadi, savatda yetkazish manzili yoziladi",
+        "D": "Ikkala sahifa ham faqat navigatsiya havolalarini ko‘rsatib turadi"
+      },
+      "correct": "A",
+      "explanation": "Mahsulotlar ro‘yxatida mavjud mahsulotlar ko‘riladi, solishtiriladi va tanlanadi; savat sahifasida tanlanganlarning soni o‘zgartirilib umumiy summa ko‘riladi.",
+      "source": "IV bob, 4.4 (16.2–16.3-rasmlar)"
+    },
+    {
+      "id": "b4-t4.4-v2-06",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "Buyurtma berish va to‘lov (16.4-rasm) bilan To‘lovni tasdiqlash (16.5-rasm) sahifalari qanday farqlanadi?",
+      "options": {
+        "A": "16.4 yakuniy xabarni beradi, 16.5 esa to‘lov ma’lumotini kiritadi",
+        "B": "16.4 ma’lumot va to‘lovni qabul qiladi, 16.5 yakunlanganini bildiradi",
+        "C": "16.4 mahsulot sonini o‘zgartiradi, 16.5 esa qidiruv natijasini beradi",
+        "D": "Ikkala ekran ham foydalanuvchi kirganda birinchi ko‘radigan sahifadir"
+      },
+      "correct": "B",
+      "explanation": "16.4-rasmda yetkazish ma’lumotlari kiritilib to‘lov bajariladi; 16.5-rasmda esa buyurtma muvaffaqiyatli yakunlangani foydalanuvchiga bildiriladi.",
+      "source": "IV bob, 4.4 (16.4–16.5-rasmlar)"
+    },
+    {
+      "id": "b4-t4.4-v2-07",
+      "variant": 2,
+      "type": "case",
+      "difficulty": "easy",
+      "question": "Foydalanuvchi mobil ilovani ochganda eng birinchi ko‘radigan, qidiruv va navigatsiya joylashgan ekran qaysi?",
+      "options": {
+        "A": "Savat sahifasi prototipi (16.3-rasm)",
+        "B": "Buyurtma berish va to‘lov sahifasi (16.4-rasm)",
+        "C": "Bosh sahifa prototipi (16.1-rasm)",
+        "D": "To‘lovni tasdiqlash sahifasi (16.5-rasm)"
+      },
+      "correct": "C",
+      "explanation": "16.1-rasm tavsifida bosh sahifa ilovaga kirganda birinchi ko‘rinadigan ekran bo‘lib, qidiruv va navigatsiya elementlari joylashgani yozilgan.",
+      "source": "IV bob, 4.4 (16.1-rasm)"
+    },
+    {
+      "id": "b4-t4.4-v2-08",
+      "variant": 2,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "To‘lov tugagach xaridor buyurtma muvaffaqiyatli qabul qilinganiga ishonch hosil qilishi kerak. Bunga qaysi mobil ekran javob beradi?",
+      "options": {
+        "A": "Bosh sahifa prototipi (16.1-rasm)",
+        "B": "Mahsulotlar ro‘yxati sahifasi (16.2-rasm)",
+        "C": "Savat sahifasi prototipi (16.3-rasm)",
+        "D": "To‘lovni tasdiqlash sahifasi (16.5-rasm)"
+      },
+      "correct": "D",
+      "explanation": "16.5-rasmdagi tasdiqlash sahifasi foydalanuvchiga buyurtma muvaffaqiyatli amalga oshirilganini bildirib, xarid jarayonining yakuniy bosqichini ko‘rsatadi.",
+      "source": "IV bob, 4.4 (16.5-rasm)"
+    }
+  ]
+}

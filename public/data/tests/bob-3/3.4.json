@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "chapter": 3,
+  "topic": "3.4",
+  "title": "UI kit (style guide) ishlab chiqish",
+  "source_md": "chapters/topics/3.4.md",
+  "questions": [
+    {
+      "id": "b3-t3.4-v1-01",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "3.4-mavzudagi kirituvchi maydon (input) bo‘limida qaysi to‘rtta holat ko‘rsatilgan?",
+      "options": {
+        "A": "Default, placeholder, focus va error holatlari",
+        "B": "Hover, scroll, print va offline holatlari",
+        "C": "Login, logout, payment va tracking holatlari",
+        "D": "Header, sidebar, content va footer holatlari"
+      },
+      "correct": "A",
+      "explanation": "Matnda kirituvchi maydon bo‘limida: oddiy (default), placeholder bilan, aktiv (focus) va xato (error) holatlari ko‘rsatilgan.",
+      "source": "III bob, 3.4 (Amaliy qism)"
+    },
+    {
+      "id": "b3-t3.4-v1-02",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "Kirituvchi maydonlarning chegara, matn va fon ranglari nimaga asoslanib tanlanadi?",
+      "options": {
+        "A": "Brauzer standartidagi tasodifiy qora va oq ranglarga",
+        "B": "UI kitda belgilangan yagona ranglar palitrasiga",
+        "C": "Har bir foydalanuvchining shaxsiy rasm foniga",
+        "D": "Faqat reklamada ishlatiladigan qizil ranglarga"
+      },
+      "correct": "B",
+      "explanation": "3.4-mavzuda «Chegara, matn va fon ranglari UI kitda belgilangan ranglarga asoslandi» deyilgan.",
+      "source": "III bob, 3.4 (Amaliy qism)"
+    },
+    {
+      "id": "b3-t3.4-v1-03",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "Input maydonining «default» holati bilan «focus» holati nimasi bilan farqlanadi?",
+      "options": {
+        "A": "Default xatolikni bildiradi, focus esa maydon o‘chirilganini ko‘rsatadi",
+        "B": "Default faqat parolda, focus esa faqat qidiruv oynasida ishlaydi",
+        "C": "Default oddiy tinch holat, focus esa maydon aktiv tanlangan holatdir",
+        "D": "Ikkala holat ham foydalanuvchi ma’lumot kiritmaganini ko‘rsatadi"
+      },
+      "correct": "C",
+      "explanation": "3.4-mavzuda oddiy (default) holat va aktiv (focus) holat alohida kirituvchi maydon holatlari sifatida ajratilgan.",
+      "source": "III bob, 3.4 (Amaliy qism)"
+    },
+    {
+      "id": "b3-t3.4-v1-04",
+      "variant": 1,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Foydalanuvchi ro‘yxatdan o‘tish maydoniga noto‘g‘ri qiymat kiritdi. 3.4-mavzudagi UI kitga ko‘ra inputning qaysi holati ko‘rsatilishi kerak?",
+      "options": {
+        "A": "Oddiy (default) input holati ko‘rsatiladi",
+        "B": "Placeholder bilan input holati ko‘rsatiladi",
+        "C": "Aktiv (focus) tinch input holati ko‘rsatiladi",
+        "D": "Xato (error) input holati ko‘rsatiladi"
+      },
+      "correct": "D",
+      "explanation": "Noto‘g‘ri kiritish holatini bildirish uchun UI kitda belgilangan 4 holatdan biri — «Xato (error) holati» qo‘llanadi.",
+      "source": "III bob, 3.4 (Amaliy qism)"
+    },
+    {
+      "id": "b3-t3.4-v2-01",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "3.4-mavzuning 3.18-rasmida qaysi interfeys elementi ishlab chiqilgan?",
+      "options": {
+        "A": "Kiritish maydonlari (input elementlari)",
+        "B": "Buyurtma kuzatish xaritasi (tracking)",
+        "C": "Mobil ilova bosh sahifa bannerlari",
+        "D": "Foydalanuvchi empatiya xaritasi jadvali"
+      },
+      "correct": "A",
+      "explanation": "3.4-mavzuda va 3.18-rasmda interfeysda ishlatiladigan kirituvchi (kiritish) maydon elementlari ishlab chiqilgani ko‘rsatilgan.",
+      "source": "III bob, 3.4 (3.18-rasm)"
+    },
+    {
+      "id": "b3-t3.4-v2-02",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "3.4-mavzu yakunidagi amaliy topshiriqda talabadan nima yaratish so‘ralgan?",
+      "options": {
+        "A": "Onlayn do‘kon uchun UX flow diagrammasi chizish",
+        "B": "Tanlagan loyiha uchun UI kit (Style Guide) yaratish",
+        "C": "Foydalanuvchi intervyu savollari ro‘yxatini tuzish",
+        "D": "HTML5 va CSS3 asosida server sahifasi yozish"
+      },
+      "correct": "B",
+      "explanation": "3.4-mavzuning amaliy topshirig‘i: «Tanlagan loyihangiz uchun UI kit (Style Guide) yarating».",
+      "source": "III bob, 3.4 (Amaliy topshiriq)"
+    },
+    {
+      "id": "b3-t3.4-v2-03",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "Input maydonining «placeholder» holati bilan «error» holati qanday farqlanadi?",
+      "options": {
+        "A": "Placeholder aktiv yozishni, error esa oddiy fon rangini bildiradi",
+        "B": "Placeholder tugma joyini, error esa navigatsiya menyusini beradi",
+        "C": "Placeholder namunali yo‘riq matn, error esa xatolikni bildiradi",
+        "D": "Ikkala holat ham UI kit ranglar palitrasiga bog‘lanmagan holda qoladi"
+      },
+      "correct": "C",
+      "explanation": "3.4-mavzuda «Placeholder bilan input» va «Xato (error) holati» alohida holatlar sifatida ajratilib ko‘rsatilgan.",
+      "source": "III bob, 3.4 (Amaliy qism)"
+    },
+    {
+      "id": "b3-t3.4-v2-04",
+      "variant": 2,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Dizayner yangi input maydonining chegara, matn va fon ranglarini loyiha uslubiga moslashtirmoqchi. 3.4-mavzuga ko‘ra u nimaga tayanishi kerak?",
+      "options": {
+        "A": "Har bir sahifa uchun alohida tasodifiy ranglar o‘ylab topishga",
+        "B": "Faqat veb-brauzerning standart kulrang chegara ranglariga",
+        "C": "Raqobatchi do‘konlarning reklama banneri ranglarini ko‘chirishga",
+        "D": "UI kitda belgilangan yagona ranglar palitrasiga asoslanishga"
+      },
+      "correct": "D",
+      "explanation": "Matnda har bir kirituvchi maydon elementi ranglar palitrasiga mos loyihalanib, chegara, matn va fon ranglari UI kitga asoslangani yozilgan.",
+      "source": "III bob, 3.4 (Amaliy qism)"
+    }
+  ]
+}

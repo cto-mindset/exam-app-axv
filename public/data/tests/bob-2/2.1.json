@@ -1,0 +1,329 @@
+{
+  "schema_version": "1.0",
+  "chapter": 2,
+  "topic": "2.1",
+  "title": "Foydalanuvchi tadqiqot usullari: intervyu, so‘rov, kuzatish",
+  "source_md": "chapters/topics/2.1.md",
+  "questions": [
+    {
+      "id": "b2-t2.1-v1-01",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "2-bob umumiy ma’lumotiga ko‘ra, UX tadqiqotlari dizayn jarayonida qanday o‘rin tutadi?",
+      "options": {
+        "A": "Dizayn va dasturlashdan oldingi asosiy tayanch bosqich",
+        "B": "Faqat sayt tayyor bo‘lgach reklama tarqatish yakuniy bosqichi",
+        "C": "Server xavfsizligini tekshirish va kodni yuklash texnik qismi",
+        "D": "Mahsulot narxlarini raqobatchilar bilan solishtirish jadvali"
+      },
+      "correct": "A",
+      "explanation": "2-bob umumiy ma’lumotida UX tadqiqotlari dizayn va dasturlashdan oldingi asosiy tayanch bosqich ekani qayd etilgan.",
+      "source": "II bob, 2.1 (Umumiy ma’lumot)"
+    },
+    {
+      "id": "b2-t2.1-v1-02",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "Intervyu tadqiqot usuli yordamida foydalanuvchilar bilan qanday natijaga erishiladi?",
+      "options": {
+        "A": "Faqat saytdagi ranglar yoqqan-yoqmagani foizda tez hisoblab chiqiladi",
+        "B": "Bevosita muloqot orqali fikr, tajriba va muammolar chuqur o‘rganiladi",
+        "C": "Ilova kodi avtomatik ravishda sinovdan o‘tkazilib xatolari tuzatiladi",
+        "D": "Bir vaqtda yuzlab bannerlarning reklama samaradorligi o‘lchab boriladi"
+      },
+      "correct": "B",
+      "explanation": "2-bob umumiy ma’lumotida intervyu orqali foydalanuvchilar bilan bevosita muloqot qilinib, ularning fikrlari, tajribalari va muammolari chuqur o‘rganilishi yozilgan.",
+      "source": "II bob, 2.1 (Umumiy ma’lumot)"
+    },
+    {
+      "id": "b2-t2.1-v1-03",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "2.1-jadvalda F1 – Aziza bildirgan muammo (pain point) va berilgan taklif qaysi javobda to‘g‘ri?",
+      "options": {
+        "A": "Checkout jarayoni uzun — bir sahifalik tezkor buyurtma joriy etish",
+        "B": "Qidiruv natijasi sust — avto taklif funksiyasi va mahsulot kartasini boyitish",
+        "C": "Filtr tugmasi aniq emas — Filtr/Sort tugmasini yuqoriga joylash",
+        "D": "Savatcha tugmasi kichik — tugma rangini qora rangga almashtirib qo‘yish"
+      },
+      "correct": "C",
+      "explanation": "2.1-jadvalga ko‘ra, F1 – Azizaning muammosi «Filtr tugmasi aniq emas», taklif esa «Filtr/Sort tugmasini yuqoriga joylash».",
+      "source": "II bob, 2.1 (2.1-jadval)"
+    },
+    {
+      "id": "b2-t2.1-v1-04",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "2.2-jadvaldagi so‘rovnoma natijalariga ko‘ra, qaysi savol eng ko‘p «Ha» javobini olgan?",
+      "options": {
+        "A": "Filtrlash va saralash (sort) qulaymi? (6 ta «Ha» javobi)",
+        "B": "Kerakli mahsulotni tez topa oldingizmi? (8 ta «Ha» javobi)",
+        "C": "Buyurtma berish jarayoni tushunarlimi? (10 ta «Ha» javobi)",
+        "D": "Ranglar yoqdimi? (14 ta «Ha» javobi)"
+      },
+      "correct": "D",
+      "explanation": "2.2-jadvalda «Ranglar yoqdimi?» savoli 14 ta «Ha», 4 ta «Qisman» va 2 ta «Yo‘q» javobi bilan eng ko‘p ijobiy natija olgan.",
+      "source": "II bob, 2.1 (2.2-jadval)"
+    },
+    {
+      "id": "b2-t2.1-v1-05",
+      "variant": 1,
+      "type": "theory",
+      "difficulty": "hard",
+      "question": "2.3-jadval (Kuzatish natijalari) da F3 – Malika qaysi vazifaga eng ko‘p vaqt (4:10 daq) sarfladi?",
+      "options": {
+        "A": "Buyurtma berish — to‘lov bosqichida to‘xtab qolgani uchun",
+        "B": "Mahsulot topish va filtr ishlatish — filtrni izlab qolgani uchun",
+        "C": "Qidiruv orqali mahsulot topish — saralash topilmagani uchun",
+        "D": "Mahsulot haqida ma’lumot topish — kafolat bloki yo‘qligi uchun"
+      },
+      "correct": "A",
+      "explanation": "2.3-jadvalda F3 – Malika «Buyurtma berish» vazifasida to‘lov bosqichida to‘xtab qolgani sabab 4:10 daqiqa sarflagan (muammo turi: Checkout murakkab).",
+      "source": "II bob, 2.1 (2.3-jadval)"
+    },
+    {
+      "id": "b2-t2.1-v1-06",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "easy",
+      "question": "2.1-mavzuga ko‘ra, intervyu usuli bilan so‘rovnoma (survey) usuli qanday farqlanadi?",
+      "options": {
+        "A": "Intervyu faqat katta guruhdan raqam yig‘adi, so‘rovnoma esa yashirin harakatni kuzatadi",
+        "B": "Intervyu fikrni chuqur o‘rganadi, so‘rovnoma ko‘pchilikda tendensiyani aniqlaydi",
+        "C": "Intervyu rang tanlashda ishlatiladi, so‘rovnoma esa dasturlash kodini tekshiradi",
+        "D": "Intervyu va so‘rovnoma faqat tayyor sayt ishga tushirilgandan keyin o‘tkaziladi"
+      },
+      "correct": "B",
+      "explanation": "Intervyu bevosita muloqotda chuqur fikr va tajribalarni o‘rgansa, so‘rovnoma ko‘proq foydalanuvchini qamrab olib umumiy tendensiya va muammolarni aniqlaydi.",
+      "source": "II bob, 2.1 (Umumiy ma’lumot)"
+    },
+    {
+      "id": "b2-t2.1-v1-07",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "So‘rovnoma (2.2.2-amaliy ish) bilan kuzatish (2.2.3-amaliy ish) natijalari nimasi bilan farq qiladi?",
+      "options": {
+        "A": "So‘rovnoma tugma joyini chizib beradi, kuzatish esa foydalanuvchi yoshini so‘rab yozadi",
+        "B": "So‘rovnoma foydalanuvchini jim kuzatadi, kuzatish esa 5–6 ta yozma savol tarqatadi",
+        "C": "So‘rovnoma javoblarni sanaydi, kuzatish aytilmagan amaliy qiyinchilikni ko‘radi",
+        "D": "Ikkala usul ham faqat foydalanuvchidan intervyu olish uchun bir xil vosita sanaladi"
+      },
+      "correct": "C",
+      "explanation": "So‘rovnomada 5–6 ta savol javoblari sanalib eng ko‘p uchraydigan muammo aniqlansa, kuzatishda foydalanuvchi aytmagan, ammo amalda mavjud muammolar ko‘rinadi.",
+      "source": "II bob, 2.1 (2.2.2–2.2.3-amaliy ishlar)"
+    },
+    {
+      "id": "b2-t2.1-v1-08",
+      "variant": 1,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "2.1-jadvalda F2 – Diyor va F3 – Malika intervyusi natijalari qaysi jihati bilan farqlanadi?",
+      "options": {
+        "A": "F2 yangi foydalanuvchi, F3 esa yuqori tajribaga ega bo‘lib filtr topa olmagan",
+        "B": "F2 da ma’lumot yetishmasligi, F3 da esa savatcha tugmasi kichikligi qayd etilgan",
+        "C": "Ikkala ishtirokchi ham kerakli ma’lumotni topishga 3–5 daqiqa vaqt sarflashgan",
+        "D": "F2 da checkout uzunligi, F3 da esa qidiruv sustligi va ma’lumot kamligi aniqlangan"
+      },
+      "correct": "D",
+      "explanation": "2.1-jadvalga ko‘ra, F2 – Diyor (yuqori tajriba) checkout uzunligidan shikoyat qilgan, F3 – Malika (yangi foydalanuvchi) esa qidiruv sustligi va ma’lumot yetarli emasligini aytgan.",
+      "source": "II bob, 2.1 (2.1-jadval)"
+    },
+    {
+      "id": "b2-t2.1-v1-09",
+      "variant": 1,
+      "type": "case",
+      "difficulty": "medium",
+      "question": "Foydalanuvchilar og‘zaki so‘rovda muammo yo‘qligini aytdi, biroq tadqiqotchi ular amalda tugmalarni uzoq qidirayotganini sezmoqchi. Qaysi usul eng mos?",
+      "options": {
+        "A": "Kuzatish (Observation) — real harakatlarda to‘xtab qolishni ko‘rish",
+        "B": "Yozma so‘rovnoma — ranglar yoqqanini yana qayta foizda sanab chiqish",
+        "C": "Dastur kodi tahlili — server tezligini konsolda tekshirib ko‘rish",
+        "D": "Reklama hisoboti — ijtimoiy tarmoq havolasiga bosishlar sonini bilish"
+      },
+      "correct": "A",
+      "explanation": "2.2.3-amaliy ishda kuzatish usuli foydalanuvchi aytmagan, ammo amalda mavjud muammolarni (qaysi tugmani uzoq qidirgani, qayerda to‘xtagani) ko‘rishga yordam berishi yozilgan.",
+      "source": "II bob, 2.1 (2.2.3-amaliy ish)"
+    },
+    {
+      "id": "b2-t2.1-v1-10",
+      "variant": 1,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "2.3-jadvalga ko‘ra, F5 – Dilnoza mahsulot kartasida yetkazish narxi va kafolatni 2:30 daqiqa izlab topolmadi. Qanday taklif berilgan?",
+      "options": {
+        "A": "Savatcha tugmasining rangini boshqa kontrast rang bilan to‘liq almashtirish",
+        "B": "«Yetkazish / Kafolat» blokini mahsulot kartasida yuqoriga chiqarish",
+        "C": "Filtr tugmasi yonidagi ikonka va yozuv hajmini sezilarli kattalashtirish",
+        "D": "Buyurtma berish oynasidagi ortiqcha bosqichlarni bir sahifaga qisqartirish"
+      },
+      "correct": "B",
+      "explanation": "2.3-jadvalda F5 – Dilnoza muammo turi «Kontent tuzilishi» deb belgilangan va taklif sifatida «Yetkazish / Kafolat» blokini mahsulot kartasida yuqoriga chiqarish yozilgan.",
+      "source": "II bob, 2.1 (2.3-jadval)"
+    },
+    {
+      "id": "b2-t2.1-v2-01",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "2-bob umumiy ma’lumotida Persona va Empatiya xaritasi qanday ta’riflangan?",
+      "options": {
+        "A": "Persona maqsadli foydalanuvchi modeli, empatiya xaritasi o‘y-his va harakatni ochadi",
+        "B": "Persona kod shabloni, empatiya xaritasi esa reklama bannerlari joylashuv sxemasi",
+        "C": "Persona ranglar jadvali, empatiya xaritasi esa sahifa grid ustunlari o‘lchamidir",
+        "D": "Persona server xotirasi, empatiya xaritasi esa foydalanuvchi parollar ro‘yxatidir"
+      },
+      "correct": "A",
+      "explanation": "Matnga ko‘ra, persona maqsadli foydalanuvchining umumlashtirilgan modeli, empatiya xaritasi esa uning o‘ylashi, his qilishi, deyishi va harakatini chuqurroq tushunish vositasidir.",
+      "source": "II bob, 2.1 (Umumiy ma’lumot)"
+    },
+    {
+      "id": "b2-t2.1-v2-02",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "2.1-mavzuda ko‘rsatilgan texnik vositalar qatorida qaysi qo‘shimcha qurilma bor?",
+      "options": {
+        "A": "Rangli lazer printer va skaner qurilmasi to‘plami",
+        "B": "Proyektor yoki monitor hamda kompyuter, internet, smartfon",
+        "C": "Grafik planshet, mikrofon va raqamli fotoapparat",
+        "D": "Tashqi qattiq disk va tarmoq marshrutizator bloki"
+      },
+      "correct": "B",
+      "explanation": "2.1-mavzu texnik vositalar ro‘yxatida kompyuter/noutbuk, internet aloqasi, proyektor yoki monitor va smartfon berilgan.",
+      "source": "II bob, 2.1 (Kerakli vositalar)"
+    },
+    {
+      "id": "b2-t2.1-v2-03",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "2.1.1-amaliy ishda (intervyu bosqichi) nechta foydalanuvchi tanlab olindi?",
+      "options": {
+        "A": "Faqat 1 nafar mutaxassis bilan qisqa suhbat o‘tkazildi",
+        "B": "Kamida 10–15 nafar foydalanuvchiga anketa tarqatildi",
+        "C": "2–3 nafar foydalanuvchi tanlab olinib savollar berildi",
+        "D": "50 nafar yangi xaridordan yozma fikr to‘plab chiqildi"
+      },
+      "correct": "C",
+      "explanation": "2.1.1-amaliy ishda «Biz 2–3 nafar foydalanuvchini tanlab oldik. Ularga oddiy savollar berdik» deyilgan.",
+      "source": "II bob, 2.1 (2.1.1-amaliy ish)"
+    },
+    {
+      "id": "b2-t2.1-v2-04",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "2.2-jadvalda 5-savol («Filtrlash va saralash qulaymi?») bo‘yicha qaysi ko‘rsatkich qayd etilgan?",
+      "options": {
+        "A": "Ha — 14 ta, Qisman — 4 ta, Yo‘q — 2 ta natija",
+        "B": "Ha — 11 ta, Qisman — 6 ta, Yo‘q — 3 ta natija",
+        "C": "Ha — 10 ta, Qisman — 5 ta, Yo‘q — 5 ta natija",
+        "D": "Ha — 6 ta, Qisman — 8 ta, Yo‘q — 6 ta natija"
+      },
+      "correct": "D",
+      "explanation": "2.2-jadvalning 5-qatorida «Filtrlash va saralash (sort) qulaymi?» savoliga Ha=6, Qisman=8, Yo‘q=6 javob berilgan.",
+      "source": "II bob, 2.1 (2.2-jadval)"
+    },
+    {
+      "id": "b2-t2.1-v2-05",
+      "variant": 2,
+      "type": "theory",
+      "difficulty": "hard",
+      "question": "2.3-jadvalda F4 – Jasur kuzatuvida qanday muammo turi va xulosa yozilgan?",
+      "options": {
+        "A": "UI ko‘rinmasligi — filtr ikonkasini kattalashtirib yuqoriga chiqarish",
+        "B": "CTA joylashuvi — savatcha tugmasini kontrast rang bilan ajratish",
+        "C": "Qidiruv natijasi — sort (saralash) funksiyasini ko‘rinadigan qilish",
+        "D": "Checkout murakkab — to‘lov bosqichida «Keyingi» tugmasini ko‘rsatish"
+      },
+      "correct": "C",
+      "explanation": "2.3-jadvalda F4 – Jasur qidiruv natijalari ko‘pligi va saralash topilmagani (3:05 daq) bilan «Qidiruv natijasi» turiga kiritilgan; taklif: sort funksiyasini ko‘rinadigan qilish, filtr qo‘shish.",
+      "source": "II bob, 2.1 (2.3-jadval)"
+    },
+    {
+      "id": "b2-t2.1-v2-06",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "easy",
+      "question": "Intervyu (muloqot) bilan kuzatish (real harakat tahlili) usuli nimasi bilan farqlanadi?",
+      "options": {
+        "A": "Intervyuda faqat foizlar sanaladi, kuzatishda esa yozma anketa to‘ldiriladi",
+        "B": "Intervyuda savol-javob bo‘ladi, kuzatishda amaldagi harakat tahlil qilinadi",
+        "C": "Intervyuda ranglar baholanadi, kuzatishda esa foydalanuvchi tarixi yoziladi",
+        "D": "Ikkala usul ham foydalanuvchi ishtirokisiz faqat nazariy taxminga tayanadi"
+      },
+      "correct": "B",
+      "explanation": "Intervyu foydalanuvchi bilan bevosita savol-javob orqali fikr va tajriba yig‘sa, kuzatish uning mahsulotdan real foydalanish harakatlarini tahlil qiladi.",
+      "source": "II bob, 2.1 (Umumiy ma’lumot, 2.1.1, 2.2.3)"
+    },
+    {
+      "id": "b2-t2.1-v2-07",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "2.3-jadvalda F1 – Aziza va F2 – Diyor duch kelgan muammo turlari qanday farqlanadi?",
+      "options": {
+        "A": "F1 da UI ko‘rinmasligi (filtr), F2 da CTA joylashuvi (savat tugmasi)",
+        "B": "F1 da kontent tuzilishi (kafolat), F2 da esa qidiruv natijalari ko‘pligi",
+        "C": "F1 da checkout murakkabligi, F2 da esa mahsulot narxining tushunarsizligi",
+        "D": "Ikkala foydalanuvchi ham bir xil to‘lov oynasi muammosida to‘xtab qolgan"
+      },
+      "correct": "A",
+      "explanation": "2.3-jadvalga ko‘ra, F1 – Aziza (2:40 daq) «UI ko‘rinmasligi» — filtr tugmasini izlagan; F2 – Diyor (1:50 daq) «CTA joylashuvi» — savatcha tugmasi pastda sezilmagan.",
+      "source": "II bob, 2.1 (2.3-jadval)"
+    },
+    {
+      "id": "b2-t2.1-v2-08",
+      "variant": 2,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "2-bob umumiy ma’lumotiga ko‘ra, foydalanuvchi tarixi bilan ssenariyning farqi nimada?",
+      "options": {
+        "A": "Tarixda ranglar ko‘rsatiladi, ssenariyda esa dastur kodlari to‘liq yoziladi",
+        "B": "Tarixda faqat so‘rovnoma soni, ssenariyda esa kuzatish vaqti qayd etiladi",
+        "C": "Tarix reklama matnini, ssenariy esa foydalanuvchi yoshini belgilab beradi",
+        "D": "Tarix jarayonni qisqa ifodalaydi, ssenariy muammodan yechimgacha to‘liq yoritadi"
+      },
+      "correct": "D",
+      "explanation": "Matnda foydalanuvchi tarixi jarayonni foydalanuvchi nuqtai nazaridan qisqa va aniq ifodalashi, ssenariy esa muammodan yechimgacha bo‘lgan to‘liq jarayonni tavsiflashi yozilgan.",
+      "source": "II bob, 2.1 (Umumiy ma’lumot)"
+    },
+    {
+      "id": "b2-t2.1-v2-09",
+      "variant": 2,
+      "type": "case",
+      "difficulty": "medium",
+      "question": "So‘rovnomada «Foydalanish oson bo‘ldimi?» savoliga 7 kishi «Qisman», 4 kishi «Yo‘q» javob berdi (2.2-jadval). Bu natija qaysi asosiy muammoni ko‘rsatadi?",
+      "options": {
+        "A": "Ranglar palitrasining foydalanuvchilarga yoqmaganligi muammosini",
+        "B": "Checkout bosqichlarining faqat to‘lov oynasida uzilib qolganini",
+        "C": "Mahsulot yetkazish muddati va kafolat ma’lumoti ko‘rsatilmaganini",
+        "D": "Navigatsiya chalkashligini (asosiy muammo sifatida qayd etilgan)"
+      },
+      "correct": "D",
+      "explanation": "2.2-jadvalning 3-qatorida («Foydalanish oson bo‘ldimi?»: Ha=9, Qisman=7, Yo‘q=4) asosiy muammo «Navigatsiya chalkash» deb belgilangan.",
+      "source": "II bob, 2.1 (2.2-jadval)"
+    },
+    {
+      "id": "b2-t2.1-v2-10",
+      "variant": 2,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Yuqori tajribali xaridor (F2 – Diyor, 2.1-jadval) buyurtma bosqichlari ko‘pligidan norozi bo‘ldi. Qanday taklif eng mos yechim bo‘ladi?",
+      "options": {
+        "A": "Buyurtmadan oldin qo‘shimcha ro‘yxatdan o‘tish varaqasini qo‘shib qo‘yish",
+        "B": "Savatcha tugmasini kichraytirib, sahifaning pastki burchagiga ko‘chirish",
+        "C": "1 sahifalik checkout (tezkor buyurtma) shaklini joriy etish",
+        "D": "Avto taklif (suggestion) qo‘shib, qidiruv natijalarini ko‘paytirib qo‘yish"
+      },
+      "correct": "C",
+      "explanation": "2.1-jadvalda F2 – Diyorning muammosi «Checkout jarayoni uzun» bo‘lib, taklif sifatida «1 sahifalik checkout (tezkor buyurtma)» ko‘rsatilgan.",
+      "source": "II bob, 2.1 (2.1-jadval)"
+    }
+  ]
+}
