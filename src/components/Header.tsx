@@ -1,9 +1,13 @@
 import { ArrowLeft, FlaskConical, Moon, Sun } from 'lucide-react';
 import type { ThemeMode } from '../types/test';
 
+export type NavSection = 'tests' | 'guides';
+
 interface HeaderProps {
   theme: ThemeMode;
   onToggleTheme: () => void;
+  activeSection: NavSection;
+  onNavigateSection: (section: NavSection) => void;
   showBack?: boolean;
   onBack?: () => void;
   showSampleShortcut?: boolean;
@@ -13,6 +17,8 @@ interface HeaderProps {
 export function Header({
   theme,
   onToggleTheme,
+  activeSection,
+  onNavigateSection,
   showBack = false,
   onBack,
   showSampleShortcut = false,
@@ -20,21 +26,25 @@ export function Header({
 }: HeaderProps) {
   return (
     <header className="no-print sticky top-0 z-30 border-b border-[var(--border)] bg-[var(--surface)]/92 backdrop-blur-md">
-      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6">
-        <div className="flex min-w-0 items-center gap-2.5">
+      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-2 px-3 sm:px-6">
+        <div className="flex min-w-0 items-center gap-2 sm:gap-3">
           {showBack && onBack ? (
             <button
               type="button"
               onClick={onBack}
-              className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2.5 text-sm font-medium text-[var(--text-secondary)] transition-colors duration-150 hover:bg-[var(--surface-subtle)] hover:text-[var(--text)]"
+              className="inline-flex h-9 shrink-0 items-center gap-1 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2 text-sm font-medium text-[var(--text-secondary)] transition-colors duration-150 hover:bg-[var(--surface-subtle)] hover:text-[var(--text)]"
               aria-label="Katalogga qaytish"
             >
-              <ArrowLeft className="h-4 w-4" />
-              <span className="hidden sm:inline">Katalog</span>
+              <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+              <span className="hidden sm:inline">Ortga</span>
             </button>
           ) : null}
 
-          <div className="flex min-w-0 items-center gap-2.5">
+          <button
+            type="button"
+            onClick={() => onNavigateSection('tests')}
+            className="flex min-w-0 items-center gap-2 text-left"
+          >
             <div
               className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-[var(--text)] text-[var(--surface)]"
               aria-hidden="true"
@@ -46,10 +56,41 @@ export function Header({
                 <rect x="8" y="8" width="4.5" height="4.5" rx="1" fill="currentColor" />
               </svg>
             </div>
-            <span className="truncate text-sm font-semibold tracking-[-0.015em] text-[var(--text)]">
+            <span className="hidden truncate text-sm font-semibold tracking-[-0.015em] text-[var(--text)] sm:inline">
               UI/UX Studio
             </span>
-          </div>
+          </button>
+
+          {/* Compact top navigation */}
+          <nav
+            aria-label="Asosiy bo‘limlar"
+            className="flex items-center gap-0.5 rounded-lg border border-[var(--border)] bg-[var(--surface-subtle)] p-0.5"
+          >
+            <button
+              type="button"
+              onClick={() => onNavigateSection('tests')}
+              aria-current={activeSection === 'tests' ? 'page' : undefined}
+              className={`rounded-md px-2.5 py-1 text-xs font-medium transition-colors duration-150 sm:text-sm ${
+                activeSection === 'tests'
+                  ? 'bg-[var(--surface)] text-[var(--text)] studio-shadow'
+                  : 'text-[var(--text-secondary)] hover:text-[var(--text)]'
+              }`}
+            >
+              Testlar
+            </button>
+            <button
+              type="button"
+              onClick={() => onNavigateSection('guides')}
+              aria-current={activeSection === 'guides' ? 'page' : undefined}
+              className={`rounded-md px-2.5 py-1 text-xs font-medium transition-colors duration-150 sm:text-sm ${
+                activeSection === 'guides'
+                  ? 'bg-[var(--surface)] text-[var(--text)] studio-shadow'
+                  : 'text-[var(--text-secondary)] hover:text-[var(--text)]'
+              }`}
+            >
+              Qo‘llanmalar
+            </button>
+          </nav>
         </div>
 
         <div className="flex shrink-0 items-center gap-1.5">
@@ -57,11 +98,12 @@ export function Header({
             <button
               type="button"
               onClick={onOpenSample}
-              className="inline-flex h-9 items-center gap-1.5 rounded-lg px-2.5 text-sm font-medium text-[var(--text-secondary)] transition-colors duration-150 hover:bg-[var(--surface-subtle)] hover:text-[var(--text)]"
+              className="inline-flex h-9 items-center gap-1.5 rounded-lg px-2 text-xs font-medium text-[var(--text-secondary)] transition-colors duration-150 hover:bg-[var(--surface-subtle)] hover:text-[var(--text)] sm:px-2.5 sm:text-sm"
+              title="Namuna test (1.1 — 2 savol)"
+              aria-label="Namuna test"
             >
-              <FlaskConical className="h-4 w-4 text-[var(--accent)]" />
-              <span className="hidden sm:inline">Namuna test</span>
-              <span className="sm:hidden">Namuna</span>
+              <FlaskConical className="h-4 w-4 text-[var(--accent)]" aria-hidden="true" />
+              <span className="hidden md:inline">Namuna test</span>
             </button>
           ) : null}
 
@@ -72,7 +114,11 @@ export function Header({
             aria-label={theme === 'dark' ? 'Yorug‘ rejim' : 'Qorong‘i rejim'}
             title={theme === 'dark' ? 'Yorug‘ rejimga o‘tish' : 'Qorong‘i rejimga o‘tish'}
           >
-            {theme === 'dark' ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
+            {theme === 'dark' ? (
+              <Sun className="h-4 w-4" aria-hidden="true" />
+            ) : (
+              <Moon className="h-4 w-4" aria-hidden="true" />
+            )}
           </button>
         </div>
       </div>

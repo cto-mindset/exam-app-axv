@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "chapter": 2,
+  "topic": "2.2",
+  "title": "Persona va empatiya xaritasini yaratish",
+  "read_time_min": 5,
+  "source_pages": "II bob, 2.2 (chapters/topics/2.2.md)",
+  "summary": "Persona va empatiya xaritasi foydalanuvchini chuqurroq tushunish, uning ehtiyojlari, muammolari, fikrlari va his-tuyg‘ularini aniq ko‘rish uchun yaratiladi. Ushbu mavzuda tadqiqot ma’lumotlarini yig‘ishdan boshlab segmentlash, Primary Personani tanlash, persona kartasini tuzish va 4 asosiy bo‘lim hamda Pain/Gain dan iborat empatiya xaritasini to‘ldirishning 6 bosqichi berilgan.",
+  "key_points": [
+    "1–2-bosqichlar: avval persona nima uchun yaratilayotgani (yo‘nalish va fokus) aniqlanadi, so‘ng intervyu, so‘rovnoma va kuzatish ma’lumotlari yig‘iladi.",
+    "3-bosqich (Segmentlash): o‘xshash foydalanuvchilar yoshi va tajribasi, maqsadi, muammolari hamda foydalanish odatlariga ko‘ra guruhlarga ajratiladi (masalan, Tezkor xaridorlar, Yangi, Talabchan va Ehtiyotkor xaridorlar).",
+    "4-bosqich (Primary Persona): eng ko‘p uchraydigan va loyiha uchun eng muhim segment tanlanadi; qolganlari Secondary Persona yoki Support Persona sifatida belgilanadi.",
+    "5-bosqich (Persona kartasi): ism (shartli), yosh, kasb, tajriba darajasi, maqsadlar, ehtiyojlar, pain points, qurilma turi, internet odati, muhit, xulq-atvor, motivatsiya va persona shiori (quote) kiritiladi.",
+    "6-bosqich (Empatiya xaritasi): persona asosida 4 asosiy bo‘lim — Nimani ko‘radi (Sees), Nimani eshitadi (Hears), Nimani o‘ylaydi va his qiladi (Thinks & Feels), Nima qiladi (Says & Does) — shuningdek Pain (og‘riq nuqtalari) va Gain (kutgan natija) to‘ldiriladi."
+  ],
+  "comparisons": [
+    {
+      "title": "Primary, Secondary va Support Persona",
+      "left_label": "Primary Persona",
+      "left_text": "Eng ko‘p uchraydigan va loyiha uchun eng muhim segment (masalan, Tezkor xaridorlar: 24–30 yosh, tez topib tez xarid qilish).",
+      "right_label": "Secondary va Support Persona",
+      "right_text": "Qo‘shimcha guruhlar: saytni o‘rganuvchi yangi foydalanuvchilar, solishtiruvchi talabchanlar va kafolat/yetkazishni tekshiruvchi ehtiyotkor xaridorlar."
+    },
+    {
+      "title": "Persona kartasi va Empatiya xaritasi",
+      "left_label": "Persona kartasi (5-bosqich)",
+      "left_text": "Foydalanuvchining profili: yoshi, kasbi, maqsadlari, ehtiyojlari, qurilmasi, odatlari, motivatsiyasi va shiorini jamlaydi.",
+      "right_label": "Empatiya xaritasi (6-bosqich)",
+      "right_text": "Persona ko‘radigan, eshitadigan, o‘ylaydigan/his qiladigan va qiladigan narsalarni hamda Pain va Gain nuqtalarini ochib beradi."
+    },
+    {
+      "title": "Pain va Gain bo‘limlari (Empatiya xaritasi)",
+      "left_label": "Pain (og‘riq nuqtalari)",
+      "left_text": "Filtr/sort topilmasligi, noaniq qidiruv, yashiringan yetkazish/kafolat ma’lumoti, uzun checkout va past kontrastli CTA tugmalar.",
+      "right_label": "Gain (foyda, kutgan natija)",
+      "right_text": "Mahsulotni 1–2 daqiqada topish, filtr/sort orqali tez tanlash, aniq yetkazish/to‘lov va 1–2 bosqichli ishonchli checkout."
+    }
+  ],
+  "examples": [
+    {
+      "title": "2.4–2.5-jadvallar: Statistikadan segmentlashgacha",
+      "description": "20 ishtirokchilik so‘rovda eng katta muammo ko‘rsatkichi (Qisman+Yo‘q) filtrlash va saralash (14), mahsulotni tez topish (12) va foydalanish osonligi (11) da chiqqan. Shu asosda 4 segment ajratilgan: Tezkor xaridorlar (Primary), Yangi foydalanuvchilar (Secondary), Talabchan foydalanuvchilar (Secondary) va Ehtiyotkor xaridorlar (Support)."
+    },
+    {
+      "title": "Aziza Karimova — Primary Persona va Empatiya xaritasi",
+      "description": "24 yoshli yosh mutaxassis (o‘rta–yuqori tajriba), Android smartfonda kuniga 3–5 marta mobil internetdan foydalanadi. Shiori: «Kerakli mahsulotni tez topib, 2–3 daqiqada buyurtma bermoqchiman.» Empatiya xaritasida u Telegram/Instagram’da mahsulot ko‘rib saytdan izlaydi, filtr topolmasa scroll qiladi va checkout uzun bo‘lsa jarayonni tashlab ketishi mumkin."
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Personani intervyu, so‘rovnoma va kuzatish ma’lumotlarisiz, shunchaki taxmin asosida tuzish.",
+      "fix": "2-bosqichga amal qiling: avval uchala tadqiqot manbasidan ma’lumot yig‘ib, muammo ko‘rsatkichlarini aniqlang."
+    },
+    {
+      "mistake": "Barcha foydalanuvchilarni bitta guruhga qo‘shib yuborish va segmentlashni o‘tkazib yuborish.",
+      "fix": "Yoshi, tajribasi, maqsadi, muammolari va odatlariga ko‘ra guruhlang hamda eng muhim segmentni Primary Persona qilib tanlang."
+    },
+    {
+      "mistake": "Empatiya xaritasida faqat Sees/Hears ni yozib, Pain va Gain nuqtalarini bo‘sh qoldirish.",
+      "fix": "2.7-jadval kabi 4 ta asosiy bo‘lim bilan birga aniq og‘riq nuqtalari (Pain) va kutilgan foyda (Gain) ni ham to‘ldiring."
+    }
+  ],
+  "practice_task": {
+    "title": "O‘z loyihangiz uchun Persona va Empatiya xaritasi tuzing",
+    "steps": [
+      "Tadqiqot ma’lumotlari (intervyu, so‘rovnoma, kuzatish) asosida foydalanuvchilarni 3–4 segmentga ajrating va Primary Personani tanlang.",
+      "Persona kartasini to‘ldiring: yoshi, kasbi, tajribasi, maqsadi, ehtiyoji, pain points, qurilma, odatlar, motivatsiya va shior (quote).",
+      "Shu persona asosida Empatiya xaritasining 4 bo‘limini (Sees, Hears, Thinks & Feels, Says & Does) hamda Pain va Gain qismlarini yozing.",
+      "Tayyor persona va empatiya xaritasini guruhda o‘zaro muhokama qilib aniqlashtiring."
+    ]
+  },
+  "glossary": [
+    {
+      "term": "Segmentlash",
+      "definition": "O‘xshash foydalanuvchilarni yoshi, tajribasi, maqsadi, muammolari va foydalanish odatlariga qarab guruhlarga ajratish jarayoni."
+    },
+    {
+      "term": "Primary Persona",
+      "definition": "Eng ko‘p uchraydigan va loyiha uchun eng muhim segmentni ifodalovchi asosiy foydalanuvchi modeli."
+    },
+    {
+      "term": "Secondary / Support Persona",
+      "definition": "Asosiy segmentdan tashqari qo‘shimcha foydalanuvchi guruhlari (masalan, yangi, talabchan yoki ehtiyotkor xaridorlar)."
+    },
+    {
+      "term": "Empatiya xaritasi (Empathy Map)",
+      "definition": "Persona nimani ko‘rishi, eshitishi, o‘ylashi/his qilishi va nima qilishini hamda Pain va Gain nuqtalarini aks ettiruvchi jadval."
+    },
+    {
+      "term": "Pain va Gain",
+      "definition": "Empatiya xaritasidagi foydalanuvchi og‘riq nuqtalari (Pain) va u kutayotgan foyda hamda qulay natija (Gain)."
+    }
+  ]
+}

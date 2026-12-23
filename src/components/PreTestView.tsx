@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { AlertCircle, BookOpenCheck, Clock, Play, Timer } from 'lucide-react';
+import { AlertCircle, BookOpen, BookOpenCheck, Clock, Play, Timer } from 'lucide-react';
 import type {
   CatalogData,
   Difficulty,
@@ -17,6 +17,7 @@ interface PreTestViewProps {
   target: TestTarget;
   initialDifficulty: Difficulty | 'all';
   onCancel: () => void;
+  onOpenGuide: (topicCode: string) => void;
   onStart: (questions: PreparedQuestion[], config: TestSessionConfig) => void;
 }
 
@@ -64,8 +65,15 @@ export function PreTestView({
   target,
   initialDifficulty,
   onCancel,
+  onOpenGuide,
   onStart,
 }: PreTestViewProps) {
+  const guideTopicCode =
+    target.kind === 'topic-variant'
+      ? target.topicCode
+      : target.kind === 'sample'
+        ? '1.1'
+        : null;
   const savedStudent = useMemo(() => loadStudentInfo(), []);
 
   const [questions, setQuestions] = useState<PreparedQuestion[] | null>(null);
@@ -93,24 +101,43 @@ export function PreTestView({
   const [studentGroup, setStudentGroup] = useState(savedStudent.group);
 
   useEffect(() => {
-    let active = true;
+    const controller = new AbortController();
     setLoading(true);
     setError(null);
-    loadTargetQuestions(catalog, target)
+    loadTargetQuestions(catalog, target, controller.signal)
       .then((loaded) => {
-        if (!active) return;
+        if (controller.signal.aborted) return;
         setQuestions(loaded);
         setLoading(false);
       })
       .catch((err: unknown) => {
-        if (!active) return;
+        if (controller.signal.aborted) return;
         setError(err instanceof Error ? err.message : 'Savollarni yuklab bo‘lmadi.');
         setLoading(false);
       });
     return () => {
-      active = false;
+      controller.abort();
     };
   }, [catalog, target, reloadToken]);
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return;
+      const el = e.target as HTMLElement | null;
+      if (
+        el &&
+        (el.tagName === 'INPUT' ||
+          el.tagName === 'TEXTAREA' ||
+          el.tagName === 'SELECT' ||
+          el.isContentEditable)
+      ) {
+        return;
+      }
+      onCancel();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [onCancel]);
 
   const diffCounts = useMemo(() => {
     const counts: Record<Difficulty, number> = { easy: 0, medium: 0, hard: 0 };
@@ -149,16 +176,29 @@ export function PreTestView({
           <p className="mt-1 text-sm text-[var(--text-secondary)]">{target.subtitle}</p>
 
           {!loading && !error && questions ? (
-            <div className="mt-3.5 flex flex-wrap items-center gap-x-4 gap-y-1 font-mono text-xs tabular-nums text-[var(--text-muted)]">
-              <span>{questions.length} savol</span>
-              <span className="inline-flex items-center gap-1">
-                <Clock className="h-3.5 w-3.5" />
-                {target.recommendedTimeMin} daq
-              </span>
-              {questions.length > 0 ? (
-                <span>
-                  O:{diffCounts.easy} · O‘:{diffCounts.medium} · Q:{diffCounts.hard}
+            <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2">
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-1 font-mono text-xs tabular-nums text-[var(--text-muted)]">
+                <span>{questions.length} savol</span>
+                <span className="inline-flex items-center gap-1">
+                  <Clock className="h-3.5 w-3.5" />
+                  {target.recommendedTimeMin} daq
                 </span>
+                {questions.length > 0 ? (
+                  <span>
+                    O:{diffCounts.easy} · O‘:{diffCounts.medium} · Q:{diffCounts.hard}
+                  </span>
+                ) : null}
+              </div>
+
+              {guideTopicCode ? (
+                <button
+                  type="button"
+                  onClick={() => onOpenGuide(guideTopicCode)}
+                  className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1 text-xs font-medium text-[var(--accent-fg)] transition-colors duration-150 hover:bg-[var(--accent-soft)]"
+                >
+                  <BookOpen className="h-3.5 w-3.5" />
+                  <span>Qo‘llanmani o‘qish</span>
+                </button>
               ) : null}
             </div>
           ) : null}
@@ -306,20 +346,36 @@ export function PreTestView({
                   <span className="font-normal text-[var(--text-muted)]">(ixtiyoriy)</span>
                 </h2>
                 <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
-                  <input
-                    type="text"
-                    value={studentName}
-                    onChange={(e) => setStudentName(e.target.value)}
-                    placeholder="Ism-familiya"
-                    className="h-10 rounded-lg border border-[var(--border)] bg-[var(--bg)] px-3 text-sm text-[var(--text)] placeholder:text-[var(--text-muted)] transition-colors duration-150 focus:border-[var(--accent)] focus:bg-[var(--surface)] focus:outline-none"
-                  />
-                  <input
-                    type="text"
-                    value={studentGroup}
-                    onChange={(e) => setStudentGroup(e.target.value)}
-                    placeholder="Guruh / sinf"
-                    className="h-10 rounded-lg border border-[var(--border)] bg-[var(--bg)] px-3 text-sm text-[var(--text)] placeholder:text-[var(--text-muted)] transition-colors duration-150 focus:border-[var(--accent)] focus:bg-[var(--surface)] focus:outline-none"
-                  />
+                  <div>
+                    <label htmlFor="pretest-student-name" className="sr-only">
+                      Ism-familiya
+                    </label>
+                    <input
+                      id="pretest-student-name"
+                      name="studentName"
+                      type="text"
+                      autoComplete="name"
+                      value={studentName}
+                      onChange={(e) => setStudentName(e.target.value)}
+                      placeholder="Ism-familiya"
+                      className="h-10 w-full rounded-lg border border-[var(--border)] bg-[var(--bg)] px-3 text-sm text-[var(--text)] placeholder:text-[var(--text-muted)] transition-colors duration-150 focus:border-[var(--accent)] focus:bg-[var(--surface)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]/35"
+                    />
+                  </div>
+                  <div>
+                    <label htmlFor="pretest-student-group" className="sr-only">
+                      Guruh / sinf
+                    </label>
+                    <input
+                      id="pretest-student-group"
+                      name="studentGroup"
+                      type="text"
+                      autoComplete="organization"
+                      value={studentGroup}
+                      onChange={(e) => setStudentGroup(e.target.value)}
+                      placeholder="Guruh / sinf"
+                      className="h-10 w-full rounded-lg border border-[var(--border)] bg-[var(--bg)] px-3 text-sm text-[var(--text)] placeholder:text-[var(--text-muted)] transition-colors duration-150 focus:border-[var(--accent)] focus:bg-[var(--surface)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]/35"
+                    />
+                  </div>
                 </div>
               </div>
 

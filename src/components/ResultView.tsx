@@ -11,7 +11,8 @@ import {
   User,
   XCircle,
 } from 'lucide-react';
-import { OPTION_KEYS, type CompletedResult } from '../types/test';
+import { OPTION_KEYS, type CatalogData, type CompletedResult } from '../types/test';
+import { GuideDrawer } from './GuideDrawer';
 import { downloadResultCsv, downloadResultJson } from '../lib/export';
 import {
   formatDateTime,
@@ -25,6 +26,7 @@ import {
 type ReviewFilter = 'all' | 'wrong' | 'flagged' | 'correct';
 
 interface ResultViewProps {
+  catalog: CatalogData;
   result: CompletedResult;
   onRetryWrong: () => void;
   onRetake: () => void;
@@ -50,8 +52,15 @@ function statusPillStyle(tone: 'emerald' | 'blue' | 'amber' | 'rose'): string {
   }
 }
 
-export function ResultView({ result, onRetryWrong, onRetake, onGoHome }: ResultViewProps) {
+export function ResultView({
+  catalog,
+  result,
+  onRetryWrong,
+  onRetake,
+  onGoHome,
+}: ResultViewProps) {
   const [filter, setFilter] = useState<ReviewFilter>('all');
+  const [guideTopic, setGuideTopic] = useState<string | null>(null);
   const status = getResultStatus(result.percent);
   const missedCount = result.wrongCount + result.unansweredCount;
   const flaggedCount = useMemo(
@@ -208,9 +217,10 @@ export function ResultView({ result, onRetryWrong, onRetake, onGoHome }: ResultV
             <button
               type="button"
               onClick={() => window.print()}
+              aria-label="Natijani chop etish"
               className="inline-flex h-10 items-center gap-1.5 rounded-lg px-3 text-sm font-medium text-[var(--text-secondary)] transition-colors duration-150 hover:bg-[var(--surface-subtle)] hover:text-[var(--text)]"
             >
-              <Printer className="h-4 w-4" />
+              <Printer className="h-4 w-4" aria-hidden="true" />
               <span className="hidden sm:inline">Chop etish</span>
             </button>
 
@@ -396,16 +406,33 @@ export function ResultView({ result, onRetryWrong, onRetake, onGoHome }: ResultV
                     <span className="font-semibold">Izoh: </span>
                     {q.explanation}
                   </p>
-                  <p className="mt-2 inline-flex items-center gap-1.5 rounded-md border border-[var(--border)] bg-[var(--surface)] px-2 py-0.5 font-mono text-xs text-[var(--text-secondary)]">
-                    <BookOpen className="h-3.5 w-3.5" />
-                    {q.source}
-                  </p>
+                  <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2">
+                    <p className="inline-flex items-center gap-1.5 rounded-md border border-[var(--border)] bg-[var(--surface)] px-2 py-0.5 font-mono text-xs text-[var(--text-secondary)]">
+                      <BookOpen className="h-3.5 w-3.5" />
+                      {q.source}
+                    </p>
+                    <button
+                      type="button"
+                      onClick={() => setGuideTopic(q.topicCode)}
+                      className="no-print inline-flex items-center gap-1.5 rounded-md px-2 py-1 text-xs font-medium text-[var(--accent-fg)] transition-colors duration-150 hover:bg-[var(--accent-soft)]"
+                    >
+                      <BookOpen className="h-3.5 w-3.5" />
+                      <span>Qo‘llanmani ochish ({q.topicCode})</span>
+                    </button>
+                  </div>
                 </div>
               </article>
             ))}
           </div>
         )}
       </section>
+
+      <GuideDrawer
+        open={guideTopic !== null}
+        catalog={catalog}
+        topicCode={guideTopic}
+        onClose={() => setGuideTopic(null)}
+      />
     </div>
   );
 }

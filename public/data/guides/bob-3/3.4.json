@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "chapter": 3,
+  "topic": "3.4",
+  "title": "UI kit (style guide) ishlab chiqish",
+  "read_time_min": 3,
+  "source_pages": "III bob, 3.4 (chapters/topics/3.4.md)",
+  "summary": "UI kit (Style Guide) loyiha bo‘ylab interfeys elementlarining ranglar palitrasiga mos va bir xil ko‘rinishda bo‘lishini ta’minlaydi. Ushbu mavzuda kirituvchi maydon (input) elementining 4 ta asosiy holati — oddiy (default), placeholder bilan, aktiv (focus) va xato (error) holatlari hamda ularning chegara, matn va fon ranglari UI kit palitrasiga asoslanishi ko‘rib chiqilgan.",
+  "key_points": [
+    "UI kit uchun kerakli vositalar: kompyuter yoki noutbuk, internet aloqasi, prototiplash dasturi (Figma yoki Sketch) va veb-brauzer (Google Chrome, Firefox va boshqalar).",
+    "Kirituvchi maydon bo‘limida 4 ta holat ko‘rsatiladi: oddiy (default), placeholder bilan input, aktiv (focus) va xato (error) holati.",
+    "Har bir kirituvchi maydon elementi UI kitda belgilangan ranglar palitrasiga mos ravishda loyihalanadi.",
+    "Input elementlarining chegara, matn va fon ranglari tasodifiy emas, balki UI kitdagi ranglarga asoslanishi kerak."
+  ],
+  "comparisons": [
+    {
+      "title": "Oddiy (default) va Placeholder bilan input holati",
+      "left_label": "Oddiy (default) holat",
+      "left_text": "Kirituvchi maydonning foydalanuvchi bilan o‘zaro ta’sirdan oldingi standart, asosiy ko‘rinishi.",
+      "right_label": "Placeholder bilan input",
+      "right_text": "Maydon ichida qanday ma’lumot kiritilishi kerakligini ko‘rsatib turuvchi yordamchi matnli holat."
+    },
+    {
+      "title": "Aktiv (focus) va Xato (error) holati",
+      "left_label": "Aktiv (focus) holat",
+      "left_text": "Foydalanuvchi maydonni tanlab, ma’lumot kiritayotgan paytdagi ajratib ko‘rsatilgan holat.",
+      "right_label": "Xato (error) holati",
+      "right_text": "Noto‘g‘ri yoki talabga mos bo‘lmagan ma’lumot kiritilganda foydalanuvchini ogohlantiruvchi holat."
+    }
+  ],
+  "examples": [
+    {
+      "title": "Kiritish maydonining 4 ta holatini UI kitda tayyorlash",
+      "description": "Figma yoki Sketch dasturida input elementining oddiy (default), placeholder bilan, aktiv (focus) va xato (error) ko‘rinishlari alohida ishlab chiqiladi."
+    },
+    {
+      "title": "Chegara, matn va fon ranglarini palitraga moslash",
+      "description": "Har bir input holatining chegara, matn va fon ranglari UI kitda belgilangan ranglar palitrasiga asoslangan holda bir xil uslubda beriladi."
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "UI kitda faqat oddiy (default) input holatini chizib, boshqa holatlarni unutish.",
+      "fix": "Kamida 4 ta asosiy holatni tayyorlang: oddiy (default), placeholder bilan, aktiv (focus) va xato (error)."
+    },
+    {
+      "mistake": "Kirituvchi maydonlarda chegara, matn va fon ranglarini UI kit palitrasidan tashqarida tanlash.",
+      "fix": "Har bir input holatidagi chegara, matn va fon ranglarini faqat UI kitda belgilangan ranglarga asoslang."
+    }
+  ],
+  "practice_task": {
+    "title": "Tanlagan loyihangiz uchun UI kit (Style Guide) yarating",
+    "steps": [
+      "Figma yoki Sketch dasturini ochib, loyihangiz uchun UI kit ranglar palitrasini jamlang.",
+      "Kirituvchi maydonning 4 ta holatini (default, placeholder bilan, focus va error) yarating.",
+      "Har bir holatdagi chegara, matn va fon ranglari UI kit palitrasiga to‘liq mos kelishini tekshiring."
+    ]
+  },
+  "glossary": [
+    {
+      "term": "Oddiy (default) holat",
+      "definition": "Kirituvchi maydonning hech qanday tanlov yoki xatolik bo‘lmagan dastlabki holati."
+    },
+    {
+      "term": "Placeholder",
+      "definition": "Kirituvchi maydon ichida foydalanuvchiga yo‘l-yo‘riq beruvchi ko‘rinishdagi matn bilan input holati."
+    },
+    {
+      "term": "Aktiv (focus) holat",
+      "definition": "Foydalanuvchi aynan shu kirituvchi maydonni tanlab, unga yozayotgan paytdagi holati."
+    },
+    {
+      "term": "Xato (error) holati",
+      "definition": "Kirituvchi maydonda xatolik yuz berganini ko‘rsatish uchun UI kit palitrasiga mos ajratilgan holat."
+    }
+  ]
+}

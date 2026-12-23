@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { memo, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   AlertTriangle,
   ArrowLeft,
@@ -13,7 +13,15 @@ import {
   X,
   XCircle,
 } from 'lucide-react';
-import { OPTION_KEYS, type ActiveAttempt, type OptionKey, type ThemeMode } from '../types/test';
+import {
+  OPTION_KEYS,
+  type ActiveAttempt,
+  type CatalogData,
+  type OptionKey,
+  type PreparedQuestion,
+  type ThemeMode,
+} from '../types/test';
+import { GuideDrawer } from './GuideDrawer';
 import {
   formatDuration,
   getDifficultyLabel,
@@ -21,7 +29,142 @@ import {
   getTypeLabel,
 } from '../lib/format';
 
+interface ExamTimerProps {
+  isExam: boolean;
+  startedAt: string;
+  endsAt: string | null;
+  timeLimitSec: number;
+  onTimeUp: () => void;
+}
+
+const ExamTimer = memo(function ExamTimer({
+  isExam,
+  startedAt,
+  endsAt,
+  timeLimitSec,
+  onTimeUp,
+}: ExamTimerProps) {
+  const [nowMs, setNowMs] = useState(() => Date.now());
+  const autoFinishedRef = useRef(false);
+
+  useEffect(() => {
+    const id = window.setInterval(() => {
+      setNowMs(Date.now());
+    }, 1000);
+    return () => window.clearInterval(id);
+  }, []);
+
+  const remainingSec = useMemo(() => {
+    if (!isExam || !endsAt) return null;
+    const ends = new Date(endsAt).getTime();
+    return Math.max(0, Math.ceil((ends - nowMs) / 1000));
+  }, [isExam, endsAt, nowMs]);
+
+  const elapsedSec = useMemo(() => {
+    const start = new Date(startedAt).getTime();
+    return Math.max(0, Math.floor((nowMs - start) / 1000));
+  }, [startedAt, nowMs]);
+
+  useEffect(() => {
+    if (isExam && remainingSec === 0 && !autoFinishedRef.current) {
+      autoFinishedRef.current = true;
+      onTimeUp();
+    }
+  }, [isExam, remainingSec, onTimeUp]);
+
+  const timerTone: 'normal' | 'warning' | 'danger' = useMemo(() => {
+    if (!isExam || remainingSec === null) return 'normal';
+    const warnThreshold = Math.max(60, Math.floor(timeLimitSec * 0.2));
+    if (remainingSec <= 30) return 'danger';
+    if (remainingSec <= warnThreshold) return 'warning';
+    return 'normal';
+  }, [isExam, remainingSec, timeLimitSec]);
+
+  const timerStyle =
+    timerTone === 'danger'
+      ? 'border-[var(--danger-border)] bg-[var(--danger-soft)] text-[var(--danger-fg)]'
+      : timerTone === 'warning'
+        ? 'border-[var(--warning-border)] bg-[var(--warning-soft)] text-[var(--warning-fg)]'
+        : 'border-[var(--border)] bg-[var(--surface-subtle)] text-[var(--text)]';
+
+  return (
+    <div
+      className={`inline-flex h-9 items-center gap-1.5 rounded-lg border px-2.5 font-mono text-xs font-semibold tabular-nums transition-colors duration-200 sm:px-3 sm:text-sm ${timerStyle}`}
+      title={isExam ? 'Qolgan vaqt' : 'O‘tgan vaqt'}
+      aria-live="off"
+    >
+      <Clock className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+      <span>
+        {isExam && remainingSec !== null
+          ? formatDuration(remainingSec)
+          : formatDuration(elapsedSec)}
+      </span>
+    </div>
+  );
+});
+
+interface QuestionNavigatorProps {
+  questions: PreparedQuestion[];
+  currentIndex: number;
+  answers: Record<string, OptionKey>;
+  flags: Record<string, boolean>;
+  isExam: boolean;
+  onSelect: (index: number) => void;
+}
+
+const QuestionNavigator = memo(function QuestionNavigator({
+  questions,
+  currentIndex,
+  answers,
+  flags,
+  isExam,
+  onSelect,
+}: QuestionNavigatorProps) {
+  return (
+    <div className="grid grid-cols-6 gap-1.5 sm:grid-cols-8 lg:grid-cols-5">
+      {questions.map((q, idx) => {
+        const isCurrent = idx === currentIndex;
+        const ans = answers[q.id];
+        const flagged = Boolean(flags[q.id]);
+
+        let cls =
+          'border-[var(--border)] bg-[var(--bg)] text-[var(--text-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--text)]';
+
+        if (flagged) {
+          cls =
+            'border-[var(--warning-border)] bg-[var(--warning-soft)] text-[var(--warning-fg)]';
+        } else if (!isExam && ans) {
+          cls =
+            ans === q.correct
+              ? 'border-[var(--success-border)] bg-[var(--success-soft)] text-[var(--success-fg)]'
+              : 'border-[var(--danger-border)] bg-[var(--danger-soft)] text-[var(--danger-fg)]';
+        } else if (ans) {
+          cls = 'border-[var(--accent)] bg-[var(--accent)] text-[var(--accent-on)]';
+        }
+
+        return (
+          <button
+            key={q.id}
+            type="button"
+            onClick={() => onSelect(idx)}
+            aria-label={`Savol ${idx + 1}${isCurrent ? ' (joriy)' : ''}${flagged ? ' (belgilangan)' : ''}`}
+            aria-current={isCurrent ? 'step' : undefined}
+            className={`flex h-9 items-center justify-center rounded-md border font-mono text-xs font-medium tabular-nums transition-colors duration-150 ${cls} ${
+              isCurrent
+                ? 'ring-2 ring-[var(--text)] ring-offset-1 ring-offset-[var(--surface)]'
+                : ''
+            }`}
+          >
+            {idx + 1}
+          </button>
+        );
+      })}
+    </div>
+  );
+});
+
 interface ExamViewProps {
+  catalog: CatalogData;
   attempt: ActiveAttempt;
   theme: ThemeMode;
   onToggleTheme: () => void;
@@ -31,6 +174,7 @@ interface ExamViewProps {
 }
 
 export function ExamView({
+  catalog,
   attempt,
   theme,
   onToggleTheme,
@@ -40,8 +184,7 @@ export function ExamView({
 }: ExamViewProps) {
   const [confirmOpen, setConfirmOpen] = useState(false);
   const [drawerOpen, setDrawerOpen] = useState(false);
-  const [nowMs, setNowMs] = useState(() => Date.now());
-  const autoFinishedRef = useRef(false);
+  const [guideOpen, setGuideOpen] = useState(false);
 
   const isExam = attempt.mode === 'exam';
   const total = attempt.questions.length;
@@ -61,41 +204,16 @@ export function ExamView({
   const unansweredCount = total - answeredCount;
   const progressPct = total > 0 ? Math.round((answeredCount / total) * 100) : 0;
 
-  const remainingSec = useMemo(() => {
-    if (!isExam || !attempt.endsAt) return null;
-    const ends = new Date(attempt.endsAt).getTime();
-    return Math.max(0, Math.ceil((ends - nowMs) / 1000));
-  }, [isExam, attempt.endsAt, nowMs]);
-
-  const elapsedSec = useMemo(() => {
-    const start = new Date(attempt.startedAt).getTime();
-    return Math.max(0, Math.floor((nowMs - start) / 1000));
-  }, [attempt.startedAt, nowMs]);
-
-  const timerTone: 'normal' | 'warning' | 'danger' = useMemo(() => {
-    if (!isExam || remainingSec === null) return 'normal';
-    const warnThreshold = Math.max(60, Math.floor(attempt.timeLimitSec * 0.2));
-    if (remainingSec <= 30) return 'danger';
-    if (remainingSec <= warnThreshold) return 'warning';
-    return 'normal';
-  }, [isExam, remainingSec, attempt.timeLimitSec]);
-
   const attemptRef = useRef(attempt);
   attemptRef.current = attempt;
 
-  useEffect(() => {
-    const id = window.setInterval(() => {
-      setNowMs(Date.now());
-    }, 1000);
-    return () => window.clearInterval(id);
-  }, []);
+  const handleTimeUp = useCallback(() => {
+    onFinish(attemptRef.current);
+  }, [onFinish]);
 
-  useEffect(() => {
-    if (isExam && remainingSec === 0 && !autoFinishedRef.current) {
-      autoFinishedRef.current = true;
-      onFinish(attemptRef.current);
-    }
-  }, [isExam, remainingSec, onFinish]);
+  const handleCloseGuide = useCallback(() => {
+    setGuideOpen(false);
+  }, []);
 
   const handleSelectOption = useCallback(
     (opt: OptionKey) => {
@@ -135,6 +253,10 @@ export function ExamView({
     const onKeyDown = (e: KeyboardEvent) => {
       if (confirmOpen) {
         if (e.key === 'Escape') setConfirmOpen(false);
+        return;
+      }
+      if (guideOpen) {
+        if (e.key === 'Escape') setGuideOpen(false);
         return;
       }
       if (drawerOpen) {
@@ -180,59 +302,15 @@ export function ExamView({
 
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [attempt.currentIndex, confirmOpen, drawerOpen, goToIndex, handleSelectOption, handleToggleFlag]);
+  }, [attempt.currentIndex, confirmOpen, drawerOpen, guideOpen, goToIndex, handleSelectOption, handleToggleFlag]);
 
-  const renderNavigatorGrid = (onPick?: () => void) => (
-    <div className="grid grid-cols-6 gap-1.5 sm:grid-cols-8 lg:grid-cols-5">
-      {attempt.questions.map((q, idx) => {
-        const isCurrent = idx === attempt.currentIndex;
-        const ans = attempt.answers[q.id];
-        const flagged = Boolean(attempt.flags[q.id]);
-
-        let cls =
-          'border-[var(--border)] bg-[var(--bg)] text-[var(--text-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--text)]';
-
-        if (flagged) {
-          cls =
-            'border-[var(--warning-border)] bg-[var(--warning-soft)] text-[var(--warning-fg)]';
-        } else if (!isExam && ans) {
-          cls =
-            ans === q.correct
-              ? 'border-[var(--success-border)] bg-[var(--success-soft)] text-[var(--success-fg)]'
-              : 'border-[var(--danger-border)] bg-[var(--danger-soft)] text-[var(--danger-fg)]';
-        } else if (ans) {
-          cls = 'border-[var(--accent)] bg-[var(--accent)] text-[var(--accent-on)]';
-        }
-
-        return (
-          <button
-            key={q.id}
-            type="button"
-            onClick={() => {
-              goToIndex(idx);
-              onPick?.();
-            }}
-            aria-label={`Savol ${idx + 1}${isCurrent ? ' (joriy)' : ''}${flagged ? ' (belgilangan)' : ''}`}
-            aria-current={isCurrent ? 'step' : undefined}
-            className={`flex h-9 items-center justify-center rounded-md border font-mono text-xs font-medium tabular-nums transition-colors duration-150 ${cls} ${
-              isCurrent
-                ? 'ring-2 ring-[var(--text)] ring-offset-1 ring-offset-[var(--surface)]'
-                : ''
-            }`}
-          >
-            {idx + 1}
-          </button>
-        );
-      })}
-    </div>
+  const handleMobileNavSelect = useCallback(
+    (idx: number) => {
+      goToIndex(idx);
+      setDrawerOpen(false);
+    },
+    [goToIndex],
   );
-
-  const timerStyle =
-    timerTone === 'danger'
-      ? 'border-[var(--danger-border)] bg-[var(--danger-soft)] text-[var(--danger-fg)]'
-      : timerTone === 'warning'
-        ? 'border-[var(--warning-border)] bg-[var(--warning-soft)] text-[var(--warning-fg)]'
-        : 'border-[var(--border)] bg-[var(--surface-subtle)] text-[var(--text)]';
 
   return (
     <div className="min-h-screen bg-[var(--bg)]">
@@ -247,7 +325,7 @@ export function ExamView({
               title="Katalogga chiqish (urinish saqlanadi)"
               aria-label="Katalogga chiqish"
             >
-              <ArrowLeft className="h-4 w-4" />
+              <ArrowLeft className="h-4 w-4" aria-hidden="true" />
               <span className="hidden sm:inline">Chiqish</span>
             </button>
 
@@ -262,18 +340,27 @@ export function ExamView({
           </div>
 
           <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
-            <div
-              className={`inline-flex h-9 items-center gap-1.5 rounded-lg border px-2.5 font-mono text-xs font-semibold tabular-nums transition-colors duration-200 sm:px-3 sm:text-sm ${timerStyle}`}
-              title={isExam ? 'Qolgan vaqt' : 'O‘tgan vaqt'}
-              aria-live="off"
-            >
-              <Clock className="h-3.5 w-3.5 shrink-0" />
-              <span>
-                {isExam && remainingSec !== null
-                  ? formatDuration(remainingSec)
-                  : formatDuration(elapsedSec)}
-              </span>
-            </div>
+            {/* Guide button strictly allowed ONLY in Practice mode */}
+            {!isExam ? (
+              <button
+                type="button"
+                onClick={() => setGuideOpen(true)}
+                className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2.5 text-xs font-medium text-[var(--text)] transition-colors duration-150 hover:border-[var(--accent)] hover:bg-[var(--accent-soft)] hover:text-[var(--accent-fg)] sm:px-3 sm:text-sm"
+                title={`Joriy mavzu (${currentQ.topicCode}) qo‘llanmasi`}
+                aria-label="Qo‘llanmani ochish"
+              >
+                <BookOpen className="h-4 w-4 text-[var(--accent)]" aria-hidden="true" />
+                <span className="hidden sm:inline">Qo‘llanma</span>
+              </button>
+            ) : null}
+
+            <ExamTimer
+              isExam={isExam}
+              startedAt={attempt.startedAt}
+              endsAt={attempt.endsAt}
+              timeLimitSec={attempt.timeLimitSec}
+              onTimeUp={handleTimeUp}
+            />
 
             <button
               type="button"
@@ -281,7 +368,11 @@ export function ExamView({
               className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--surface)] text-[var(--text-secondary)] transition-colors duration-150 hover:bg-[var(--surface-subtle)] hover:text-[var(--text)]"
               aria-label={theme === 'dark' ? 'Yorug‘ rejim' : 'Qorong‘i rejim'}
             >
-              {theme === 'dark' ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
+              {theme === 'dark' ? (
+                <Sun className="h-4 w-4" aria-hidden="true" />
+              ) : (
+                <Moon className="h-4 w-4" aria-hidden="true" />
+              )}
             </button>
 
             <button
@@ -410,6 +501,7 @@ export function ExamView({
           {/* Instant feedback (Practice mode) */}
           {showInstantFeedback ? (
             <div
+              aria-live="polite"
               className={`rounded-xl border p-4 text-sm ${
                 selected === currentQ.correct
                   ? 'border-[var(--success-border)] bg-[var(--success-soft)]'
@@ -503,7 +595,14 @@ export function ExamView({
               </span>
             </div>
 
-            {renderNavigatorGrid()}
+            <QuestionNavigator
+              questions={attempt.questions}
+              currentIndex={attempt.currentIndex}
+              answers={attempt.answers}
+              flags={attempt.flags}
+              isExam={isExam}
+              onSelect={goToIndex}
+            />
 
             <div className="mt-4 flex flex-wrap gap-x-3 gap-y-1.5 border-t border-[var(--border)] pt-3 text-xs text-[var(--text-muted)]">
               <span className="inline-flex items-center gap-1.5">
@@ -560,9 +659,10 @@ export function ExamView({
           <button
             type="button"
             onClick={() => setDrawerOpen(true)}
+            aria-label="Savollar navigatorini ochish"
             className="inline-flex h-11 flex-1 items-center justify-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface-subtle)] px-3 font-mono text-xs font-medium tabular-nums text-[var(--text)]"
           >
-            <LayoutGrid className="h-4 w-4 text-[var(--text-secondary)]" />
+            <LayoutGrid className="h-4 w-4 text-[var(--text-secondary)]" aria-hidden="true" />
             <span>
               {answeredCount}/{total}
             </span>
@@ -601,7 +701,7 @@ export function ExamView({
             role="dialog"
             aria-modal="true"
             aria-label="Savollar navigatori"
-            className="overlay-shadow relative z-10 max-h-[75vh] overflow-y-auto rounded-t-2xl border-t border-[var(--border)] bg-[var(--surface)] p-5"
+            className="overlay-shadow relative z-10 max-h-[75vh] overflow-y-auto overscroll-contain rounded-t-2xl border-t border-[var(--border)] bg-[var(--surface)] p-5"
           >
             <div className="mb-4 flex items-center justify-between">
               <div>
@@ -616,17 +716,34 @@ export function ExamView({
                 className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-[var(--border)] text-[var(--text-secondary)]"
                 aria-label="Yopish"
               >
-                <X className="h-4 w-4" />
+                <X className="h-4 w-4" aria-hidden="true" />
               </button>
             </div>
-            {renderNavigatorGrid(() => setDrawerOpen(false))}
+            <QuestionNavigator
+              questions={attempt.questions}
+              currentIndex={attempt.currentIndex}
+              answers={attempt.answers}
+              flags={attempt.flags}
+              isExam={isExam}
+              onSelect={handleMobileNavSelect}
+            />
           </div>
         </div>
       ) : null}
 
+      {/* Practice mode only: study-guide slide-over / mobile bottom sheet */}
+      {!isExam ? (
+        <GuideDrawer
+          open={guideOpen}
+          catalog={catalog}
+          topicCode={currentQ.topicCode}
+          onClose={handleCloseGuide}
+        />
+      ) : null}
+
       {/* Finish confirmation dialog */}
       {confirmOpen ? (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4 backdrop-blur-xs">
+        <div className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto overscroll-contain bg-black/50 p-4 backdrop-blur-xs">
           <div
             role="dialog"
             aria-modal="true"

@@ -14,10 +14,26 @@ import { shuffleArray } from './shuffle';
  * against REST/GraphQL endpoints and replace `testDataProvider`.
  */
 export interface TestDataProvider {
-  fetchCatalog(): Promise<CatalogData>;
-  fetchTopicFile(relativeFile: string): Promise<TopicTestFile>;
-  fetchSampleFile(): Promise<TopicTestFile>;
+  fetchCatalog(signal?: AbortSignal): Promise<CatalogData>;
+  fetchTopicFile(relativeFile: string, signal?: AbortSignal): Promise<TopicTestFile>;
+  fetchSampleFile(signal?: AbortSignal): Promise<TopicTestFile>;
   clearCache(): void;
+}
+
+function isAbortError(err: unknown): boolean {
+  return err instanceof DOMException && err.name === 'AbortError';
+}
+
+function isCatalogShape(value: unknown): value is CatalogData {
+  if (!value || typeof value !== 'object') return false;
+  const v = value as Record<string, unknown>;
+  return Array.isArray(v.chapters) && Array.isArray(v.topics) && Array.isArray(v.presets);
+}
+
+function isTopicTestShape(value: unknown): value is TopicTestFile {
+  if (!value || typeof value !== 'object') return false;
+  const v = value as Record<string, unknown>;
+  return Array.isArray(v.questions) && typeof v.topic === 'string';
 }
 
 class StaticJsonTestProvider implements TestDataProvider {
@@ -25,53 +41,94 @@ class StaticJsonTestProvider implements TestDataProvider {
   private catalogCache: CatalogData | null = null;
   private topicCache = new Map<string, TopicTestFile>();
   private sampleCache: TopicTestFile | null = null;
+  private inFlight = new Map<string, Promise<unknown>>();
 
   constructor(baseUrl: string) {
     this.baseUrl = baseUrl.endsWith('/') ? baseUrl : `${baseUrl}/`;
   }
 
-  private async getJson<T>(path: string, errorLabel: string): Promise<T> {
+  private async getJson<T>(
+    path: string,
+    errorLabel: string,
+    signal?: AbortSignal,
+    validate?: (data: unknown) => data is T,
+  ): Promise<T> {
     const cleanPath = path.replace(/^\/+/, '');
     const url = `${this.baseUrl}data/${cleanPath}`;
-    let res: Response;
-    try {
-      res = await fetch(url, { cache: 'no-cache' });
-    } catch {
-      throw new Error(`${errorLabel} yuklanmadi: tarmoq ulanishini tekshiring.`);
+
+    const canDedupe = !signal;
+    if (canDedupe) {
+      const pending = this.inFlight.get(cleanPath);
+      if (pending) return pending as Promise<T>;
     }
-    if (!res.ok) {
-      throw new Error(`${errorLabel} topilmadi (HTTP ${res.status}).`);
+
+    const request = (async () => {
+      let res: Response;
+      try {
+        res = await fetch(url, { cache: 'no-cache', signal });
+      } catch (err) {
+        if (isAbortError(err)) throw err;
+        throw new Error(`${errorLabel} yuklanmadi: tarmoq ulanishini tekshiring.`);
+      }
+      if (!res.ok) {
+        throw new Error(`${errorLabel} topilmadi (HTTP ${res.status}).`);
+      }
+      let parsed: unknown;
+      try {
+        parsed = await res.json();
+      } catch (err) {
+        if (isAbortError(err)) throw err;
+        throw new Error(`${errorLabel} JSON formatida xatolik mavjud.`);
+      }
+      if (validate && !validate(parsed)) {
+        throw new Error(`${errorLabel} tuzilishi kutilgan sxemaga mos emas.`);
+      }
+      return parsed as T;
+    })();
+
+    if (canDedupe) {
+      this.inFlight.set(cleanPath, request);
+      try {
+        return await request;
+      } finally {
+        this.inFlight.delete(cleanPath);
+      }
     }
-    try {
-      return (await res.json()) as T;
-    } catch {
-      throw new Error(`${errorLabel} JSON formatida xatolik mavjud.`);
-    }
+    return request;
   }
 
-  async fetchCatalog(): Promise<CatalogData> {
+  async fetchCatalog(signal?: AbortSignal): Promise<CatalogData> {
     if (this.catalogCache) return this.catalogCache;
-    const data = await this.getJson<CatalogData>('catalog.json', 'Katalog fayli');
+    const data = await this.getJson<CatalogData>(
+      'catalog.json',
+      'Katalog fayli',
+      signal,
+      isCatalogShape,
+    );
     this.catalogCache = data;
     return data;
   }
 
-  async fetchTopicFile(relativeFile: string): Promise<TopicTestFile> {
+  async fetchTopicFile(relativeFile: string, signal?: AbortSignal): Promise<TopicTestFile> {
     const cached = this.topicCache.get(relativeFile);
     if (cached) return cached;
     const data = await this.getJson<TopicTestFile>(
       relativeFile,
       `Mavzu test fayli (${relativeFile})`,
+      signal,
+      isTopicTestShape,
     );
     this.topicCache.set(relativeFile, data);
     return data;
   }
 
-  async fetchSampleFile(): Promise<TopicTestFile> {
+  async fetchSampleFile(signal?: AbortSignal): Promise<TopicTestFile> {
     if (this.sampleCache) return this.sampleCache;
     const data = await this.getJson<TopicTestFile>(
       'sample/1.1.sample.json',
       'Namuna test fayli',
+      signal,
+      isTopicTestShape,
     );
     this.sampleCache = data;
     return data;
@@ -81,6 +138,7 @@ class StaticJsonTestProvider implements TestDataProvider {
     this.catalogCache = null;
     this.topicCache.clear();
     this.sampleCache = null;
+    this.inFlight.clear();
   }
 }
 
@@ -88,16 +146,16 @@ export const testDataProvider: TestDataProvider = new StaticJsonTestProvider(
   import.meta.env.BASE_URL || '/',
 );
 
-export function loadCatalog(): Promise<CatalogData> {
-  return testDataProvider.fetchCatalog();
+export function loadCatalog(signal?: AbortSignal): Promise<CatalogData> {
+  return testDataProvider.fetchCatalog(signal);
 }
 
-export function loadTopicFile(relativeFile: string): Promise<TopicTestFile> {
-  return testDataProvider.fetchTopicFile(relativeFile);
+export function loadTopicFile(relativeFile: string, signal?: AbortSignal): Promise<TopicTestFile> {
+  return testDataProvider.fetchTopicFile(relativeFile, signal);
 }
 
-export function loadSampleFile(): Promise<TopicTestFile> {
-  return testDataProvider.fetchSampleFile();
+export function loadSampleFile(signal?: AbortSignal): Promise<TopicTestFile> {
+  return testDataProvider.fetchSampleFile(signal);
 }
 
 export function getPresetAvailableCount(catalog: CatalogData, preset: PresetMeta): number {
@@ -153,13 +211,14 @@ function attachTopicMeta(
 export async function loadTargetQuestions(
   catalog: CatalogData,
   target: TestTarget,
+  signal?: AbortSignal,
 ): Promise<PreparedQuestion[]> {
   if (target.kind === 'retry-wrong') {
     return target.questions.map((q) => ({ ...q, options: { ...q.options } }));
   }
 
   if (target.kind === 'sample') {
-    const sample = await loadSampleFile();
+    const sample = await loadSampleFile(signal);
     return attachTopicMeta(sample);
   }
 
@@ -170,7 +229,7 @@ export async function loadTargetQuestions(
     if (!meta) {
       throw new Error(`Mavzu katalogda topilmadi: ${target.topicCode}`);
     }
-    const file = await loadTopicFile(meta.file);
+    const file = await loadTopicFile(meta.file, signal);
     const wrapped = attachTopicMeta(file, meta.title);
     if (target.variant === 'all') return wrapped;
     return wrapped.filter((q) => q.variant === target.variant);
@@ -185,7 +244,7 @@ export async function loadTargetQuestions(
     .map((code) => topicMap.get(code))
     .filter((m): m is TopicMeta => Boolean(m));
 
-  const files = await Promise.all(targetMetas.map((m) => loadTopicFile(m.file)));
+  const files = await Promise.all(targetMetas.map((m) => loadTopicFile(m.file, signal)));
   const { mode, variant, variants, per_topic, total_questions } = preset.selection;
 
   if (mode === 'by_variant' && typeof variant === 'number') {

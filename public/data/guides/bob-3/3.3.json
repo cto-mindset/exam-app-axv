@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "chapter": 3,
+  "topic": "3.3",
+  "title": "Ikonka, tugma va navigatsiya elementlarini dizayni",
+  "read_time_min": 3,
+  "source_pages": "III bob, 3.3 (chapters/topics/3.3.md)",
+  "summary": "Bu mavzuda foydalanuvchini ro‘yxatdan o‘tkazish va avtorizatsiya qilish jarayoni uchun sodda, UX ga yo‘naltirilgan interfeys elementlari (input maydonlari, asosiy tugma, havola va tasdiqlash kodi oynasi) amaliy misolda ko‘rib chiqilgan. Jarayon telefon raqam kiritish, ism-familiya bilan ro‘yxatdan o‘tish va Telegram bot orqali kelgan 6 xonali OTP kodini kiritish bosqichlaridan iborat.",
+  "key_points": [
+    "Dizayn maqsadi — foydalanuvchini ro‘yxatdan o‘tkazish va avtorizatsiya qilish jarayonini sodda, tushunarli va xavfsiz tashkil etishdir.",
+    "Telefon raqam kiritish oynasida kirituvchi maydon, kod Telegram bot orqali yuborilishi haqida ma’lumot, asosiy «Ro‘yxatdan o‘tish» tugmasi va «Avtorizatsiyadan o‘tish» havolasi joylashtiriladi.",
+    "Ism va familiya kiritish bosqichi foydalanuvchi profilini shakllantirish va shaxsiylashtirilgan tajriba yaratish uchun xizmat qiladi.",
+    "OTP oynasida Telegram bot orqali kelgan 6 xonali kod uchun har bir raqamga alohida input maydonlar hamda kod qayerdan kelishi haqida aniq izoh bo‘ladi.",
+    "Kodni kutayotgan foydalanuvchiga «Telegram Bot» tugmasi orqali botga tez o‘tish va kod kelmasa ma’lum vaqt ichida qayta yuborish imkoniyati beriladi."
+  ],
+  "comparisons": [
+    {
+      "title": "Asosiy tugma va ikkilamchi havola (1-oyna)",
+      "left_label": "«Ro‘yxatdan o‘tish» tugmasi",
+      "left_text": "Telefon raqam kiritish oynasidagi asosiy harakat tugmasi bo‘lib, yangi foydalanuvchini keyingi bosqichga o‘tkazadi.",
+      "right_label": "«Avtorizatsiyadan o‘tish» havolasi",
+      "right_text": "Avval ro‘yxatdan o‘tgan foydalanuvchilar uchun mo‘ljallangan navigatsiya havolasi."
+    },
+    {
+      "title": "Telefon raqam va OTP tasdiqlash oynasi",
+      "left_label": "Telefon raqam oynasi",
+      "left_text": "Bitta telefon raqam input maydoni va Telegram bot orqali kod yuborilishi haqidagi qisqa ma’lumotni ko‘rsatadi.",
+      "right_label": "OTP (6 xonali kod) oynasi",
+      "right_text": "Har bir raqam uchun alohida input maydonlar, «Telegram Bot» tugmasi va kodni qayta yuborish imkoniyatini beradi."
+    }
+  ],
+  "examples": [
+    {
+      "title": "Telegram bot orqali 6 xonali OTP tasdiqlash",
+      "description": "Telefon raqam kiritilgach, tasdiqlash kodi Telegram bot orqali yuboriladi. OTP oynasida har bir raqam uchun alohida input maydon, kod qayerdan kelishi haqida izoh, botga tez o‘tish uchun «Telegram Bot» tugmasi va kod kelmasa ma’lum vaqt ichida qayta yuborish funksiyasi mavjud."
+    },
+    {
+      "title": "Ism va familiya bosqichining vazifasi",
+      "description": "Ro‘yxatdan o‘tishning keyingi holatida ism va familiya kiritish so‘raladi. Bu foydalanuvchi profilini shakllantirish va ilovada shaxsiylashtirilgan tajriba yaratish uchun kerak."
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Avval ro‘yxatdan o‘tgan foydalanuvchilar uchun «Avtorizatsiyadan o‘tish» havolasini qoldirmaslik.",
+      "fix": "Telefon raqam oynasida asosiy «Ro‘yxatdan o‘tish» tugmasi bilan birga «Avtorizatsiyadan o‘tish» havolasini ham joylashtiring."
+    },
+    {
+      "mistake": "OTP oynasida kod qayerdan kelishini tushuntirmaslik va botga o‘tish tugmasini qo‘ymaslik.",
+      "fix": "6 xonali kod Telegram bot orqali kelishini aniq yozing hamda «Telegram Bot» tez o‘tish tugmasini qo‘shing."
+    },
+    {
+      "mistake": "Tasdiqlash kodi kelmay qolgan holat uchun qayta yuborish imkoniyatini bermaslik.",
+      "fix": "OTP oynasida ma’lum vaqt ichida kodni qayta yuborish imkoniyatini nazarda tuting."
+    }
+  ],
+  "practice_task": {
+    "title": "Loyiha uchun tugma va navigatsiya elementlarini yarating",
+    "steps": [
+      "Tanlangan loyiha uchun ro‘yxatdan o‘tish yoki asosiy foydalanuvchi oqimidagi kerakli oynalarni aniqlang.",
+      "Har bir oynaga aniq ikonka, kirituvchi maydon, asosiy tugma va yordamchi navigatsiya havolalarini joylashtiring.",
+      "Foydalanuvchiga yo‘l-yo‘riq beruvchi qisqa izohlar hamda xatolik/kutish holatlari (masalan, qayta yuborish) uchun elementlar qo‘shing."
+    ]
+  },
+  "glossary": [
+    {
+      "term": "OTP (tasdiqlash kodi)",
+      "definition": "Telegram bot orqali yuboriladigan 6 xonali bir martalik tasdiqlash kodi; har bir raqam alohida input maydoniga kiritiladi."
+    },
+    {
+      "term": "Asosiy harakat tugmasi",
+      "definition": "Foydalanuvchini navbatdagi asosiy bosqichga olib o‘tuvchi tugma (masalan, «Ro‘yxatdan o‘tish»)."
+    },
+    {
+      "term": "Avtorizatsiya havolasi",
+      "definition": "Avval ro‘yxatdan o‘tgan foydalanuvchilar kirishi uchun mo‘ljallangan «Avtorizatsiyadan o‘tish» havolasi."
+    },
+    {
+      "term": "Telegram Bot tugmasi",
+      "definition": "OTP kiritish oynasida tasdiqlash kodi kelgan Telegram botga tez o‘tishni ta’minlaydigan element."
+    }
+  ]
+}

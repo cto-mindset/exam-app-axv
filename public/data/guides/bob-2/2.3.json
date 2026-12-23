@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "chapter": 2,
+  "topic": "2.3",
+  "title": "Foydalanuvchi tarixi va ssenariysini yozish",
+  "read_time_min": 4,
+  "source_pages": "II bob, 2.3 (chapters/topics/2.3.md)",
+  "summary": "Foydalanuvchi tarixi (User Story) foydalanuvchining ehtiyoji va maqsadini standart UX formatida qisqa va aniq ifodalaydi. Foydalanuvchi ssenariysi esa shu tarix asosida foydalanuvchining saytga kirishidan boshlab buyurtmani yakunlashigacha bo‘lgan barcha qadamlarni ketma-ketlikda batafsil tasvirlaydi.",
+  "key_points": [
+    "2.3.1-amaliy ish (1–3-bosqichlar): loyiha mavzusi va foydalanish konteksti (mobil telefondan online xarid), asosiy persona (Jamshid, 24 yosh, talaba yoki yosh mutaxassis) va uning asosiy maqsadi aniqlanadi.",
+    "4-bosqich (User Story): foydalanuvchi tarixi standart UX formatida yoziladi va har bir tarix foydalanuvchining ehtiyoji hamda maqsadini qisqa, aniq ifodalaydi.",
+    "2.3.2-amaliy ish (Foydalanuvchi ssenariysi): User Story asosida kirishdan yakungacha bo‘lgan to‘liq 7 qadamli jarayon (saytga kirish, izlash, tanlash/solishtirish, qaror, savatchani tekshirish, checkout, yakunlash) tuziladi.",
+    "Solishtirish va checkout qadamlarida foydalanuvchi narx, chegirma, reyting/review, yetkazish muddati, kafolat, to‘lov usuli va umumiy summani qayta tekshirishi hisobga olinadi.",
+    "Yakuniy tekshiruv: yozilgan User Story va ssenariyning mantiqiy ketma-ketligi, foydalanuvchi maqsadiga mosligi va ortiqcha bosqichlar yo‘qligi qayta ko‘rib chiqiladi."
+  ],
+  "comparisons": [
+    {
+      "title": "Foydalanuvchi tarixi (User Story) va Ssenariy",
+      "left_label": "User Story (foydalanuvchi tarixi)",
+      "left_text": "Foydalanuvchining ehtiyoji va maqsadini standart UX formatida qisqa va aniq tarzda ifodalaydi.",
+      "right_label": "Ssenariy (User Scenario)",
+      "right_text": "Foydalanuvchi tarixiga tayanib, saytga kirishdan buyurtmani yakunlashgacha bo‘lgan barcha qadamlarni batafsil tasvirlaydi."
+    },
+    {
+      "title": "Filtr topilganda va topilmaganda harakat",
+      "left_label": "Filtr mavjud bo‘lsa",
+      "left_text": "Foydalanuvchi qidiruv natijalarini narx oralig‘i, brend va reyting bo‘yicha tez belgilab topadi.",
+      "right_label": "Filtr topilmasa",
+      "right_text": "Foydalanuvchi mahsulotlarni pastga scroll qilib ko‘rib chiqishga majbur bo‘ladi, bu jarayonni sekinlashtiradi."
+    },
+    {
+      "title": "Savatchani tekshirish va buyurtmani yakunlash",
+      "left_label": "5-qadam: Savatchani tekshirish",
+      "left_text": "Mahsulot nomi, narxi, soni, umumiy summa, yetkazish narxi va muddati ko‘rib chiqilib «Buyurtma berish» bosiladi.",
+      "right_label": "6–7-qadam: Checkout va yakunlash",
+      "right_text": "Ism/familiya, telefon, manzil, yetkazish turi va to‘lov usuli tanlanadi; tasdiqlangach buyurtma raqami va tracking ko‘rinadi."
+    }
+  ],
+  "examples": [
+    {
+      "title": "2.3.1: Persona va foydalanish konteksti (Jamshid)",
+      "description": "Online do‘kon uchun mobil telefon orqali xarid konteksti tanlangan. Asosiy persona — Jamshid, 24 yosh, talaba yoki yosh mutaxassis; texnologiyalardan o‘rta–yuqori darajada foydalanadi. Maqsadi: mahsulotni topish, u haqida yetarli ma’lumot olish va buyurtmani muvaffaqiyatli yakunlash."
+    },
+    {
+      "title": "2.3.2: Azizaning 7 qadamli xarid ssenariysi",
+      "description": "1) Telegram/Instagram reklama havolasidan mobil brauzerda kiradi. 2) «Simsiz quloqchin» qidiradi va filtr/sort izlaydi. 3) 2–3 kartani ochib narx, chegirma, review, yetkazish va kafolatni solishtiradi. 4) Rang/miqdor tanlab savatchaga qo‘shadi. 5) Savatchada summa va yetkazishni tekshiradi. 6) Checkout’da ma’lumotlar, kuryer/punkt va karta/naqd tanlaydi. 7) Buyurtma raqami va tracking bo‘limini ko‘radi."
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "User Story va ssenariyni loyiha mavzusi, foydalanish konteksti va personani aniqlamasdan yozish.",
+      "fix": "Avval loyiha kontekstini (masalan, mobil telefondan online xarid) va asosiy personaning maqsadini aniq belgilang."
+    },
+    {
+      "mistake": "Ssenariyda faqat ideal holatni yozib, filtr topilmasligi yoki yetkazish/kafolatni tekshirish qadamlarini o‘tkazib yuborish.",
+      "fix": "Qidiruvda filtr bo‘lmagandagi scroll harakati hamda narx, review, yetkazish muddati va kafolat tekshiruvini kiriting."
+    },
+    {
+      "mistake": "Tayyor User Story va ssenariyni qayta tekshirmasdan ortiqcha bosqichlar bilan qoldirish.",
+      "fix": "Yakunida mantiqiy ketma-ketlikni, maqsadga moslikni va ortiqcha qadamlar yo‘qligini tekshirib takomillashtiring."
+    }
+  ],
+  "practice_task": {
+    "title": "O‘z loyihangiz uchun User Story va ssenariy yozing",
+    "steps": [
+      "Loyiha mavzusi, foydalanish konteksti (masalan, mobil telefon orqali foydalanish) va asosiy personani hamda uning maqsadini aniqlang.",
+      "Standart UX formatida foydalanuvchi tarixlarini (User Story) qisqa va aniq qilib yozing.",
+      "Kirish nuqtasidan yakuniy natijagacha bo‘lgan barcha qadamlarni o‘z ichiga olgan batafsil ssenariy tuzing.",
+      "Mantiqiy ketma-ketlik, maqsadga moslik va ortiqcha bosqichlar yo‘qligini tekshirib takomillashtiring."
+    ]
+  },
+  "glossary": [
+    {
+      "term": "Foydalanuvchi tarixi (User Story)",
+      "definition": "Standart UX formatida yoziladigan, foydalanuvchining ehtiyoji va maqsadini qisqa hamda aniq ifodalovchi bayon."
+    },
+    {
+      "term": "Foydalanuvchi ssenariysi",
+      "definition": "Foydalanuvchining tizimga kirishidan maqsadni (masalan, buyurtmani) yakunlashigacha bo‘lgan barcha qadamlarni ketma-ket tasvirlovchi matn."
+    },
+    {
+      "term": "Foydalanish konteksti",
+      "definition": "Foydalanuvchining mahsulotdan qanday sharoit va qurilmada foydalanishi (masalan, mobil telefon orqali online xarid qilish)."
+    },
+    {
+      "term": "Buyurtmani kuzatish (Tracking)",
+      "definition": "Buyurtma tasdiqlangandan keyin foydalanuvchi buyurtma holatini ko‘rib boradigan bo‘lim."
+    }
+  ]
+}

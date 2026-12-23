@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "chapter": 1,
+  "topic": "1.4",
+  "title": "Veb-ilova uchun foydalanuvchi yo‘lini (user journey) chizish",
+  "read_time_min": 4,
+  "source_pages": "I bob, 1.4 (chapters/topics/1.4.md)",
+  "summary": "Foydalanuvchi yo‘li (User Journey) — foydalanuvchi veb-ilovaga qayerdan kirib, maqsadiga yetishguncha qaysi harakatlarni bajarishini va har bir qadamda nimalarni his qilishini ko‘rsatuvchi xaritadir. Ushbu mavzuda uni 8 bosqichda tuzish, asosiy foydalanuvchini tasvirlash va Figma, Miro yoki qog‘ozda bloklar hamda o‘qlar yordamida chizish ko‘rib chiqiladi.",
+  "key_points": [
+    "1–2-bosqichlar: veb-ilovaning umumiy maqsadi (kirish sababi, kutilgan natija, hal qilinadigan muammo) va asosiy foydalanuvchi turi (yoshi, tajribasi, ehtiyojlari, qurilmadan foydalanish odatlari) belgilanadi.",
+    "3-bosqich (Kirish nuqtasi): foydalanuvchi saytga Google qidiruvi, reklama havolasi, ijtimoiy tarmoq yoki to‘g‘ridan-to‘g‘ri sayt manzili orqali kirishi aniqlanadi.",
+    "4-bosqich (Asosiy harakatlar): ketma-ketlik yoziladi — saytga kirish, mahsulotlarni ko‘rish, qidirish/filtrlash, mahsulot sahifasini ochish, savatchaga qo‘shish va buyurtma berish (checkout).",
+    "5–6-bosqichlar: har bir qadamda foydalanuvchining holati va his-tuyg‘ulari (qulaylik va tushunmovchilik joylari) hamda yaxshilash imkoniyatlari tahlil qilinadi.",
+    "7–8-bosqichlar: yo‘l Figma, Miro yoki qog‘ozda bloklar va yo‘naltiruvchi o‘qlar bilan vizual chiziladi; oxirida takomillashtirish bo‘yicha yakuniy xulosa yoziladi."
+  ],
+  "comparisons": [
+    {
+      "title": "Asosiy foydalanuvchi turi va kirish nuqtasi",
+      "left_label": "2-bosqich: Foydalanuvchi turi",
+      "left_text": "Foydalanuvchi yo‘li kim uchun chizilayotganini — uning yoshi, tajribasi, ehtiyoji va qurilma odatlarini belgilaydi.",
+      "right_label": "3-bosqich: Kirish nuqtasi",
+      "right_text": "Foydalanuvchi saytga aynan qayerdan (Google, reklama havolasi, ijtimoiy tarmoq yoki to‘g‘ridan-to‘g‘ri manzil) kelishini ko‘rsatadi."
+    },
+    {
+      "title": "Asosiy harakatlar va his-tuyg‘ular tahlili",
+      "left_label": "4-bosqich: Harakatlar ketma-ketligi",
+      "left_text": "Saytga kirishdan tortib buyurtma berishgacha foydalanuvchi bajaradigan barcha aniq qadamlarni sanab o‘tadi.",
+      "right_label": "5-bosqich: Holat va his-tuyg‘ular",
+      "right_text": "Har bir qadamda qayerda qulaylik borligini va qayerda muammo yoki tushunmovchilik yuzaga kelishini aniqlaydi."
+    },
+    {
+      "title": "Muammolar tahlili va vizual natija",
+      "left_label": "6-bosqich: Yaxshilash imkoniyatlari",
+      "left_text": "Qaysi bosqichni soddalashtirish yoki qaysi elementlarni qo‘shish kerakligini yozma ravishda belgilaydi.",
+      "right_label": "7–8-bosqich: Chizma va xulosa",
+      "right_text": "Jarayonni bloklar va o‘qlar bilan vizual chizadi hamda qayta dizayn bo‘yicha yakuniy xulosa beradi."
+    }
+  ],
+  "examples": [
+    {
+      "title": "Asosiy foydalanuvchi namunasi — Aziza Karimova (1.2-jadval)",
+      "description": "24–30 yoshli talaba/yosh mutaxassis, o‘rta tajribaga ega; Android smartfonda kuniga 3–5 marta mobil internetdan (yo‘lda, ish orasida, kechqurun uyda) foydalanadi. Telegram/Instagram orqali mahsulot ko‘radi, maqsadi 3–5 daqiqada topib sotib olish. Muammolari: uzoq ro‘yxatlar, chalkash menyu, ko‘p bosqichli buyurtma va sekin sayt. Afzal interfeysi: oddiy, tushunarli, katta tugmalar, kam matn."
+    },
+    {
+      "title": "Onlayn do‘kon uchun 6 ta asosiy harakat",
+      "description": "4-bosqich misoli: 1) Saytga kirish, 2) Mahsulotlarni ko‘rish, 3) Qidirish / filtrlash, 4) Mahsulot sahifasini ochish, 5) Savatchaga qo‘shish, 6) Buyurtma berish (checkout)."
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "User journey ni foydalanuvchi turi va saytning umumiy maqsadini belgilamasdan chizish.",
+      "fix": "Avval 1–2-bosqichlarni bajaring: kutilgan natija, yosh, tajriba, qurilma va asosiy ehtiyojlarni qisqa jadvalga tushiring."
+    },
+    {
+      "mistake": "Faqat sayt ichidagi qadamlarni sanab, kirish nuqtasi va foydalanuvchi his-tuyg‘ularini tushirib qoldirish.",
+      "fix": "Foydalanuvchi saytga qayerdan kirishini yozing va har bir qadam yonida qulaylik yoki tushunmovchilik holatini belgilang."
+    },
+    {
+      "mistake": "Muammolar va yaxshilash imkoniyatlarini aniqlamasdan hamda yakuniy xulosasiz chizmani tugatish.",
+      "fix": "6- va 8-bosqichlarda qaysi qadamni soddalashtirish kerakligini va veb-ilovani qanday takomillashtirish mumkinligini qisqa yozing."
+    }
+  ],
+  "practice_task": {
+    "title": "O‘z loyihangiz uchun foydalanuvchi yo‘lini chizing",
+    "steps": [
+      "Jarayon tanlang (masalan, maktab kutubxonasidan online kitob topish yoki maktab elektron jurnaliga kirish) va umumiy maqsadni yozing.",
+      "Asosiy foydalanuvchi turini (yoshi, tajribasi, qurilmasi, maqsadi, muammolari) hamda kirish nuqtasini belgilang.",
+      "Barcha asosiy harakatlarni ketma-ket yozib, har bir qadamdagi holat/his-tuyg‘u va yaxshilash imkoniyatlarini aniqlang.",
+      "Foydalanuvchi yo‘lini Figma, Miro yoki qog‘ozda bloklar va yo‘naltiruvchi o‘qlar bilan chizib, yakuniy xulosa yozing."
+    ]
+  },
+  "glossary": [
+    {
+      "term": "Foydalanuvchi yo‘li (User Journey)",
+      "definition": "Foydalanuvchining veb-ilovaga kirish nuqtasidan yakuniy maqsadiga erishishigacha bo‘lgan harakatlari, his-tuyg‘ulari va muammolarining vizual xaritasi."
+    },
+    {
+      "term": "Asosiy foydalanuvchi (Primary User)",
+      "definition": "User journey kim uchun chizilayotganini belgilovchi asosiy foydalanuvchi turi — yoshi, tajribasi, ehtiyojlari va qurilma odatlari bilan."
+    },
+    {
+      "term": "Kirish nuqtasi",
+      "definition": "Foydalanuvchining veb-ilovaga kelib tushadigan joyi: Google qidiruvi, reklama havolasi, ijtimoiy tarmoq yoki to‘g‘ridan-to‘g‘ri manzil."
+    },
+    {
+      "term": "Pain points (Muammolar)",
+      "definition": "Foydalanuvchiga xalaqit beradigan qiyinchiliklar: masalan, uzoq ro‘yxatlar, chalkash menyu, ko‘p bosqichli buyurtma va sekin sayt."
+    },
+    {
+      "term": "Buyurtma berish (Checkout)",
+      "definition": "Onlayn do‘kon foydalanuvchi yo‘lining yakuniy asosiy harakati — savatchaga qo‘shilgan mahsulotni rasmiylashtirish bosqichi."
+    }
+  ]
+}

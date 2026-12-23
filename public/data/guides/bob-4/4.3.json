@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "chapter": 4,
+  "topic": "4.3",
+  "title": "Figma yoki Adobe XDda interaktiv Wireframe yaratish",
+  "read_time_min": 3,
+  "source_pages": "IV bob, 4.3 (chapters/topics/4.3.md)",
+  "summary": "Interaktiv Wireframe yaratish orqali foydalanuvchining mahsulotni topishidan buyurtmani yakunlashigacha bo‘lgan harakatlari raqamli shaklda sinab ko‘riladi. Figma dasturida asosiy sahifalar uchun framelar tuziladi, past yoki o‘rta aniqlikdagi elementlar joylashtiriladi va prototype rejimi yordamida tugmalar hamda havolalar o‘zaro bog‘lanadi.",
+  "key_points": [
+    "Interaktiv Wireframe yaratishdan oldin asosiy foydalanuvchi oqimi (mahsulotni topishdan buyurtmani yakunlashgacha) aniqlab olinadi.",
+    "Figmada asosiy sahifalar uchun alohida framelar yaratiladi: bosh sahifa, mahsulotlar ro‘yxati, mahsulot sahifasi, savat va buyurtma berish sahifalari.",
+    "Har bir sahifaga past yoki o‘rta aniqlikdagi Wireframe elementlari joylashtiriladi; bunda ranglar va dizayn detallariga emas, elementlar joylashuvi hamda funksiyasiga e’tibor qaratiladi.",
+    "Figmaning prototype rejimi orqali tugmalar va interaktiv elementlarga qaysi sahifaga o‘tilishi belgilanib, sahifalar o‘zaro bog‘lanadi.",
+    "Barcha sahifalar bog‘langach, interaktiv Wireframe ishga tushiriladi va foydalanuvchi oqimi hamda yuzaga keladigan qiyinchiliklar sinovdan o‘tkaziladi."
+  ],
+  "comparisons": [
+    {
+      "title": "Design joylashuvi va Prototype rejimi",
+      "left_label": "Frame va Wireframe elementlari",
+      "left_text": "Sahifalar uchun framelar yaratilib, elementlarning o‘lchami, joylashuvi va funksiyasi belgilanadi.",
+      "right_label": "Figma Prototype rejimi",
+      "right_text": "Tugmalar, linklar va navigatsiya elementlariga o‘tishlar qo‘shilib, bosilganda qaysi sahifa ochilishi sozlanadi."
+    },
+    {
+      "title": "Interaktiv Wireframe va batafsil vizual dizayn",
+      "left_label": "Interaktiv Wireframe bosqichi",
+      "left_text": "Past/o‘rta aniqlikdagi elementlar, joylashuv, funksiya va foydalanuvchi oqimini sinashga qaratiladi.",
+      "right_label": "Rang va bezak detallari",
+      "right_text": "Bu bosqichda ustuvor emas; asosiy maqsad — foydalanuvchi harakatlarini aniq va to‘g‘ri ko‘rsatishdir."
+    }
+  ],
+  "examples": [
+    {
+      "title": "Online do‘kon uchun 5 ta Figma frame",
+      "description": "Online internet do‘koni loyihasida quyidagi asosiy sahifalar uchun framelar tayyorlangan: bosh sahifa, mahsulotlar ro‘yxati, mahsulot sahifasi, savat va buyurtma berish sahifalari."
+    },
+    {
+      "title": "Sahifalarni bog‘lab oqimni sinash",
+      "description": "Bosh sahifa va mahsulotlar katalogi kabi framelarga elementlar joylashtirilgach, prototype rejimi orqali tugmalarga o‘tishlar qo‘shiladi; tayyor interaktiv Wireframe ishga tushirilib, foydalanuvchi oqimi sinovdan o‘tkaziladi."
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Asosiy foydalanuvchi oqimini aniqlamasdan darhol Figma da framelar chiza boshlash.",
+      "fix": "Avval foydalanuvchining mahsulotni topishdan buyurtmani yakunlashigacha bo‘lgan asosiy oqimini belgilab oling."
+    },
+    {
+      "mistake": "Interaktiv Wireframe bosqichida asosiy e’tiborni ranglar va dizayn detallariga qaratish.",
+      "fix": "Past yoki o‘rta aniqlikdagi Wireframe elementlarida eng avvalo joylashuv va funksiyani to‘g‘ri tashkil eting."
+    },
+    {
+      "mistake": "Tugmalarni o‘zaro bog‘lab bo‘lgach, foydalanuvchi oqimini test qilmasdan namoyish etish.",
+      "fix": "Interaktiv Wireframe ni ishga tushirib test qiling va qayerda qiyinchilik yuzaga kelishini oldindan aniqlang."
+    }
+  ],
+  "practice_task": {
+    "title": "Figmada interaktiv Wireframe yarating va namoyish qiling",
+    "steps": [
+      "Sahifalarni Figmada raqamli framelarga aylantirib, elementlar o‘lchami va joylashuvini aniq ko‘rsating.",
+      "Har bir sahifa elementi (tugmalar, linklar, navigatsiya) uchun interaktiv bog‘lanish qo‘shing.",
+      "Foydalanuvchi harakatlarini test qilib, qayerda qiyinchilik yuzaga kelishini aniqlang.",
+      "Tayyor interaktiv Wireframe ni sinfda namoyish qilib, foydalanuvchi oqimi va tugmalar ishlashini tushuntiring."
+    ]
+  },
+  "glossary": [
+    {
+      "term": "Interaktiv Wireframe",
+      "definition": "Tugmalar va havolalari prototype rejimi orqali o‘zaro bog‘langan, foydalanuvchi oqimini sinash imkonini beruvchi Wireframe."
+    },
+    {
+      "term": "Frame (Figma)",
+      "definition": "Figmada har bir alohida sahifa (bosh sahifa, mahsulotlar ro‘yxati, mahsulot sahifasi, savat, buyurtma) uchun yaratiladigan konteyner."
+    },
+    {
+      "term": "Prototype rejimi",
+      "definition": "Figmada tugmalar va interaktiv elementlar bosilganda qaysi sahifaga o‘tilishini belgilaydigan rejim."
+    },
+    {
+      "term": "Foydalanuvchi oqimi",
+      "definition": "Foydalanuvchining mahsulotni topishidan boshlab buyurtmani yakunlashigacha bo‘lgan sahifalararo harakatlar zanjiri."
+    }
+  ]
+}

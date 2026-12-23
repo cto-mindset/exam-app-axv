@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { Suspense, lazy, useCallback, useEffect, useState } from 'react';
 import { AlertCircle } from 'lucide-react';
 import type {
   ActiveAttempt,
@@ -10,6 +10,7 @@ import type {
   TestSessionConfig,
   TestTarget,
   ThemeMode,
+  TopicMeta,
 } from './types/test';
 import { loadCatalog } from './lib/testLoader';
 import { prepareQuestions } from './lib/shuffle';
@@ -24,13 +25,23 @@ import {
   saveTheme,
 } from './lib/storage';
 import { buildCompletedResult } from './lib/format';
-import { Header } from './components/Header';
+import { Header, type NavSection } from './components/Header';
 import { CatalogView } from './components/CatalogView';
-import { PreTestView } from './components/PreTestView';
-import { ExamView } from './components/ExamView';
-import { ResultView } from './components/ResultView';
 
-type Screen = 'catalog' | 'pretest' | 'exam' | 'result';
+const PreTestView = lazy(() =>
+  import('./components/PreTestView').then((m) => ({ default: m.PreTestView })),
+);
+const ExamView = lazy(() =>
+  import('./components/ExamView').then((m) => ({ default: m.ExamView })),
+);
+const ResultView = lazy(() =>
+  import('./components/ResultView').then((m) => ({ default: m.ResultView })),
+);
+const GuidesView = lazy(() =>
+  import('./components/GuidesView').then((m) => ({ default: m.GuidesView })),
+);
+
+type Screen = 'catalog' | 'pretest' | 'exam' | 'result' | 'guides';
 
 function CatalogSkeleton() {
   return (
@@ -72,6 +83,7 @@ export default function App() {
     getSavedStats(),
   );
   const [screen, setScreen] = useState<Screen>('catalog');
+  const [activeGuideTopic, setActiveGuideTopic] = useState<string | null>(null);
   const [selectedTarget, setSelectedTarget] = useState<TestTarget | null>(null);
   const [initialDifficulty, setInitialDifficulty] = useState<Difficulty | 'all'>('all');
   const [activeAttempt, setActiveAttempt] = useState<ActiveAttempt | null>(null);
@@ -113,13 +125,13 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    let alive = true;
+    const controller = new AbortController();
     setCatalogLoading(true);
     setCatalogError(null);
 
-    loadCatalog()
+    loadCatalog(controller.signal)
       .then((data) => {
-        if (!alive) return;
+        if (controller.signal.aborted) return;
         setCatalog(data);
         setCatalogLoading(false);
 
@@ -137,19 +149,19 @@ export default function App() {
         }
       })
       .catch((err: unknown) => {
-        if (!alive) return;
+        if (controller.signal.aborted) return;
         setCatalogError(err instanceof Error ? err.message : 'Katalogni yuklab bo‘lmadi.');
         setCatalogLoading(false);
       });
 
     return () => {
-      alive = false;
+      controller.abort();
     };
   }, [reloadCount, finishAttempt]);
 
-  const handleToggleTheme = () => {
+  const handleToggleTheme = useCallback(() => {
     setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
-  };
+  }, []);
 
   const handleSelectTarget = (target: TestTarget, diffFilter: Difficulty | 'all') => {
     setSelectedTarget(target);
@@ -262,9 +274,41 @@ export default function App() {
     handleSelectTarget(completedResult.target, 'all');
   };
 
-  const handleGoHome = () => {
+  const handleGoHome = useCallback(() => {
     setScreen('catalog');
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, []);
+
+  const handleOpenGuide = useCallback((topicCode: string | null) => {
+    setActiveGuideTopic(topicCode);
+    setScreen('guides');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, []);
+
+  const handleNavigateSection = useCallback(
+    (section: NavSection) => {
+      if (section === 'guides') {
+        handleOpenGuide(null);
+      } else {
+        handleGoHome();
+      }
+    },
+    [handleOpenGuide, handleGoHome],
+  );
+
+  const handleStartTopicTestFromGuide = (topic: TopicMeta) => {
+    handleSelectTarget(
+      {
+        kind: 'topic-variant',
+        testId: `${topic.id}-all`,
+        topicCode: topic.topic,
+        variant: 'all',
+        title: `${topic.topic}. ${topic.title}`,
+        subtitle: `${topic.chapter}-bob · Barcha variantlar`,
+        recommendedTimeMin: topic.recommended_time_min,
+      },
+      'all',
+    );
   };
 
   const handleDiscardAttempt = () => {
@@ -273,16 +317,19 @@ export default function App() {
   };
 
   // Focus Mode renders its own minimal header
-  if (screen === 'exam' && activeAttempt) {
+  if (screen === 'exam' && activeAttempt && catalog) {
     return (
-      <ExamView
-        attempt={activeAttempt}
-        theme={theme}
-        onToggleTheme={handleToggleTheme}
-        onExit={handleGoHome}
-        onUpdateAttempt={handleUpdateAttempt}
-        onFinish={finishAttempt}
-      />
+      <Suspense fallback={<CatalogSkeleton />}>
+        <ExamView
+          catalog={catalog}
+          attempt={activeAttempt}
+          theme={theme}
+          onToggleTheme={handleToggleTheme}
+          onExit={handleGoHome}
+          onUpdateAttempt={handleUpdateAttempt}
+          onFinish={finishAttempt}
+        />
+      </Suspense>
     );
   }
 
@@ -291,7 +338,9 @@ export default function App() {
       <Header
         theme={theme}
         onToggleTheme={handleToggleTheme}
-        showBack={screen !== 'catalog'}
+        activeSection={screen === 'guides' ? 'guides' : 'tests'}
+        onNavigateSection={handleNavigateSection}
+        showBack={screen === 'pretest' || screen === 'result'}
         onBack={handleGoHome}
         showSampleShortcut={screen === 'catalog' && Boolean(catalog)}
         onOpenSample={handleOpenSample}
@@ -325,24 +374,43 @@ export default function App() {
             savedStats={savedStats}
             activeAttempt={activeAttempt}
             onSelectTarget={handleSelectTarget}
+            onOpenGuide={(code) => handleOpenGuide(code)}
             onResumeAttempt={() => setScreen('exam')}
             onDiscardAttempt={handleDiscardAttempt}
           />
+        ) : screen === 'guides' ? (
+          <Suspense fallback={<CatalogSkeleton />}>
+            <GuidesView
+              catalog={catalog}
+              initialTopicCode={activeGuideTopic}
+              onSelectTopic={(code) => {
+                setActiveGuideTopic(code);
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              }}
+              onStartTopicTest={handleStartTopicTestFromGuide}
+            />
+          </Suspense>
         ) : screen === 'pretest' && selectedTarget ? (
-          <PreTestView
-            catalog={catalog}
-            target={selectedTarget}
-            initialDifficulty={initialDifficulty}
-            onCancel={handleGoHome}
-            onStart={handleStartTest}
-          />
+          <Suspense fallback={<CatalogSkeleton />}>
+            <PreTestView
+              catalog={catalog}
+              target={selectedTarget}
+              initialDifficulty={initialDifficulty}
+              onCancel={handleGoHome}
+              onOpenGuide={(code) => handleOpenGuide(code)}
+              onStart={handleStartTest}
+            />
+          </Suspense>
         ) : screen === 'result' && completedResult ? (
-          <ResultView
-            result={completedResult}
-            onRetryWrong={handleRetryWrong}
-            onRetake={handleRetake}
-            onGoHome={handleGoHome}
-          />
+          <Suspense fallback={<CatalogSkeleton />}>
+            <ResultView
+              catalog={catalog}
+              result={completedResult}
+              onRetryWrong={handleRetryWrong}
+              onRetake={handleRetake}
+              onGoHome={handleGoHome}
+            />
+          </Suspense>
         ) : null}
       </main>
     </div>

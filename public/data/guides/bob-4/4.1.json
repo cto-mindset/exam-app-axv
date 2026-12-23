@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "chapter": 4,
+  "topic": "4.1",
+  "title": "Prototip va ularning turlari (past, o‘rta, yuqori aniqlikdagi)",
+  "read_time_min": 4,
+  "source_pages": "IV bob, 4.1 (chapters/topics/4.1.md)",
+  "summary": "Wireframe va prototiplar dizayn jarayonining dastlabki bosqichlarida yaratilib, mahsulot tuzilmasini aniqlaydi hamda muammolarni erta bosqichda topishga yordam beradi. Wireframe interfeysning soddalashtirilgan vizual sxemasi bo‘lsa, prototip uning rivojlangan shakli bo‘lib, o‘zaro aloqa va sahifalar orasidagi o‘tishlarni sinash imkonini beradi. Mavzuda past (Lo-Fi), o‘rta (Mid-Fi) va yuqori (High-Fi) aniqlikdagi turlar ko‘rib chiqilgan.",
+  "key_points": [
+    "Wireframe — interfeysning soddalashtirilgan vizual sxemasi; unda rang, shrift va bezak ikkinchi darajali bo‘lib, asosiy e’tibor funksionallik, elementlar joylashuvi va navigatsiyaga qaratiladi.",
+    "Prototip — Wireframe ning rivojlangan shakli bo‘lib, tugmalarni bosish, sahifalar o‘rtasida o‘tish, animatsiyalar va umumiy foydalanish jarayonini sinab ko‘rish imkonini beradi.",
+    "Past aniqlikdagi (Lo-Fi) Wireframe: qog‘oz va qalam yoki oddiy vositalarda chiziladi; ranglar va shriftlarsiz faqat asosiy bloklar (header, mahsulotlar ro‘yxati, qidiruv, savat, footer) joylashuvi ko‘rsatiladi.",
+    "O‘rta aniqlikdagi (Mid-Fi) Wireframe: tugmalar, input maydonlar, mahsulot kartalari va navigatsiya elementlari qo‘shiladi; interfeysning mantiqiy ishlashini tekshirish uchun muhim.",
+    "Yuqori aniqlikdagi (High-Fi) Wireframe: ranglar, shriftlar, ikonlar va real kontentga yaqin elementlar bilan real mahsulotga maksimal yaqin ko‘rinishda tayyorlanadi."
+  ],
+  "comparisons": [
+    {
+      "title": "Wireframe va Prototip farqi",
+      "left_label": "Wireframe",
+      "left_text": "Interfeysning soddalashtirilgan vizual sxemasi; asosiy e’tibor elementlar joylashuvi, menyu va kontent tartibiga qaratiladi.",
+      "right_label": "Prototip",
+      "right_text": "Wireframe ning rivojlangan shakli; tugma bosish, sahifalararo o‘tish, animatsiyalar va UX jarayonini sinashga xizmat qiladi."
+    },
+    {
+      "title": "Past (Lo-Fi) va O‘rta (Mid-Fi) aniqlikdagi Wireframe",
+      "left_label": "Past aniqlikdagi (Lo-Fi)",
+      "left_text": "Qog‘oz va qalam bilan boshlanadi; rang va shriftlarsiz faqat header, qidiruv, mahsulotlar ro‘yxati, savat va footer bloklarini ko‘rsatadi.",
+      "right_label": "O‘rta aniqlikdagi (Mid-Fi)",
+      "right_text": "Figma, Adobe XD yoki Sketch da tugmalar, inputlar, mahsulot kartalari va navigatsiya bilan mantiqiy o‘zaro ta’sirni tekshiradi."
+    },
+    {
+      "title": "O‘rta (Mid-Fi) va Yuqori (High-Fi) aniqlikdagi Wireframe",
+      "left_label": "O‘rta aniqlikdagi (Mid-Fi)",
+      "left_text": "Asosan tuzilma, elementlar o‘lchami, joylashuvi va sahifaning mantiqiy ishlashiga urg‘u beradi.",
+      "right_label": "Yuqori aniqlikdagi (High-Fi)",
+      "right_text": "Ranglar palitrasi, shriftlar, ikonlar va real kontentga yaqin elementlar bilan yakuniy ko‘rinishga maksimal yaqinlashtiriladi."
+    }
+  ],
+  "examples": [
+    {
+      "title": "Online do‘kon sahifasi uchun 3 bosqichli rivojlanish",
+      "description": "1) Lo-Fi da header, qidiruv maydoni, mahsulotlar ro‘yxati, savat va footer bloklari chiziladi. 2) Mid-Fi da tugmalar, input maydonlar, mahsulot kartalari va navigatsiya elementlari qo‘shiladi. 3) High-Fi da ranglar (masalan, Adobe Color), ikonlar (Material Icons, Feather Icons) va real mahsulot rasmlari/matnlari (Unsplash, Pexels) ishlatiladi."
+    },
+    {
+      "title": "Aniqlik darajasiga mos vositalar to‘plami",
+      "description": "Lo-Fi prototip uchun qog‘oz va qalam; Mid-Fi va High-Fi uchun Figma, Adobe XD yoki Sketch; interaktiv testlar uchun esa Miro yoki InVision vositalari keltirilgan."
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Past aniqlikdagi (Lo-Fi) Wireframe bosqichidayoq rang, shrift va grafik bezaklarga vaqt sarflash.",
+      "fix": "Lo-Fi bosqichida faqat header, qidiruv, mahsulotlar ro‘yxati, savat va footer kabi asosiy bloklar joylashuviga e’tibor qarating."
+    },
+    {
+      "mistake": "Mid-Fi bosqichini o‘tkazib yuborib, interfeysning mantiqiy ishlashini tekshirmaslik.",
+      "fix": "High-Fi dan oldin tugma, input, mahsulot kartasi va navigatsiya qo‘shilgan Mid-Fi variantda foydalanuvchi muloqotini tekshiring."
+    },
+    {
+      "mistake": "Wireframe va prototip yaratishni loyihaning eng oxiriga qoldirish.",
+      "fix": "Muammolarni erta bosqichda aniqlash va keyingi xatoliklarning oldini olish uchun Wireframe/prototiplarni dastlabki bosqichlarda tayyorlang."
+    }
+  ],
+  "practice_task": {
+    "title": "Lo-Fi dan High-Fi prototipgacha bosqichma-bosqich bajaring",
+    "steps": [
+      "Tanlangan loyihangiz uchun qog‘oz va qalamda Lo-Fi prototip chizing (asosiy bloklar joylashuvi bilan).",
+      "Shu sahifalarni Figmada Mid-Fi prototipga aylantirib, elementlar o‘lchami, inputlar, kartalar va joylashuvini aniq ko‘rsating.",
+      "Ranglar, shriftlar, ikonlar, tugmalar va interaktivlik qo‘shib High-Fi prototip tayyorlang."
+    ]
+  },
+  "glossary": [
+    {
+      "term": "Wireframe",
+      "definition": "Interfeysning soddalashtirilgan vizual sxemasi; asosiy e’tibor elementlar joylashuvi, funksionallik va tuzilishga qaratiladi."
+    },
+    {
+      "term": "Prototip",
+      "definition": "Wireframe ning rivojlangan shakli bo‘lib, tugmalarni bosish, sahifalararo o‘tish va foydalanish jarayonini sinab ko‘rish imkonini beradi."
+    },
+    {
+      "term": "Lo-Fi (past aniqlikdagi)",
+      "definition": "Ranglar va shriftlarsiz, qog‘ozda yoki oddiy vositalarda faqat asosiy bloklar joylashuvini ko‘rsatadigan boshlang‘ich maket."
+    },
+    {
+      "term": "Mid-Fi (o‘rta aniqlikdagi)",
+      "definition": "Tugmalar, input maydonlar, mahsulot kartalari va navigatsiya qo‘shilgan hamda mantiqiy ishlashni tekshiruvchi maket."
+    },
+    {
+      "term": "High-Fi (yuqori aniqlikdagi)",
+      "definition": "Ranglar, shriftlar, ikonlar va real kontentga yaqin elementlar bilan dizaynga maksimal yaqin ishlab chiqilgan maket."
+    }
+  ]
+}

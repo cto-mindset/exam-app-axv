@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "chapter": 3,
+  "topic": "3.1",
+  "title": "Ranglar psixologiyasi va tipografiya",
+  "read_time_min": 4,
+  "source_pages": "III bob, 3.1 (chapters/topics/3.1.md)",
+  "summary": "Interfeys samaradorligi UI dizayn elementlari va vizual ierarxiyaning to‘g‘ri tashkil etilishiga bog‘liq. Ranglar uyg‘unligi, shriftlar tanlovi, o‘lchamlar farqi va rang kontrasti foydalanuvchining axborotni tez va qulay qabul qilishini belgilaydi. Ushbu mavzuda online internet do‘kon uchun 6 ta aniq rang roli (#10355b, #67bfff, #7d7d7d, #c5c5c5, #ececec, #d10000) va ularning psixologik ta’siri tahlil qilingan.",
+  "key_points": [
+    "Vizual ierarxiya interfeysda qaysi element asosiy, qaysilari ikkilamchi ekanini aniq ko‘rsatadi; bunda o‘lchamlar farqi, rang kontrasti, tipografiya, joylashuv va vizual urg‘ular muhim rol o‘ynaydi.",
+    "#10355b (asosiy to‘q ko‘k rang): ishonch, barqarorlik va xavfsizlik hissini uyg‘otadi; asosiy navigatsiya, muhim tugmalar va aktiv elementlarda qo‘llaniladi.",
+    "#67bfff (qo‘llab-quvvatlovchi och ko‘k rang): yengillik va zamonaviylik berib, asosiy rangning jiddiyligini muvozanatlashtiradi; ikkinchi darajali tugmalar va hover holatlarda ishlatiladi.",
+    "#7d7d7d (ikkinchi darajali matn rangi) tavsif va meta ma’lumotlarda ko‘zni charchatmaydi; #c5c5c5 chegara va passiv elementlarda (kartalar, inputlar) tartib saqlaydi; #ececec yumshoq fon rangi mahsulot rasmlari va matnlarni ajratib ko‘rsatadi.",
+    "#d10000 (aksent va ogohlantirish qizil rangi): chegirmalar, aksiyalar, xatolik va ogohlantirish xabarlarida shoshilinchlik hissini uyg‘otadi; u cheklangan va maqsadli qo‘llaniladi."
+  ],
+  "comparisons": [
+    {
+      "title": "Asosiy rang (#10355b) va qo‘llab-quvvatlovchi rang (#67bfff)",
+      "left_label": "#10355b (To‘q ko‘k)",
+      "left_text": "Brendni jiddiy va ishonchli ko‘rsatadi; xarid/to‘lovda psixologik ishonchni oshiradi, asosiy navigatsiya va muhim tugmalarda ishlatiladi.",
+      "right_label": "#67bfff (Och ko‘k)",
+      "right_text": "Yumshoq va do‘stona muhit yaratib, asosiy rang jiddiyligini muvozanatlashtiradi; ikkinchi darajali tugmalar va hover holatlarda qo‘llaniladi."
+    },
+    {
+      "title": "Ikkinchi darajali matn (#7d7d7d) va chegara (#c5c5c5)",
+      "left_label": "#7d7d7d (Matn)",
+      "left_text": "Tavsiflar, meta ma’lumotlar va yordamchi matnlarda asosiy sarlavhalardan e’tiborni tortmasdan qulay o‘qilishni ta’minlaydi.",
+      "right_label": "#c5c5c5 (Chegara / passiv)",
+      "right_text": "Kartalar, input maydonlari va bo‘limlar orasida vizual ajratish yaratib, dizaynda tartib va soddalikni saqlaydi."
+    },
+    {
+      "title": "Fon rangi (#ececec) va aksent rang (#d10000)",
+      "left_label": "#ececec (Yumshoq fon)",
+      "left_text": "Sahifani toza va yengil ko‘rsatadi, ko‘zga qulay bo‘lib, mahsulot rasmlari hamda matnlarning ajralib chiqishiga yordam beradi.",
+      "right_label": "#d10000 (Qizil aksent)",
+      "right_text": "E’tiborni tez jalb qilib chegirma, aksiya, xatolik va ogohlantirishlarni ajratadi; muvozanat uchun faqat maqsadli qo‘llaniladi."
+    }
+  ],
+  "examples": [
+    {
+      "title": "Online do‘konda 6 ta rang rolidan foydalanish",
+      "description": "Asosiy navigatsiya va muhim tugmalarga #10355b, ikkinchi darajali tugma va hover holatiga #67bfff, tavsif va meta ma’lumotlarga #7d7d7d, karta va input chegaralariga #c5c5c5, umumiy fonga #ececec hamda chegirma, aksiya va xatolik xabarlariga #d10000 ajratilgan."
+    },
+    {
+      "title": "Vizual tartib buzilgandagi oqibat",
+      "description": "UI dizayn elementlari noto‘g‘ri joylashtirilsa yoki vizual ierarxiya buzilsa, foydalanuvchida chalkashlik, noto‘g‘ri qaror qabul qilish yoki ilovadan foydalanishni tark etish holatlari yuzaga kelishi mumkin."
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Qizil aksent va ogohlantirish rangini (#d10000) hamma joyda haddan tashqari ko‘p ishlatish.",
+      "fix": "Aksent rangni cheklangan va maqsadli qo‘llang — faqat chegirma, aksiya, xatolik va ogohlantirish xabarlari uchun qoldiring."
+    },
+    {
+      "mistake": "Tavsif va yordamchi matnlarga asosiy sarlavhalar bilan bir xil e’tibor tortuvchi rang berish.",
+      "fix": "Qo‘shimcha va meta ma’lumotlarga #7d7d7d kabi sokin ikkinchi darajali rang bering, shunda vizual ierarxiya saqlanadi."
+    },
+    {
+      "mistake": "UI elementlarda o‘lcham farqi, rang kontrasti va bo‘shliqlarga e’tibor bermay joylashtirish.",
+      "fix": "Foydalanuvchi asosiy va ikkilamchi elementlarni darhol ajratishi uchun vizual ierarxiyani rang kontrasti, tipografiya va o‘lcham farqi bilan quring."
+    }
+  ],
+  "practice_task": {
+    "title": "O‘z loyihangiz uchun rang palitrasi va tipografiya tizimi tuzing",
+    "steps": [
+      "Loyihangiz uchun asosiy, qo‘llab-quvvatlovchi, ikkinchi darajali matn, chegara, fon va aksent/ogohlantirish ranglari palitrasini tanlang.",
+      "Loyihangiz uchun tipografiya tizimini yarating (asosiy va ikkilamchi matn ierarxiyasini belgilang).",
+      "Tanlangan har bir rangning psixologik ma’nosi va interfeysda qaysi elementlarda ishlatilishini qisqa tahlil qilib yozing."
+    ]
+  },
+  "glossary": [
+    {
+      "term": "Vizual ierarxiya",
+      "definition": "O‘lchamlar farqi, rang kontrasti, tipografiya, joylashuv va vizual urg‘ular orqali asosiy va ikkilamchi elementlarni aniq ajratish tartibi."
+    },
+    {
+      "term": "Asosiy rang (#10355b)",
+      "definition": "Loyihaning asosiy vizual identifikatori; to‘q ko‘k rang ishonch, barqarorlik va xavfsizlik hissini uyg‘otadi."
+    },
+    {
+      "term": "Qo‘llab-quvvatlovchi rang (#67bfff)",
+      "definition": "Asosiy rang jiddiyligini muvozanatlashtiradigan och ko‘k rang; hover va ikkinchi darajali tugmalarda qo‘llaniladi."
+    },
+    {
+      "term": "Chegara va passiv rang (#c5c5c5)",
+      "definition": "Kartalar, input maydonlari va bo‘limlar orasida tartibli vizual ajratishni ta’minlaydigan rang."
+    },
+    {
+      "term": "Aksent va ogohlantirish rangi (#d10000)",
+      "definition": "E’tiborni tez jalb qilib chegirma, aksiya, xatolik va ogohlantirish xabarlari uchun maqsadli ishlatiladigan qizil rang."
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "chapter": 1,
+  "topic": "1.2",
+  "title": "Foydalanuvchiga yo‘naltirilgan dizayn (User-Centered Design)",
+  "read_time_min": 4,
+  "source_pages": "I bob, 1.2 (chapters/topics/1.2.md)",
+  "summary": "Foydalanuvchiga yo‘naltirilgan dizayn (User-Centered Design) — loyihani foydalanuvchining o‘zi, uning ehtiyoji va muammolaridan kelib chiqib yaratish jarayonidir. Bu yondashuv 10 ta ketma-ket bosqichdan iborat: foydalanuvchi va muammoni aniqlash, tadqiqot, tahlil, persona va empatiya xaritasi, yechim g‘oyalari, Wireframe yoki prototip, foydalanuvchi bilan sinov hamda yakuniy takomillashtirish.",
+  "key_points": [
+    "1–2-bosqichlar: loyiha kim uchun qilinayotgani (yoshi, maqsadi, texnologiyadan foydalanish darajasi) va foydalanuvchi duch kelayotgan asosiy muammolar (mahsulot topish, savatga qo‘shish, buyurtma murakkabligi) aniqlanadi.",
+    "3–4-bosqichlar: intervyu, so‘rovnoma va kuzatish orqali ma’lumot yig‘iladi; so‘ng javoblar jamlanib, eng ko‘p uchraydigan muammolar va norozilik sabablari tahlil qilinadi.",
+    "5–6-bosqichlar: o‘rtacha foydalanuvchi obrazi (Persona) tuziladi va empatiya xaritasi yordamida u nimani o‘ylashi, his qilishi, qilishi va nimadan shikoyat qilishi yoziladi.",
+    "7–8-bosqichlar: muammolar asosida yechim g‘oyalari ishlab chiqiladi (masalan, qidiruvni soddalashtirish, savat tugmasini ko‘rinadigan qilish) va foydalanuvchi oqimini tekshirish uchun Wireframe yoki interaktiv prototip tayyorlanadi.",
+    "9–10-bosqichlar: dizayn foydalanuvchilarga ko‘rsatilib sinovdan o‘tkaziladi, ularning fikrlariga ko‘ra yaxshilanadi va loyiha ehtiyojlarga qanchalik mos kelgani haqida xulosa yoziladi."
+  ],
+  "comparisons": [
+    {
+      "title": "Tadqiqot va tahlil bosqichlari",
+      "left_label": "3-bosqich: Tadqiqot",
+      "left_text": "Intervyu, so‘rovnoma va kuzatish orqali foydalanuvchilar saytda qaysi joylarda qiynalayotgani yozib olinadi.",
+      "right_label": "4-bosqich: Tahlil",
+      "right_text": "Yig‘ilgan javoblar bir joyga jamlanib, eng ko‘p uchraydigan muammo va umumiy xulosalar aniqlanadi."
+    },
+    {
+      "title": "Persona va empatiya xaritasi",
+      "left_label": "Persona (5-bosqich)",
+      "left_text": "O‘rtacha foydalanuvchi obrazi: yoshi, ehtiyoji, muammosi va maqsadini qisqa tasvirlaydi.",
+      "right_label": "Empatiya xaritasi (6-bosqich)",
+      "right_text": "Foydalanuvchi nimani o‘ylaydi, his qiladi, nima qiladi va nimadan shikoyat qiladi degan savollarga javob beradi."
+    },
+    {
+      "title": "Wireframe/prototip va sinov bosqichi",
+      "left_label": "8-bosqich: Wireframe / prototip",
+      "left_text": "Sahifalarning soddalashtirilgan maketi yoki interaktiv prototip tayyorlanib, foydalanuvchi oqimini tekshirishga xizmat qiladi.",
+      "right_label": "9-bosqich: Sinov (testing)",
+      "right_text": "Tayyorlangan dizayn foydalanuvchilarga ko‘rsatiladi, qulayligi tekshiriladi va takomillashtirish uchun fikrlari olinadi."
+    }
+  ],
+  "examples": [
+    {
+      "title": "Muammodan yechim g‘oyasigacha (online do‘kon)",
+      "description": "Agar foydalanuvchilar mahsulotni topish qiyinligi, savatga qo‘shish noqulayligi va buyurtma jarayonining murakkabligidan shikoyat qilsa, 7-bosqichda qidiruvni soddalashtirish, savat tugmasini aniq ko‘rinadigan qilish va buyurtma bosqichlarini kamaytirish g‘oyalari ishlab chiqiladi."
+    },
+    {
+      "title": "Kuzatish va intervyu orqali qiyinchilikni topish",
+      "description": "3-bosqichda bir nechta foydalanuvchi bilan qisqa intervyu o‘tkaziladi yoki so‘rovnoma tuziladi hamda ularning saytdan foydalanish jarayoni kuzatilib, qaysi bosqichlarda qiynalayotgani yozib boriladi."
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Loyiha kim uchun qilinayotganini (yoshi, maqsadi, texnologiya darajasi) aniqlamasdan dizaynni boshlash.",
+      "fix": "Ishni 1-bosqichdan boshlang: loyiha mavzusi va maqsadli foydalanuvchining asosiy xususiyatlarini qisqacha belgilab oling."
+    },
+    {
+      "mistake": "Tadqiqot va ma’lumotlar tahlilisiz darhol yechim g‘oyalarini tuzish.",
+      "fix": "Intervyu, so‘rov yoki kuzatish o‘tkazing, javoblarni jamlab eng ko‘p uchraydigan muammo va noroziliklarni aniqlang."
+    },
+    {
+      "mistake": "Wireframe yoki prototipni foydalanuvchi bilan sinab ko‘rmasdan yakunlash.",
+      "fix": "9–10-bosqichlarni albatta bajaring: dizaynni foydalanuvchilarga ko‘rsatib fikr oling va shu asosda takomillashtiring."
+    }
+  ],
+  "practice_task": {
+    "title": "UCD asosida loyiha tahlilini tayyorlang",
+    "steps": [
+      "Foydalanuvchining 3 ta ehtiyojini aniqlang.",
+      "UCD asosida 3 ta yechim taklif qiling.",
+      "Foydalanuvchi profili (Persona) tuzing.",
+      "Foydalanuvchi yo‘li (User Journey Map) chizing."
+    ]
+  },
+  "glossary": [
+    {
+      "term": "User-Centered Design (UCD)",
+      "definition": "Dizayn jarayonining barcha bosqichlarida foydalanuvchi, uning ehtiyoji, muammolari va fikr-mulohazalarini markazga qo‘yadigan yondashuv."
+    },
+    {
+      "term": "Persona",
+      "definition": "O‘rtacha foydalanuvchi obrazi bo‘lib, unda foydalanuvchining yoshi, ehtiyoji, muammosi va maqsadi qisqa yoziladi."
+    },
+    {
+      "term": "Empatiya xaritasi",
+      "definition": "Foydalanuvchi nimani o‘ylaydi, nimani his qiladi, nima qiladi va nimadan shikoyat qiladi degan savollarga javob beruvchi tahlil vositasi."
+    },
+    {
+      "term": "Wireframe",
+      "definition": "Sahifalarning soddalashtirilgan maketi; u foydalanuvchi oqimini tekshirish uchun interaktiv prototipdan oldin yoki uning o‘rnida tayyorlanadi."
+    },
+    {
+      "term": "Foydalanuvchi bilan sinov (Testing)",
+      "definition": "Tayyorlangan dizaynni foydalanuvchilarga ko‘rsatib, undan qanchalik qulay foydalana olishini tekshirish va fikr yig‘ish bosqichi."
+    }
+  ]
+}

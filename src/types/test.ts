@@ -45,11 +45,61 @@ export interface TopicMeta {
   title: string;
   file: string;
   source_md: string;
+  guide_file?: string;
   variants: number[];
   recommended_time_min: number;
   question_count: number;
   variant_counts: Record<string, number>;
 }
+
+export interface GuideComparison {
+  title: string;
+  left_label: string;
+  left_text: string;
+  right_label: string;
+  right_text: string;
+}
+
+export interface GuideExample {
+  title: string;
+  description: string;
+}
+
+export interface GuideMistake {
+  mistake: string;
+  fix: string;
+}
+
+export interface GuidePracticeTask {
+  title: string;
+  steps: string[];
+}
+
+export interface GuideGlossaryItem {
+  term: string;
+  definition: string;
+}
+
+export interface TopicGuide {
+  schema_version: string;
+  chapter: number;
+  topic: string;
+  title: string;
+  read_time_min: number;
+  source_pages: string;
+  summary: string;
+  key_points: string[];
+  comparisons: GuideComparison[];
+  examples: GuideExample[];
+  common_mistakes: GuideMistake[];
+  practice_task: GuidePracticeTask;
+  glossary: GuideGlossaryItem[];
+}
+
+export type GuideLoadResult =
+  | { status: 'ready'; guide: TopicGuide }
+  | { status: 'not-ready' }
+  | { status: 'error'; message: string };
 
 export interface PresetSelection {
   mode: 'by_variant' | 'random_balanced';

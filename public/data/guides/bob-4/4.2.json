@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "chapter": 4,
+  "topic": "4.2",
+  "title": "UX flow diagrammalari",
+  "read_time_min": 3,
+  "source_pages": "IV bob, 4.2 (chapters/topics/4.2.md)",
+  "summary": "UX flow diagrammasi foydalanuvchining mahsulot ichidagi barcha harakatlari va qaror tarmoqlarini boshidan oxirigacha ketma-ket ko‘rsatadi. Online internet do‘koni misolida foydalanuvchi saytga kirishidan tortib buyurtma muvaffaqiyatli yakunlanishigacha bo‘lgan yo‘l hamda muhim shartli tekshiruvlar (ro‘yxatdan o‘tganligi va to‘lov natijasi) tahlil qilinadi.",
+  "key_points": [
+    "UX flow diagrammalarini tayyorlash vositalari: boshlang‘ich bosqichda qog‘oz va qalam, sticky notes va markerlar; raqamli shaklda Figma, Adobe XD, Miro yoki Whimsical.",
+    "Online shop oqimi saytga kirish, qidirish, mahsulotlar ro‘yxati, mahsulot tanlash va tafsilotlarini ko‘rish, savatchaga qo‘shish va savatchani ko‘rish qadamlaridan boshlanadi.",
+    "Birinchi asosiy qaror nuqtasi — foydalanuvchi holatini tekshirish: ro‘yxatdan o‘tgan bo‘lsa keyingi bosqichga o‘tadi, aks holda login / ro‘yxatdan o‘tish sahifasiga yo‘naltiriladi.",
+    "Ikkinchi asosiy qaror nuqtasi — to‘lov jarayoni: to‘lov muvaffaqiyatli bo‘lsa davom etadi, xatolik bo‘lsa xato xabari chiqadi.",
+    "Yakuniy qismda buyurtma muvaffaqiyatli yakunlanadi va foydalanuvchiga buyurtma holati haqida ma’lumot beriladi."
+  ],
+  "comparisons": [
+    {
+      "title": "Ro‘yxatdan o‘tish holatini tekshirish (1-qaror nuqtasi)",
+      "left_label": "Ro‘yxatdan o‘tgan bo‘lsa",
+      "left_text": "Foydalanuvchi to‘g‘ridan-to‘g‘ri keyingi bosqichga — buyurtma ma’lumotlarini kiritishga o‘tadi.",
+      "right_label": "Ro‘yxatdan o‘tmagan bo‘lsa",
+      "right_text": "Tizim foydalanuvchini login yoki ro‘yxatdan o‘tish sahifasiga yo‘naltiradi."
+    },
+    {
+      "title": "To‘lov jarayoni natijasi (2-qaror nuqtasi)",
+      "left_label": "To‘lov muvaffaqiyatli",
+      "left_text": "Oqim davom etib, buyurtma yakunlanadi va buyurtma holati haqida ma’lumot ko‘rsatiladi.",
+      "right_label": "To‘lovda xatolik",
+      "right_text": "Foydalanuvchiga xato xabari chiqariladi va xatolik yo‘li diagrammada alohida belgilanadi."
+    },
+    {
+      "title": "Qog‘ozdagi va raqamli UX flow diagrammalari",
+      "left_label": "Qog‘oz va sticky notes",
+      "left_text": "Boshlang‘ich diagrammalarni tez chizish, bosqichlarni ranglar bilan ajratish va muhokama qilish uchun qulay.",
+      "right_label": "Figma / Miro / Whimsical",
+      "right_text": "Bosqichlar va qarorlarni raqamli UX flow diagrammasiga aylantirib, jamoada taqdim etishga xizmat qiladi."
+    }
+  ],
+  "examples": [
+    {
+      "title": "Online shop UX flow qadamlar ketma-ketligi",
+      "description": "Saytga kirish → mahsulotlarni ko‘rish/qidirish → ro‘yxat → tanlash va tafsilotlar → savatchaga qo‘shish → savatchani ko‘rish → buyurtmani davom ettirish → holat tekshiruvi (login yoki davom etish) → buyurtma ma’lumotlari → to‘lov usuli → tasdiqlash → to‘lov tekshiruvi (xato xabari yoki yakunlash) → buyurtma holati."
+    },
+    {
+      "title": "Rang palitrasi va markerlarning vazifasi",
+      "description": "Turli foydalanuvchi holatlari va bosqichlarini bir-biridan tez farqlash uchun rangli belgilash (sticky notes, markerlar va rang palitrasi) ishlatiladi."
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "UX flow da faqat muvaffaqiyatli yo‘lni chizib, shartli qaror tarmoqlarini unutish.",
+      "fix": "Ro‘yxatdan o‘tmagan foydalanuvchi yo‘nalishi (login/ro‘yxatdan o‘tish) va to‘lov xatoligi xabarini alohida ko‘rsating."
+    },
+    {
+      "mistake": "Diagrammani to‘lov tasdiqlanganda tugatib, buyurtma holati haqidagi ma’lumotni tushirib qoldirish.",
+      "fix": "Buyurtma muvaffaqiyatli yakunlangach, foydalanuvchiga buyurtma holati haqida ma’lumot beruvchi yakuniy bosqichni qo‘shing."
+    },
+    {
+      "mistake": "Bosqichlarni rang va hissiyot bilan belgilamasdan, barcha bloklarni bir xil holda qoldirish.",
+      "fix": "Amaliy topshiriqqa mos ravishda turli bosqichlarni rang bilan ajrating va qiyinchilik hamda yaxshilash imkoniyatlarini belgilang."
+    }
+  ],
+  "practice_task": {
+    "title": "Loyiha uchun UX flow diagrammasi tuzing",
+    "steps": [
+      "Tanlangan loyihangiz uchun foydalanuvchi harakatlari ketma-ketligini qog‘ozga chizing.",
+      "Har bir bosqichni rang bilan belgilab, foydalanuvchi his-tuyg‘ularini yozing.",
+      "Bosqichlar va qarorlarni Figma yoki FigJam da raqamli UX flow diagrammasiga aylantiring.",
+      "Diagrammadagi qiyinchiliklar va yaxshilash imkoniyatlarini aniqlab, sinfda har bir bosqichni tushuntiring."
+    ]
+  },
+  "glossary": [
+    {
+      "term": "UX flow diagrammasi",
+      "definition": "Foydalanuvchining tizim ichidagi harakatlari, sahifalararo o‘tishlari va qaror nuqtalarini ketma-ket ko‘rsatadigan diagramma."
+    },
+    {
+      "term": "Foydalanuvchi holatini tekshirish",
+      "definition": "Buyurtmani davom ettirishda foydalanuvchi ro‘yxatdan o‘tgan-o‘tmaganini tekshiradigan qaror bosqichi."
+    },
+    {
+      "term": "To‘lov tekshiruvi",
+      "definition": "To‘lov jarayoni muvaffaqiyatli o‘tganini yoki xato xabari chiqishi kerakligini belgilaydigan tarmoq."
+    },
+    {
+      "term": "Buyurtma holati",
+      "definition": "Buyurtma muvaffaqiyatli yakunlangandan keyin foydalanuvchiga taqdim etiladigan yakuniy ma’lumot."
+    }
+  ]
+}

@@ -9,6 +9,10 @@ import type {
   TopicBreakdownRow,
 } from '../types/test';
 
+export function normalizeUzbekSearch(value: string): string {
+  return value.toLowerCase().replace(/['‘’ʻʼ`´]/g, "'");
+}
+
 export function formatDuration(totalSeconds: number): string {
   const safe = Math.max(0, Math.floor(totalSeconds));
   const hours = Math.floor(safe / 3600);

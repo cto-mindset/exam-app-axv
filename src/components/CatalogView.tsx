@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import {
   ArrowRight,
   Award,
+  BookOpen,
   Clock,
   Play,
   RotateCcw,
@@ -20,7 +21,7 @@ import type {
   TopicMeta,
 } from '../types/test';
 import { getPresetAvailableCount } from '../lib/testLoader';
-import { getDifficultyLabel } from '../lib/format';
+import { getDifficultyLabel, normalizeUzbekSearch } from '../lib/format';
 
 type ChapterTab = 'all' | '1' | '2' | '3' | '4' | 'mock';
 type KindFilter = 'all' | 'topics' | 'chapter_control' | 'ready';
@@ -37,6 +38,7 @@ interface CatalogViewProps {
   savedStats: Record<string, SavedTestStats>;
   activeAttempt: ActiveAttempt | null;
   onSelectTarget: (target: TestTarget, initialDifficulty: Difficulty | 'all') => void;
+  onOpenGuide: (topicCode: string) => void;
   onResumeAttempt: () => void;
   onDiscardAttempt: () => void;
 }
@@ -58,6 +60,7 @@ export function CatalogView({
   savedStats,
   activeAttempt,
   onSelectTarget,
+  onOpenGuide,
   onResumeAttempt,
   onDiscardAttempt,
 }: CatalogViewProps) {
@@ -82,8 +85,8 @@ export function CatalogView({
     return { completedCount, avgPercent };
   }, [savedStats]);
 
-  const query = search.trim().toLowerCase();
-  const matchesSearch = (text: string) => !query || text.toLowerCase().includes(query);
+  const query = normalizeUzbekSearch(search.trim());
+  const matchesSearch = (text: string) => !query || normalizeUzbekSearch(text).includes(query);
 
   const finalMock = useMemo(
     () => catalog.presets.find((p) => p.kind === 'final_mock') ?? null,
@@ -106,7 +109,7 @@ export function CatalogView({
     if (chapterTab !== 'all' && chapterTab !== 'mock') return false;
     if (kindFilter === 'topics' || kindFilter === 'chapter_control') return false;
     if (kindFilter === 'ready' && finalMockCount === 0) return false;
-    return matchesSearch(`${finalMock.title} final mock yakuniy sinov to'liq kurs`);
+    return matchesSearch(`${finalMock.title} final mock yakuniy sinov to‘liq kurs`);
   }, [finalMock, chapterTab, kindFilter, finalMockCount, query]);
 
   const filteredChapters = useMemo(() => {
@@ -310,7 +313,7 @@ export function CatalogView({
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Mavzu qidirish…"
               aria-label="Mavzu yoki test qidirish"
-              className="h-9 w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] pl-9 pr-8 text-sm text-[var(--text)] placeholder:text-[var(--text-muted)] transition-colors duration-150 focus:border-[var(--accent)] focus:outline-none"
+              className="h-9 w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] pl-9 pr-8 text-sm text-[var(--text)] placeholder:text-[var(--text-muted)] transition-colors duration-150 focus:border-[var(--accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]/35"
             />
             {search ? (
               <button
@@ -330,7 +333,7 @@ export function CatalogView({
               value={difficultyFilter}
               onChange={(e) => setDifficultyFilter(e.target.value as Difficulty | 'all')}
               aria-label="Qiyinlik darajasi"
-              className="h-9 w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] pl-8 pr-3 text-sm text-[var(--text)] transition-colors duration-150 focus:border-[var(--accent)] focus:outline-none sm:w-auto"
+              className="h-9 w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] pl-8 pr-3 text-sm text-[var(--text)] transition-colors duration-150 focus:border-[var(--accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]/35 sm:w-auto"
             >
               <option value="all">Barcha daraja</option>
               <option value="easy">{getDifficultyLabel('easy')}</option>
@@ -343,7 +346,7 @@ export function CatalogView({
             value={kindFilter}
             onChange={(e) => setKindFilter(e.target.value as KindFilter)}
             aria-label="Test turi"
-            className="h-9 flex-1 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-sm text-[var(--text)] transition-colors duration-150 focus:border-[var(--accent)] focus:outline-none sm:w-auto sm:flex-none"
+            className="h-9 flex-1 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-sm text-[var(--text)] transition-colors duration-150 focus:border-[var(--accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]/35 sm:w-auto sm:flex-none"
           >
             <option value="all">Barcha tur</option>
             <option value="topics">Mavzular</option>
@@ -576,7 +579,7 @@ export function CatalogView({
                               <button
                                 type="button"
                                 onClick={() => openTopicVariant(topic, 'all')}
-                                className="ml-auto inline-flex h-8 items-center gap-1.5 rounded-lg px-2.5 text-xs font-medium text-[var(--accent-fg)] transition-colors duration-150 hover:bg-[var(--accent-soft)]"
+                                className="inline-flex h-8 items-center gap-1.5 rounded-lg px-2.5 text-xs font-medium text-[var(--accent-fg)] transition-colors duration-150 hover:bg-[var(--accent-soft)]"
                               >
                                 <span>Barchasi</span>
                                 <span className="font-mono text-[11px] tabular-nums opacity-80">
@@ -584,6 +587,16 @@ export function CatalogView({
                                 </span>
                               </button>
                             ) : null}
+
+                            <button
+                              type="button"
+                              onClick={() => onOpenGuide(topic.topic)}
+                              className="ml-auto inline-flex h-8 items-center gap-1 rounded-lg px-2 text-xs font-medium text-[var(--text-secondary)] transition-colors duration-150 hover:bg-[var(--surface-subtle)] hover:text-[var(--text)]"
+                              title={`${topic.topic} qo‘llanmasini o‘qish`}
+                            >
+                              <BookOpen className="h-3.5 w-3.5" />
+                              <span>Qo‘llanma</span>
+                            </button>
                           </div>
                         </article>
                       );

@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "chapter": 3,
+  "topic": "3.2",
+  "title": "Grid tizimlari va kompozitsiya",
+  "read_time_min": 4,
+  "source_pages": "III bob, 3.2 (chapters/topics/3.2.md)",
+  "summary": "Raqamli dizaynda gridlar (panjaralar) faqat chiroyli ko‘rinish uchun emas, balki responsiv dizayn, qurilmalar bo‘yicha moslashuvchanlik, aniq tekislik va kodga oson o‘tkazish uchun xizmat qiladi. Mavzuda uchta grid turi (Manuscript, Pixel, Hierarchical), mobil va desktop ustunlari hamda margin, gutter, matn tekislash va 8px grid bo‘yicha tavsiyalar berilgan.",
+  "key_points": [
+    "Uchta grid turi: Manuscript Grid (bir ustunli oddiy matn panjarasi), Pixel Grid (piksellar bo‘yicha ishlash panjarasi) va Hierarchical Grid (tartibsiz/noan’anaviy, tarkib ehtiyojiga mos panjara).",
+    "Gridlarning raqamli dizayndagi 4 asosiy vazifasi: responsiv dizayn, qurilmalar bo‘yicha moslashuvchanlik, aniq tekislik va tartib, kodga oson o‘tkazish.",
+    "Figmada keng qo‘llaniladigan yondashuv: mobil ekran uchun 3 ustunli griddan boshlab, desktop ekran uchun 12 ustunli gridga o‘tish.",
+    "Frontend texnologiyalar (Tailwind, Flexbox, CSS Grid) aynan grid tamoyillariga asoslanadi.",
+    "Gutter (ustunlar orasidagi bo‘shliq) faqat ajratish uchun ishlatiladi, unga element joylashtirilmaydi; matnlarning pastki chiziqlari bir-biriga mos bo‘lishi dizaynni uyg‘unlashtiradi."
+  ],
+  "comparisons": [
+    {
+      "title": "Manuscript Grid va Hierarchical Grid",
+      "left_label": "Manuscript Grid",
+      "left_text": "Bir ustunli oddiy panjara; an’anaviy kitoblar kabi matn sahifaning qayerida joylashishini belgilaydi.",
+      "right_label": "Hierarchical Grid",
+      "right_text": "Noan’anaviy va tarkib ehtiyojiga mos panjara; zamonaviy saytlarda «qutilar ichida qolib ketgan» ko‘rinishni oldini oladi."
+    },
+    {
+      "title": "Mobil va Desktop grid yondashuvi",
+      "left_label": "Mobil (3 ustunli grid)",
+      "left_text": "Kichik ekranlar uchun 3 ustunli panjaradan boshlanib, kontent tartibli joylashtiriladi.",
+      "right_label": "Desktop (12 ustunli grid)",
+      "right_text": "Katta ekranlarda 12 ustunli gridga o‘tib, bloklar va responsiv tartib aniq boshqariladi."
+    },
+    {
+      "title": "Ustunlar va Gutter vazifasi",
+      "left_label": "Grid ustunlari va marginlar",
+      "left_text": "Sahifadagi chegara va ustunlar interfeys elementlarini joylashtirish hamda tekislash uchun asos bo‘ladi.",
+      "right_label": "Gutter (ustunlar orasidagi bo‘shliq)",
+      "right_text": "Faqat ustunlarni ajratish uchun xizmat qiladi; element joylashtirish uchun ishlatilmaydi."
+    }
+  ],
+  "examples": [
+    {
+      "title": "Responsive loyihalash: 3 ustundan 12 ustungacha",
+      "description": "Figmada mobil dizayn uchun 3 ustunli griddan boshlanadi va desktop ko‘rinishi uchun 12 ustunli gridga o‘tiladi. Shunda dizayn Tailwind, Flexbox yoki CSS Grid asosida kodga oson o‘tkaziladi."
+    },
+    {
+      "title": "8px grid va matn tekislash amaliyoti",
+      "description": "UX/UI dizaynda gutter va 8px grid bilan ishlash natijasida elementlar retina ekranlarda aniq chiqadi, o‘zaro proporsional bo‘ladi va dizaynni responsiv qilish osonlashadi; matnlarning pastki chiziqlari bir xil tursa kompozitsiya yanada uyg‘un ko‘rinadi."
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Gutter (ustunlar orasidagi bo‘shliq) ichiga interfeys elementlarini joylashtirish.",
+      "fix": "Esda tuting: gutter faqat ustunlarni ajratish uchun mo‘ljallangan, unga element joylashtirilmaydi."
+    },
+    {
+      "mistake": "Har bir loyihada o‘ylab o‘tirmasdan bitta odatiy gridni ishlataverish.",
+      "fix": "Loyiha tarkibi va ehtiyojiga mos keladigan yangi grid tuzilmasini (chegaralar va marginlar bilan) ishlab chiqing."
+    },
+    {
+      "mistake": "Gridni faqat bezak deb bilib, matnlarning pastki chiziqlari va responsivlikni e’tibordan qoldirish.",
+      "fix": "Matnlarning pastki chiziqlarini o‘zaro moslang va mobil (3 ustun) hamda desktop (12 ustun) moslashuvini hisobga oling."
+    }
+  ],
+  "practice_task": {
+    "title": "O‘z loyihangiz uchun grid tizimi va kompozitsiya yarating",
+    "steps": [
+      "Loyiha mazmuniga mos grid turini tanlang (Manuscript, Hierarchical yoki moslashuvchan ustunli grid).",
+      "Figma yoki Sketch da mobil uchun 3 ustunli va desktop uchun 12 ustunli grid (margin va gutter bilan) sozlang.",
+      "Elementlarni guttarga joylashtirmasdan ustunlarga tekislang va matnlarning pastki chiziqlari mosligini tekshiring."
+    ]
+  },
+  "glossary": [
+    {
+      "term": "Manuscript Grid",
+      "definition": "Matn sahifada qayerda joylashishini belgilovchi bir ustunli oddiy panjara; an’anaviy kitoblarda qo‘llaniladi."
+    },
+    {
+      "term": "Pixel Grid",
+      "definition": "Raqamli ekranlardagi piksellar bo‘yicha aniq ishlash uchun qo‘llaniladigan panjara (masalan, rasmni yaqin kattalashtirganda ko‘rinadi)."
+    },
+    {
+      "term": "Hierarchical Grid",
+      "definition": "Tarkib ehtiyojidan kelib chiqib tuziladigan noan’anaviy panjara; zamonaviy veb-saytlarda keng qo‘llaniladi."
+    },
+    {
+      "term": "Gutter",
+      "definition": "Grid ustunlari orasidagi bo‘shliq; u faqat ajratish uchun xizmat qiladi, element joylashtirish uchun emas."
+    },
+    {
+      "term": "8px grid",
+      "definition": "Retina ekranlarda aniqlik, o‘zaro proporsionallik va oson responsivlik uchun ishlatiladigan panjara yondashuvi."
+    }
+  ]
+}

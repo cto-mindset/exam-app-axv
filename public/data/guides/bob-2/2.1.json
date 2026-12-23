@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "chapter": 2,
+  "topic": "2.1",
+  "title": "Foydalanuvchi tadqiqot usullari: intervyu, so‘rov, kuzatish",
+  "read_time_min": 5,
+  "source_pages": "II bob, 2.1 (chapters/topics/2.1.md)",
+  "summary": "UX tadqiqotlari dizayn va dasturlashdan oldingi asosiy tayanch bosqich bo‘lib, foydalanuvchilarning haqiqiy ehtiyojlari, muammolari va kutgan natijalarini aniqlashga xizmat qiladi. Ushbu mavzuda uchta asosiy tadqiqot usuli — intervyu (chuqur muloqot), so‘rovnoma (ko‘pchilik orasidagi umumiy tendensiyalar) va kuzatish (real harakatlarni tahlil qilish) amaliy jadvallar bilan ko‘rib chiqiladi.",
+  "key_points": [
+    "Har qanday raqamli mahsulot muvaffaqiyati foydalanuvchilarning haqiqiy ehtiyojlari, muammolari va kutgan natijalarini to‘g‘ri tushunishga bog‘liq, shuning uchun tadqiqot dizayndan oldin bajariladi.",
+    "Intervyu: 2–3 nafar foydalanuvchi bilan bevosita muloqot qilib, ularning fikrlari, tajribalari va muammolari chuqur o‘rganiladi (masalan, qaysi joy tushunarsiz bo‘lgani va nimani o‘zgartirishni xohlashi so‘raladi).",
+    "So‘rovnoma (survey): 5–6 ta qisqa savoldan iborat anketa ko‘proq foydalanuvchilarga tarqatiladi, javoblar sanaladi va qaysi muammo ko‘proq uchrashi aniqlanadi.",
+    "Kuzatish (observation): foydalanuvchining veb-sayt yoki ilovadan foydalanish harakatlari kuzatilib, qaysi tugmani uzoq qidirgani, qayerda to‘xtab qolgani va sarflagan vaqti yozib olinadi.",
+    "Kuzatish usuli foydalanuvchi so‘z bilan aytmagan, ammo amalda mavjud bo‘lgan muammolarni (masalan, CTA joylashuvi, filtr ko‘rinmasligi yoki checkout murakkabligini) ko‘rishga yordam beradi."
+  ],
+  "comparisons": [
+    {
+      "title": "Intervyu va so‘rovnoma farqi",
+      "left_label": "Intervyu (2–3 ishtirokchi)",
+      "left_text": "Bevosita muloqot orqali alohida foydalanuvchining fikri, tajribasi, muammosi (pain point) va takliflari chuqur o‘rganiladi.",
+      "right_label": "So‘rovnoma (ko‘pchilik)",
+      "right_text": "Qisqa savollar (masalan, 5–6 ta) orqali javoblar sanaladi (Ha / Qisman / Yo‘q) va umumiy tendensiyalar hamda ko‘p uchraydigan muammo aniqlanadi."
+    },
+    {
+      "title": "So‘rovnoma va kuzatish farqi",
+      "left_label": "So‘rovnoma (Survey)",
+      "left_text": "Foydalanuvchilarning o‘z bahosi va javoblari asosida qulaylik, ranglar, navigatsiya yoki buyurtma haqidagi statistikani yig‘adi.",
+      "right_label": "Kuzatish (Observation)",
+      "right_text": "Foydalanuvchining real harakatlarini, to‘xtab qolgan joylarini va vazifaga sarflagan vaqtini kuzatib, aytilmagan muammolarni topadi."
+    },
+    {
+      "title": "Intervyu va kuzatish ma’lumotlari",
+      "left_label": "Intervyu savollari",
+      "left_text": "Foydalanuvchi o‘z so‘zi bilan nimasi tushunarsiz ekanini, ma’lumotni tez topgan-topmaganini va taklifini bildiradi.",
+      "right_label": "Kuzatish jadvali",
+      "right_text": "Vazifa, kuzatilgan harakat, qiyinchilik nuqtasi, sarflangan vaqt va muammo turi (masalan, UI ko‘rinmasligi yoki kontent tuzilishi) qayd etiladi."
+    }
+  ],
+  "examples": [
+    {
+      "title": "2.1–2.2-jadvallar: Intervyu va so‘rovnoma natijalari",
+      "description": "Intervyuda Aziza filtr tugmasi aniq emasligini, Diyor checkout jarayoni uzunligini, Malika esa qidiruv sustligi va ma’lumot yetishmasligini aytgan. 20 nafar qatnashgan so‘rovnomada esa eng ko‘p muammo filtrlash/saralash (6 Ha, 8 Qisman, 6 Yo‘q) va mahsulotni tez topish (8 Ha, 7 Qisman, 5 Yo‘q) savollarida chiqqan; ranglar esa ko‘pchilikka yoqqan (14 Ha)."
+    },
+    {
+      "title": "2.3-jadval: Kuzatish orqali aniqlangan real muammolar",
+      "description": "Amaliy kuzatishda Aziza filtr tugmasini 20–30 soniya izlab qolgan (2:40 daq, UI ko‘rinmasligi), Diyor «Savatchaga qo‘shish» tugmasini topish uchun pastga scroll qilgan (1:50 daq, CTA joylashuvi), Malika esa to‘lov bosqichida to‘xtab qolgan (4:10 daq, checkout murakkab). Dilnoza yetkazish va kafolat bo‘limini topa olmagan (2:30 daq, kontent tuzilishi)."
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Faqat bitta tadqiqot usuli (masalan, faqat so‘rovnoma) bilan cheklanib, real xatti-harakatni tekshirmaslik.",
+      "fix": "Intervyu, so‘rovnoma va kuzatishni ketma-ket qo‘llang — kuzatish foydalanuvchi aytmagan amaliy muammolarni ochib beradi."
+    },
+    {
+      "mistake": "So‘rovnoma javoblarini umumiy ko‘zdan kechirib, javoblar sonini sanamaslik.",
+      "fix": "Har bir savol bo‘yicha «Ha», «Qisman», «Yo‘q» javoblarini jadvalga yozib sanang va qaysi muammo ko‘proq uchrashini aniq belgilang."
+    },
+    {
+      "mistake": "Kuzatish paytida faqat xatoni qayd etib, vazifaga sarflangan vaqt va muammo turini yozmaslik.",
+      "fix": "2.3-jadval kabi foydalanuvchi, vazifa, harakat, qiyinchilik joyi, sarflangan vaqt, muammo turi va taklif ustunlarini to‘liq to‘ldiring."
+    }
+  ],
+  "practice_task": {
+    "title": "O‘z loyihangizda uchala tadqiqot usulini tahlil qiling",
+    "steps": [
+      "2–3 nafar foydalanuvchi bilan intervyu o‘tkazing: tushunarsiz joylar, ma’lumot topish tezligi va o‘zgartirish takliflarini jadvalga jamlang.",
+      "5–6 ta qisqa savoldan iborat so‘rovnoma tuzib tarqating, «Ha / Qisman / Yo‘q» javoblarini sanang va asosiy muammoni aniqlang.",
+      "Foydalanuvchilarga aniq vazifa berib kuzating: qaysi tugmani uzoq qidirgani, qayerda to‘xtagani va sarflagan vaqtini yozib oling.",
+      "Har uchala manbadan yig‘ilgan ma’lumotlarni bir joyga jamlab, muammo turi va yaxshilash takliflari bo‘yicha umumiy tahlil tayyorlang."
+    ]
+  },
+  "glossary": [
+    {
+      "term": "Intervyu",
+      "definition": "2–3 nafar foydalanuvchi bilan bevosita muloqot qilib, ularning fikrlari, tajribalari va muammolarini chuqur o‘rganish usuli."
+    },
+    {
+      "term": "So‘rovnoma (Survey)",
+      "definition": "Ko‘proq foydalanuvchilarni qamrab olib, qisqa savollar orqali umumiy tendensiyalar va ko‘p uchraydigan muammolarni aniqlash usuli."
+    },
+    {
+      "term": "Kuzatish (Observation)",
+      "definition": "Foydalanuvchining mahsulotdan real foydalanish harakatlarini kuzatib, aytilmagan qiyinchiliklar va sarflangan vaqtni aniqlash usuli."
+    },
+    {
+      "term": "Muammo (Pain point)",
+      "definition": "Tadqiqot davomida aniqlangan foydalanuvchi qiyinchiligi: masalan, filtr ko‘rinmasligi, uzun checkout yoki qidiruv sustligi."
+    },
+    {
+      "term": "CTA joylashuvi",
+      "definition": "Asosiy harakat tugmasining (masalan, «Savatchaga qo‘shish») sahifada joylashuvi va ko‘zga tashlanish darajasi."
+    }
+  ]
+}

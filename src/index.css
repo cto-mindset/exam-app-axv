@@ -120,6 +120,18 @@
     outline-offset: 2px;
   }
 
+  button,
+  a,
+  input,
+  select {
+    touch-action: manipulation;
+  }
+
+  select option {
+    background-color: var(--surface);
+    color: var(--text);
+  }
+
   button:not(:disabled),
   select:not(:disabled),
   [role="switch"]:not(:disabled) {
@@ -168,12 +180,12 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
   .skeleton {
     animation: none;
     opacity: 0.7;
-  }
-  * {
-    transition-duration: 0.01ms !important;
   }
 }
 

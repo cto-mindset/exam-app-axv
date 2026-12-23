@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "chapter": 2,
+  "topic": "2.4",
+  "title": "Ma’lumotlardan foydalanuvchi yo‘li xaritasi chizish (User Journey Map)",
+  "read_time_min": 4,
+  "source_pages": "II bob, 2.4 (chapters/topics/2.4.md)",
+  "summary": "User Journey Map tadqiqot ma’lumotlari (intervyu, so‘rovnoma, kuzatish), persona va ssenariy asosida foydalanuvchining mahsulot bilan barcha o‘zaro aloqasini mantiqiy bosqichlarda ko‘rsatadi. Online internet do‘koni misolida xarita 5 asosiy ish bosqichida tuziladi va 8 ta xaridor qadami (muammoni anglashdan yakuniy natijagacha) jadvalda tahlil qilinadi.",
+  "key_points": [
+    "1–2-bosqichlar: loyiha maqsadi va tadqiqot obyekti (online internet do‘koni) aniqlanadi; so‘ng intervyu, so‘rovnoma va kuzatish orqali real xatti-harakat ma’lumotlari yig‘iladi.",
+    "3-bosqich (Persona va ssenariy): yig‘ilgan ma’lumotlar asosida asosiy persona (Jamshid, 24 yosh, talaba/yosh mutaxassis; asosan mobil telefon, ba’zan noutbuk) va ssenariy shakllantiriladi.",
+    "4-bosqich (Bosqichlarga ajratish): foydalanuvchi yo‘li 8 ta mantiqiy bosqichga bo‘linadi — muammoni anglash, saytga kirish, qidirish, tanlash, savatga qo‘shish, checkout, to‘lov va yakuniy natijani ko‘rish.",
+    "Har bir bosqich uchun uchta savol tahlil qilinadi: foydalanuvchi nima qiladi (Action), qanday qaror/fikr qabul qiladi (Decision) va qayerda qiyinchilikka duch keladi (Pain points).",
+    "5-bosqich (Vizual xarita): harakatlar, fikrlar, hissiyotlar va muammolar vizual xaritada aks ettirilib, interfeysni yaxshilash uchun aniq yo‘nalishlar belgilanadi."
+  ],
+  "comparisons": [
+    {
+      "title": "Action, Decision va Pain points ustunlari",
+      "left_label": "Action va Decision",
+      "left_text": "Foydalanuvchining aniq harakatini (masalan, qidirish, 2–3 mahsulotni solishtirish) va o‘sha paytdagi savol/qarorini ko‘rsatadi.",
+      "right_label": "Pain points (qiyinchiliklar)",
+      "right_text": "Har bir qadamda yuzaga kelishi mumkin bo‘lgan to‘siqlarni (sekin yuklanish, noaniq filtr, uzun checkout, tracking yo‘qligi) belgilaydi."
+    },
+    {
+      "title": "Xarid boshlanishi va yakuni (2.8-jadval)",
+      "left_label": "1–2-bosqich: Anglash va kirish",
+      "left_text": "Muammoni anglash («simsiz quloqchin kerak») va saytga kirish; pain points: ishonchsizlik, sekin yuklanish, reklama ko‘pligi.",
+      "right_label": "7–8-bosqich: To‘lov va natija",
+      "right_text": "To‘lovni tasdiqlash va buyurtma statusini ko‘rish; pain points: tushunarsiz to‘lov oynasi, tracking va SMS/notification yo‘qligi."
+    },
+    {
+      "title": "Mahsulot tanlash va rasmiylashtirish",
+      "left_label": "3–4-bosqich: Qidirish va tanlash",
+      "left_text": "Qidiruv/filtr/sort ishlatish va 2–3 mahsulotni solishtirish (narx, review, yetkazish, kafolat).",
+      "right_label": "5–6-bosqich: Savat va checkout",
+      "right_text": "Savatga qo‘shish hamda ism, telefon, manzil, yetkazish turini kiritish; ortiqcha maydonlar va sezilmas tugma asosiy xavf."
+    }
+  ],
+  "examples": [
+    {
+      "title": "2.8-jadval: Online do‘kondagi 8 ta yo‘l bosqichi",
+      "description": "1) Muammoni anglash, 2) Saytga kirish, 3) Mahsulotni qidirish, 4) Mahsulotni tanlash, 5) Savatga qo‘shish, 6) Buyurtmani rasmiylashtirish (Checkout), 7) To‘lovni amalga oshirish, 8) Yakuniy natijani ko‘rish. Har bir qadamda Action, Decision va Pain points alohida yozilgan."
+    },
+    {
+      "title": "Qiyinchilikka aniq misol: Checkout va Tracking",
+      "description": "6-bosqichda (Checkout) foydalanuvchi «Bosqichlar osonmi, tez tugaydimi?» deb o‘ylaydi; ortiqcha maydonlar va qayta-qayta tasdiqlash muammo tug‘diradi. 8-bosqichda esa «Buyurtmam qachon keladi?» savoliga tracking ko‘rinmasligi yoki SMS/notification kelmasligi to‘siq bo‘ladi."
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "User Journey Map ni tadqiqot ma’lumotlari va personasiz faqat taxmin asosida chizish.",
+      "fix": "2–3-bosqichlarda intervyu, so‘rovnoma va kuzatish natijalariga tayanib, real xususiyatlarga asoslangan persona tanlang."
+    },
+    {
+      "mistake": "Har bir bosqichda faqat foydalanuvchi harakatini (Action) yozib, qaror va qiyinchiliklarni tushirib qoldirish.",
+      "fix": "2.8-jadval kabi Action bilan birga Decision (qaror/fikr) va Pain points (qiyinchiliklar) ustunlarini ham to‘ldiring."
+    },
+    {
+      "mistake": "Xaritani to‘lov bosqichida tugatib, yakuniy natijani ko‘rish bosqichini unutish.",
+      "fix": "8-bosqichni qo‘shing: buyurtma qabul qilingani, buyurtma raqami, tracking va xabarnoma (SMS/notification) tajribasini tahlil qiling."
+    }
+  ],
+  "practice_task": {
+    "title": "O‘z loyihangiz uchun User Journey Map tuzing",
+    "steps": [
+      "O‘zingizning loyihangiz uchun foydalanuvchi personasini aniqlang.",
+      "Foydalanuvchining asosiy maqsadini belgilang.",
+      "Jarayon bosqichlarini ketma-ket yozib chiqing va har biriga Action, Decision hamda Pain points kiriting.",
+      "Yig‘ilgan bosqichlarni Miro, Canva yoki FigJam da vizual xarita ko‘rinishida chizing."
+    ]
+  },
+  "glossary": [
+    {
+      "term": "User Journey Map",
+      "definition": "Tadqiqot ma’lumotlari asosida foydalanuvchining harakatlari, qarorlari, hissiyotlari va qiyinchiliklarini bosqichma-bosqich ko‘rsatuvchi vizual xarita."
+    },
+    {
+      "term": "Action (Harakat)",
+      "definition": "Foydalanuvchi muayyan bosqichda bevosita bajaradigan ish (masalan, qidiruvga nom yozish yoki 2–3 mahsulotni solishtirish)."
+    },
+    {
+      "term": "Decision (Qaror / fikr)",
+      "definition": "Bosqich davomida foydalanuvchining o‘ylari va savollari (masalan, «Sayt ishonchlimi?», «To‘lov xavfsizmi?»)."
+    },
+    {
+      "term": "Pain points (Qiyinchiliklar)",
+      "definition": "Har bir bosqichda xarid yoki maqsadga erishishga xalaqit beradigan noqulaylik va xatoliklar."
+    },
+    {
+      "term": "Tracking (Buyurtma holati)",
+      "definition": "8-bosqichda foydalanuvchi buyurtmasi qachon yetkazilishini kuzatib borishi uchun ko‘rsatiladigan status."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "chapter": 1,
+  "topic": "1.3",
+  "title": "Interfeys dizaynida asosiy tamoyillar: foydalanishga yaroqlilik, qulaylik, oddiylik (usability, accessibility, simplicity)",
+  "read_time_min": 4,
+  "source_pages": "I bob, 1.3 (chapters/topics/1.3.md)",
+  "summary": "Sifatli interfeys uchta asosiy tamoyilga tayanadi: foydalanishga yaroqlilik (usability), qulaylik (accessibility) va oddiylik (simplicity). Bu mavzu online do‘konning bitta asosiy sahifasini tanlab, uni 7 bosqichda tahlil qilish, kamchiliklarni jadvalga yozish va soddalashtirilgan Wireframe shaklida qayta loyihalashni o‘rgatadi.",
+  "key_points": [
+    "1-bosqich (Sahifa tanlash): barcha tahlil va o‘zgartirishlar uchun online do‘kondan bitta asosiy sahifa — bosh sahifa, mahsulotlar ro‘yxati yoki mahsulot tafsilotlari sahifasi tanlanadi.",
+    "2-bosqich (Usability): mahsulotni tez topish, savatga qo‘shish tugmasining aniq ko‘rinishi va navigatsiya (menu, filterlar, qidiruv) tushunarli joylashgani tekshiriladi.",
+    "3-bosqich (Accessibility): matnlarning kattaligi va o‘qilishi, ranglar kontrasti, tugmalarni klaviatura orqali bosish imkoniyati hamda rasmlardagi qisqa izoh (alt text) baholanadi.",
+    "4-bosqich (Simplicity): ortiqcha bannerlar, keraksiz matnlar va bir vazifani bajaruvchi bir nechta tugmalar kabi chalg‘ituvchi elementlar aniqlanadi.",
+    "5–7-bosqichlar: topilgan muammolar qisqa jadvalga kiritiladi, har biriga aniq yechim (tugmani kattalashtirish, kontrastni kuchaytirish, soddalashtirish) beriladi va Figma yoki qog‘ozda Wireframe chiziladi."
+  ],
+  "comparisons": [
+    {
+      "title": "Usability va Accessibility farqi",
+      "left_label": "Usability (2-bosqich)",
+      "left_text": "Mahsulotni tez topish, aniq savat tugmasi, tushunarli navigatsiya va foydalanuvchi ikkilanadigan bosqichlarni tekshiradi.",
+      "right_label": "Accessibility (3-bosqich)",
+      "right_text": "Matn o‘qilishi, rang kontrasti, klaviatura orqali boshqarish va rasmlarga alt text berilganini baholaydi."
+    },
+    {
+      "title": "Accessibility va Simplicity farqi",
+      "left_label": "Accessibility (qulaylik)",
+      "left_text": "Interfeys barcha foydalanuvchilar uchun qulay, o‘qilishi oson va klaviaturadan foydalanishga mos bo‘lishiga qaratiladi.",
+      "right_label": "Simplicity (oddiylik)",
+      "right_text": "Ortiqcha banner, keraksiz matn va takroriy tugmalarni olib tashlab, sahifani chalg‘itmaydigan qilishga xizmat qiladi."
+    },
+    {
+      "title": "Muammoni qayd etish va qayta dizayn",
+      "left_label": "5-bosqich: Muammolar jadvali",
+      "left_text": "Uchala tamoyil bo‘yicha aniqlangan kamchiliklar qisqa va aniq tarzda tartib bilan jadvalga yozib chiqiladi.",
+      "right_label": "6–7-bosqich: Yechim va Wireframe",
+      "right_text": "Har bir kamchilikka oddiy yechim belgilanadi va Figma yoki qog‘ozda soddalashtirilgan dizayn eskizi yaratiladi."
+    }
+  ],
+  "examples": [
+    {
+      "title": "Online do‘kon sahifasida aniqlangan 3 ta muammo (1.1-jadval)",
+      "description": "1) Foydalanishga yaroqlilik: savatga qo‘shish tugmasi pastda va sezilmaydi. 2) Qulaylik: matn rangi fon bilan mos kelmaydi. 3) Oddiylik: filterlar juda ko‘p va tushunarsiz."
+    },
+    {
+      "title": "Aniqlangan muammolarga yechim va qayta dizayn",
+      "description": "6-bosqichda tugmalarni kattalashtirish, rang kontrastini kuchaytirish, keraksiz elementlarni olib tashlash va sahifani soddalashtirish rejalashtiriladi; 7-bosqichda esa shu o‘zgarishlar asosida Figma yoki qog‘ozda soddalashtirilgan Wireframe tayyorlanadi."
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Sahifada ortiqcha bannerlar, keraksiz matnlar yoki bir vazifali bir nechta tugmalarni qoldirish.",
+      "fix": "Simplicity tahlilini o‘tkazing: foydalanuvchini chalg‘itadigan barcha elementlarni belgilang va olib tashlang."
+    },
+    {
+      "mistake": "Matn rangi fon bilan mos kelmasligi, klaviaturada bosilmaslik va alt text yo‘qligiga e’tibor bermaslik.",
+      "fix": "Accessibility bo‘yicha matn hajmi, rang kontrasti, klaviatura boshqaruvi va rasm izohlarini alohida tekshiring."
+    },
+    {
+      "mistake": "Savatga qo‘shish tugmasini pastda, ko‘rinmaydigan joyda qoldirish va filterlarni haddan tashqari ko‘paytirish.",
+      "fix": "Asosiy tugmani yaqqol ko‘rinadigan qilib kattalashtiring va filterlar sonini tushunarli ko‘rinishgacha soddalashtiring."
+    }
+  ],
+  "practice_task": {
+    "title": "Tanish sayt sahifasini 3 tamoyil bo‘yicha tahlil qiling",
+    "steps": [
+      "Tanish biror saytdan bitta asosiy sahifa tanlab, undagi usability, accessibility va simplicity holatini tekshiring.",
+      "Chalg‘ituvchi yoki noqulay qismlarni 1.1-jadval shaklida qisqa va aniq ro‘yxatga oling.",
+      "Har bir muammoga yechim yozib, Figma yoki qog‘ozda yanada sodda va qulay Wireframe variantini chizing."
+    ]
+  },
+  "glossary": [
+    {
+      "term": "Foydalanishga yaroqlilik (Usability)",
+      "definition": "Foydalanuvchining mahsulotni tez topishi, asosiy tugmalarni oson ko‘rishi va navigatsiyadan ikkilanmasdan foydalana olishi."
+    },
+    {
+      "term": "Qulaylik (Accessibility)",
+      "definition": "Interfeysning barcha foydalanuvchilar uchun qulayligi: o‘qiladigan matn, yetarli rang kontrasti, klaviatura boshqaruvi va alt text."
+    },
+    {
+      "term": "Oddiylik (Simplicity)",
+      "definition": "Sahifada ortiqcha banner, keraksiz matn va takroriy tugmalarning yo‘qligi hamda elementlarning tushunarli joylashuvi."
+    },
+    {
+      "term": "Alt text",
+      "definition": "Interfeysdagi rasmlarga beriladigan qisqa izoh bo‘lib, u qulaylik (accessibility) tekshiruvining bir qismidir."
+    },
+    {
+      "term": "Wireframe",
+      "definition": "Taklif etilgan o‘zgarishlar asosida Figma yoki qog‘ozda yaratiladigan sahifaning soddalashtirilgan dizayn eskizi."
+    }
+  ]
+}

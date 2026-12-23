@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "chapter": 4,
+  "topic": "4.4",
+  "title": "Mobil ilova uchun prototip tayyorlash",
+  "read_time_min": 3,
+  "source_pages": "IV bob, 4.4 (chapters/topics/4.4.md)",
+  "summary": "Mobil ilova prototipi foydalanuvchining smartfon ekranidagi to‘liq xarid jarayonini oldindan ko‘rsatib beradi. Online internet do‘koni misolida prototip 5 ta asosiy ekrandan — bosh sahifa, mahsulotlar ro‘yxati, savat, buyurtma berish/to‘lov va buyurtmani tasdiqlash sahifalaridan iborat bo‘ladi.",
+  "key_points": [
+    "Kerakli vositalar: kompyuter/noutbuk, internet, Figma yoki Sketch, veb-brauzer, mobil ilova dizayni uchun tayyor ikonka va komponentlar hamda mobil telefon.",
+    "Bosh sahifa: foydalanuvchi ilovaga kirganda birinchi ko‘radigan ekran; unda asosiy mahsulotlar, qidiruv imkoniyati va navigatsiya elementlari joylashadi.",
+    "Mahsulotlar ro‘yxati sahifasi: foydalanuvchi mavjud mahsulotlarni ko‘rishi, ularni solishtirishi va kerakli mahsulotni tanlashi uchun xizmat qiladi.",
+    "Savat sahifasi: tanlangan mahsulotlarni ko‘rish, sonini o‘zgartirish va umumiy buyurtma summasini tekshirib, rasmiylashtirish bosqichiga tayyorlaydi.",
+    "Buyurtma berish va to‘lovni tasdiqlash sahifalari: yetkazib berish ma’lumotlari va to‘lov amalga oshirilgach, yakuniy ekran buyurtma muvaffaqiyatli amalga oshirilganini bildiradi."
+  ],
+  "comparisons": [
+    {
+      "title": "Bosh sahifa va mahsulotlar ro‘yxati sahifasi",
+      "left_label": "Bosh sahifa",
+      "left_text": "Ilovaga kirganda birinchi ko‘rinadigan ekran; asosiy mahsulotlar, qidiruv va navigatsiya elementlarini o‘z ichiga oladi.",
+      "right_label": "Mahsulotlar ro‘yxati",
+      "right_text": "Mavjud mahsulotlarni ko‘rish, solishtirish va kerakli mahsulotni tanlash uchun mo‘ljallangan ekran."
+    },
+    {
+      "title": "Savat sahifasi va buyurtma berish sahifasi",
+      "left_label": "Savat sahifasi",
+      "left_text": "Tanlangan mahsulotlarni ko‘rish, sonini o‘zgartirish va umumiy summani bilish orqali rasmiylashtirishga tayyorlaydi.",
+      "right_label": "Buyurtma berish va to‘lov",
+      "right_text": "Foydalanuvchi yetkazib berish ma’lumotlarini kiritadi va to‘lov jarayonini amalga oshiradi."
+    }
+  ],
+  "examples": [
+    {
+      "title": "Online do‘kon mobil ilovasining 5 ta prototip ekrani",
+      "description": "1) Bosh sahifa (asosiy mahsulotlar, qidiruv, navigatsiya) → 2) Mahsulotlar ro‘yxati (ko‘rish, solishtirish, tanlash) → 3) Savat (mahsulotlar, sonini o‘zgartirish, umumiy summa) → 4) Buyurtma berish va to‘lov (yetkazib berish ma’lumotlari, to‘lov) → 5) To‘lovni/buyurtmani tasdiqlash (muvaffaqiyatli yakun)."
+    },
+    {
+      "title": "Tayyor ikonka va komponentlardan foydalanish",
+      "description": "Mobil prototip tayyorlashda Figma yoki Sketch bilan birga mobil ilova dizayni uchun tayyor ikonka va komponentlar hamda tekshirish uchun mobil telefon qo‘llaniladi."
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Bosh sahifada qidiruv va navigatsiya elementlarini joylashtirmaslik.",
+      "fix": "Ilovaga kirganda birinchi ko‘rinadigan ekranda asosiy mahsulotlar bilan birga qidiruv imkoniyati va navigatsiya elementlarini ko‘rsating."
+    },
+    {
+      "mistake": "Savat sahifasida mahsulot sonini o‘zgartirish va umumiy summani ko‘rsatishni unutish.",
+      "fix": "Foydalanuvchini buyurtmani rasmiylashtirishga tayyorlash uchun savatda mahsulot sonini boshqarish va umumiy summani aniq ko‘rsating."
+    },
+    {
+      "mistake": "To‘lovdan keyingi tasdiqlash ekranini prototipga kiritmaslik.",
+      "fix": "Xarid jarayonini mantiqan yakunlash uchun buyurtma muvaffaqiyatli amalga oshirilganini bildiruvchi tasdiqlash sahifasini qo‘shing."
+    }
+  ],
+  "practice_task": {
+    "title": "Loyihangizning mobil ilova prototipini yarating",
+    "steps": [
+      "Figma yoki Sketch da mobil ikonka va komponentlardan foydalanib asosiy ekranlar (bosh sahifa, ro‘yxat, savat, buyurtma, tasdiqlash) tuzing.",
+      "Har bir ekranga mos funksiyalarni (qidiruv, solishtirish, sonini o‘zgartirish, yetkazib berish/to‘lov, tasdiqlash) joylashtiring.",
+      "Tayyor prototipni mobil telefonda ko‘rib, xarid jarayoni qulayligini tekshiring."
+    ]
+  },
+  "glossary": [
+    {
+      "term": "Bosh sahifa prototipi",
+      "definition": "Foydalanuvchi mobil ilovaga kirganda birinchi ko‘radigan ekran; unda asosiy mahsulotlar, qidiruv va navigatsiya joylashadi."
+    },
+    {
+      "term": "Savat sahifasi prototipi",
+      "definition": "Tanlangan mahsulotlar, ularning sonini o‘zgartirish va umumiy summani ko‘rsatib, rasmiylashtirishga tayyorlaydigan ekran."
+    },
+    {
+      "term": "Buyurtma berish va to‘lov sahifasi",
+      "definition": "Yetkazib berish ma’lumotlari kiritilib, to‘lov jarayoni amalga oshiriladigan mobil ekran."
+    },
+    {
+      "term": "Buyurtmani tasdiqlash sahifasi",
+      "definition": "Buyurtma muvaffaqiyatli amalga oshirilganini bildiradigan va xarid jarayonini yakunlaydigan ekran."
+    }
+  ]
+}
