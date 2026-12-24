@@ -10,15 +10,15 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "easy",
-      "question": "4-bob umumiy ma’lumotiga ko‘ra, Wireframe qanday sxema hisoblanadi?",
+      "question": "UI/UX dizaynida Wireframe qanday sxema hisoblanadi?",
       "options": {
         "A": "Asosiy elementlar joylashuvini ko‘rsatuvchi sodda vizual sxema",
-        "B": "Faqat server ma’lumotlar bazasi jadvallarini bog‘lovchi chizma",
+        "B": "Faqat saytdagi yakuniy ranglar va bezaklarni jamlovchi palitra",
         "C": "To‘liq yakuniy dastur kodi yozilgan tayyor veb-sayt nusxasi",
         "D": "Kompaniyaning yillik sotuv va reklama strategiyasi taqdimoti"
       },
       "correct": "A",
-      "explanation": "4-bob umumiy ma’lumotida Wireframe interfeysning soddalashtirilgan vizual sxemasi bo‘lib, asosiy elementlar joylashuvini ko‘rsatishi va rang/shrift ikkinchi darajali ekani yozilgan.",
+      "explanation": "Wireframe interfeysning soddalashtirilgan vizual sxemasi bo‘lib, asosiy elementlar joylashuvini ko‘rsatadi; ranglar, shriftlar va grafik bezaklar ikkinchi darajali bo‘ladi.",
       "source": "IV bob, 4.1 (Umumiy ma’lumot)"
     },
     {
@@ -26,11 +26,11 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "easy",
-      "question": "4-bob umumiy ma’lumotida prototip Wireframe’dan nima bilan ajralib turishi ta’riflangan?",
+      "question": "Prototip oddiy Wireframe’dan qaysi jihati bilan ajralib turadi?",
       "options": {
         "A": "Prototip faqat qog‘ozga chizilgan matnsiz bloklar to‘plamidir",
         "B": "Foydalanuvchi bilan o‘zaro aloqani ko‘rsatuvchi rivojlangan shakl",
-        "C": "Ranglar va shriftlarni butunlay olib tashlangan dastlabki eskiz",
+        "C": "Ranglar va shriftlardan butunlay xoli bo‘lgan dastlabki eskiz",
         "D": "Mahsulot narxlari va kuryer xarajatlarini hisoblovchi jadvaldir"
       },
       "correct": "B",
@@ -42,7 +42,7 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "medium",
-      "question": "Prototiplash jarayonining matnda ta’kidlangan asosiy afzalliklaridan biri qaysi?",
+      "question": "Prototiplash jarayonining asosiy afzalliklaridan biri qaysi?",
       "options": {
         "A": "Saytning reklama byudjetini butunlay nolga tushirib qo‘yishdir",
         "B": "Dasturlash jarayonidan foydalanuvchi fikrini chiqarib tashlashdir",
@@ -50,7 +50,7 @@
         "D": "Barcha sahifalarni rangsiz va navigatsiyasiz qoldirib ketishdir"
       },
       "correct": "C",
-      "explanation": "4-bob umumiy ma’lumotida prototiplashning asosiy afzalliklaridan biri muammolarni erta bosqichda aniqlash ekani ko‘rsatilgan.",
+      "explanation": "Prototiplashning asosiy afzalliklaridan biri — foydalanuvchi bilan bog‘liq muammolarni erta bosqichda aniqlab, tuzatish imkoniyatini berishdir.",
       "source": "IV bob, 4.1 (Umumiy ma’lumot)"
     },
     {
@@ -58,11 +58,11 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "medium",
-      "question": "13.1-amaliy ish 1-bosqichida (past aniqlikdagi Wireframe) qaysi asosiy bloklar joylashuvi ko‘rsatilgan?",
+      "question": "Past aniqlikdagi (Lo-Fi) Wireframe chizishda qaysi asosiy bloklar joylashuvi ko‘rsatiladi?",
       "options": {
         "A": "To‘liq rangli bannerlar, reklama videolari va yakuniy logotiplar",
         "B": "Real mahsulot rasmlari, 3D animatsiyalar va tayyor shrift juftligi",
-        "C": "Server sozlamalari, ma’lumotlar bazasi sxemasi va API kalitlari",
+        "C": "Yakuniy ranglar palitrasi, hover holatlar va ikonka to‘plamlari",
         "D": "Header, mahsulotlar ro‘yxati, qidiruv, savat va footer bloklari"
       },
       "correct": "D",
@@ -74,7 +74,7 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "hard",
-      "question": "13.2-amaliy ishdagi yuqori aniqlikdagi (High-Fi) Wireframe qanday elementlarni o‘z ichiga oladi?",
+      "question": "Yuqori aniqlikdagi (High-Fi) Wireframe qanday elementlarni o‘z ichiga oladi?",
       "options": {
         "A": "Ranglar, shriftlar, ikonlar va real kontentga yaqin elementlar",
         "B": "Faqat qog‘ozga chizilgan rangsiz to‘rtburchak va o‘q chiziqlar",
@@ -111,7 +111,7 @@
         "A": "Lo-Fi real rasmli, Mid-Fi esa faqat qog‘ozdagi oddiy chiziqlardir",
         "B": "Lo-Fi to‘liq animatsiyali, Mid-Fi esa ranglarsiz bloklardan iborat",
         "C": "Lo-Fi umumiy bloklar, Mid-Fi tugma, input, karta va navigatsiyali",
-        "D": "Ikkala bosqichda ham faqat yakuniy brend ranglari va ikonlar bo‘ladi"
+        "D": "Ikkala turda ham faqat yakuniy brend ranglari va ikonlar bo‘ladi"
       },
       "correct": "C",
       "explanation": "Lo-Fi faqat umumiy bloklar joylashuvini ko‘rsatadi; Mid-Fi esa tugmalar, input maydonlar, mahsulot kartalari va navigatsiya elementlari bilan mantiqiy ishlashni tekshiradi.",
@@ -127,7 +127,7 @@
         "A": "Mid-Fi yakuniy rangli, High-Fi esa faqat qalamda chizilgan sxemadir",
         "B": "Mid-Fi qidiruvni o‘z ichiga olmaydi, High-Fi esa footer qo‘shmaydi",
         "C": "Ikkalasi ham real kontentdan xoli oddiy geometrik shakllar to‘plami",
-        "D": "Mid-Fi mantiqiy ishlashni, High-Fi esa yakuniy dizaynga yaqin ko‘rinishni"
+        "D": "Mid-Fi mantiqiy ishlashni, High-Fi yakuniy dizaynga yaqin ko‘rinishni"
       },
       "correct": "D",
       "explanation": "Mid-Fi interfeysning mantiqiy ishlashini tekshirish uchun tuzilma va elementlarni aniqlashtiradi, High-Fi esa rang, shrift, ikon va real kontent bilan yakuniy ko‘rinishga maksimal yaqinlashadi.",
@@ -146,7 +146,7 @@
         "D": "Yakuniy UI kit (style guide) jadvali"
       },
       "correct": "A",
-      "explanation": "Qog‘oz va qalam bilan rang/shrift detallarisiz faqat asosiy bloklar joylashuvini ko‘rsatish Lo-Fi (past aniqlikdagi) Wireframe bosqichidir.",
+      "explanation": "Qog‘oz va qalam bilan rang/shrift detallarisiz faqat asosiy bloklar joylashuvini ko‘rsatish Lo-Fi (past aniqlikdagi) Wireframe hisoblanadi.",
       "source": "IV bob, 4.1 (Kerakli vositalar, 13.1-amaliy ish)"
     },
     {
@@ -154,15 +154,15 @@
       "variant": 1,
       "type": "case",
       "difficulty": "hard",
-      "question": "Jamoa ranglarga o‘tmasdan tugmalar, inputlar, mahsulot kartalari va navigatsiya mantiqiy ishlashini tekshirmoqchi. Qaysi bosqich mos?",
+      "question": "Jamoa ranglarga o‘tmasdan tugmalar, inputlar, mahsulot kartalari va navigatsiya mantiqiy ishlashini tekshirmoqchi. Qaysi aniqlik darajasi mos?",
       "options": {
-        "A": "13.2-amaliy ish — to‘liq rangli High-Fi Wireframe yaratish",
-        "B": "13.1-amaliy ish, 2-bosqich — o‘rta aniqlikdagi (Mid-Fi) Wireframe",
-        "C": "Faqat qog‘ozda umumiy bloklarni hech qanday tugmasiz qoldirish",
-        "D": "Interfeys mantiqini sinamasdan to‘g‘ridan-to‘g‘ri kod yozishga o‘tish"
+        "A": "To‘liq rangli High-Fi Wireframe yaratish",
+        "B": "O‘rta aniqlikdagi (Mid-Fi) Wireframe yaratish",
+        "C": "Faqat qog‘ozda umumiy bloklarni tugmasiz chizish",
+        "D": "Interfeys mantiqini sinamasdan kod yozishga o‘tish"
       },
       "correct": "B",
-      "explanation": "Tugmalar, input maydonlar, mahsulot kartalari va navigatsiya elementlarini qo‘shib mantiqiy ishlashni tekshirish o‘rta aniqlikdagi (Mid-Fi) Wireframe bosqichidir.",
+      "explanation": "Tugmalar, input maydonlar, mahsulot kartalari va navigatsiya elementlarini qo‘shib mantiqiy ishlashni tekshirish o‘rta aniqlikdagi (Mid-Fi) Wireframe darajasidir.",
       "source": "IV bob, 4.1 (13.1-amaliy ish, 2-bosqich)"
     },
     {
@@ -174,11 +174,11 @@
       "options": {
         "A": "Dastlabki bosqichda; keyingi bosqichdagi xatoliklar oldini olishga",
         "B": "Yakuniy bosqichda; dasturchilar uchun reklama byudjetini yozishga",
-        "C": "Sayt yopilgach; arxivlangan fayllarni qog‘ozda saqlab qolishga",
+        "C": "Sayt ishga tushgach; arxivlangan fayllarni qog‘ozda saqlab qolishga",
         "D": "Faqat to‘lov ulangach; mijozlardan parol ma’lumotlarini yig‘ishga"
       },
       "correct": "A",
-      "explanation": "4-bob umumiy ma’lumotida Wireframe va prototiplar dastlabki bosqichlarda yaratilib, keyingi bosqichlardagi xatoliklarning oldini olishga yordam berishi yozilgan.",
+      "explanation": "Wireframe va prototiplar dizaynning dastlabki bosqichlarida yaratilib, keyingi bosqichlarda yuzaga kelishi mumkin bo‘lgan xatoliklarning oldini olishga yordam beradi.",
       "source": "IV bob, 4.1 (Umumiy ma’lumot)"
     },
     {
@@ -186,7 +186,7 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "easy",
-      "question": "4.1-mavzuda Mid-Fi, High-Fi prototiplar va interaktiv testlar uchun qaysi vositalar ko‘rsatilgan?",
+      "question": "Mid-Fi, High-Fi prototiplar va interaktiv testlar uchun qaysi vositalar eng keng qo‘llaniladi?",
       "options": {
         "A": "Notepad, Paint va oddiy kalkulyator dasturlari",
         "B": "Figma/Adobe XD/Sketch hamda Miro yoki InVision",
@@ -194,7 +194,7 @@
         "D": "Blender, AutoCAD va 3ds Max modellashtirgichlari"
       },
       "correct": "B",
-      "explanation": "Kerakli vositalarda Mid-Fi va High-Fi uchun Figma, Adobe XD yoki Sketch; interaktiv testlar uchun Miro yoki InVision ko‘rsatilgan.",
+      "explanation": "Mid-Fi va High-Fi prototiplar uchun Figma, Adobe XD yoki Sketch; interaktiv testlar uchun Miro yoki InVision vositalari ishlatiladi.",
       "source": "IV bob, 4.1 (Kerakli vositalar)"
     },
     {
@@ -202,15 +202,15 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "medium",
-      "question": "4.1-mavzu «Kerakli vositalar» ro‘yxatida ikonka, rang palitrasi va rasmlar uchun qaysi manbalar keltirilgan?",
+      "question": "High-Fi prototip tayyorlashda UI ikonalar, rang palitrasi va real rasmlar uchun qaysi manbalar keltirilgan?",
       "options": {
-        "A": "GitHub, StackOverflow va npm paketlar ombori manbalari",
-        "B": "Google Docs, Microsoft Word va PDF ko‘ruvchi dasturlar",
+        "A": "GitHub, StackOverflow va npm paketlar ombori",
+        "B": "Google Docs, Microsoft Word va PDF ko‘ruvchi",
         "C": "Material/Feather Icons, Adobe Color, Unsplash va Pexels",
-        "D": "MySQL, PostgreSQL va MongoDB ma’lumotlar bazasi tizimlari"
+        "D": "MySQL, PostgreSQL va MongoDB ma’lumotlar bazalari"
       },
       "correct": "C",
-      "explanation": "4.1-mavzuda UI ikonalar — Material Icons, Feather Icons; rang palitrasi — Adobe Color; rasm va matnlar — Unsplash, Pexels keltirilgan.",
+      "explanation": "High-Fi prototiplarda UI ikonalar uchun Material Icons / Feather Icons, rang palitrasi uchun Adobe Color, rasm va matnlar uchun Unsplash / Pexels qo‘llaniladi.",
       "source": "IV bob, 4.1 (Kerakli vositalar)"
     },
     {
@@ -218,15 +218,15 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "medium",
-      "question": "O‘rta aniqlikdagi (Mid-Fi) Wireframe’ning asosiy vazifasi matnda qanday ifodalangan?",
+      "question": "O‘rta aniqlikdagi (Mid-Fi) Wireframe’ning asosiy vazifasi nimadan iborat?",
       "options": {
         "A": "Interfeysning mantiqiy ishlashini tekshirish uchun muhimdir",
         "B": "Real mahsulot rasmlarini yuqori sifatda qayta ishlashdir",
         "C": "Saytning yakuniy reklama bannerlarini to‘liq bezashdir",
-        "D": "Faqat server kodining tezligini o‘lchab natija olishdir"
+        "D": "Faqat ranglar uyg‘unligi va brend shriftini tanlashdir"
       },
       "correct": "A",
-      "explanation": "13.1-amaliy ish 2-bosqichida Mid-Fi Wireframe «interfeysning mantiqiy ishlashini tekshirish uchun muhim hisoblanadi» deyilgan.",
+      "explanation": "Mid-Fi Wireframe tugma, input, karta va navigatsiya elementlarini qo‘shib interfeysning mantiqiy ishlashini tekshirish uchun xizmat qiladi.",
       "source": "IV bob, 4.1 (13.1-amaliy ish, 2-bosqich)"
     },
     {
@@ -234,15 +234,15 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "hard",
-      "question": "13.2-amaliy ishdagi yuqori aniqlikdagi (High-Fi) Wireframe qaysi keyingi jarayonlar uchun asos bo‘ladi?",
+      "question": "Yuqori aniqlikdagi (High-Fi) Wireframe qaysi keyingi jarayonlar uchun asos bo‘lib xizmat qiladi?",
       "options": {
-        "A": "Boshlang‘ich foydalanuvchi intervyusini o‘tkazish uchun asos",
-        "B": "Loyihaning biznes maqsadlarini bekor qilish uchun asos",
-        "C": "Qog‘oz va qalamda ilk bloklarni chizish uchun asos",
-        "D": "Keyingi dizayn va prototiplash jarayonlari uchun asos"
+        "A": "Boshlang‘ich foydalanuvchi intervyusini o‘tkazish uchun",
+        "B": "Loyihaning biznes maqsadlarini bekor qilish uchun",
+        "C": "Qog‘oz va qalamda ilk bloklarni chizish uchun",
+        "D": "Keyingi dizayn va prototiplash jarayonlari uchun"
       },
       "correct": "D",
-      "explanation": "13.2-amaliy ishda yuqori aniqlikdagi Wireframe «keyingi dizayn va prototiplash jarayonlari uchun asos bo‘lib xizmat qiladi» deyilgan.",
+      "explanation": "High-Fi Wireframe sahifaning foydalanuvchiga qanday ko‘rinishini aniq tasvirlab, keyingi dizayn va prototiplash jarayonlari uchun asos bo‘ladi.",
       "source": "IV bob, 4.1 (13.2-amaliy ish)"
     },
     {
@@ -269,12 +269,12 @@
       "question": "Qog‘oz va qalam bilan Figma/Adobe XD/Sketch vositalari prototipning qaysi darajalarida qo‘llanadi?",
       "options": {
         "A": "Qog‘oz va qalam High-Fi da, Figma/XD esa faqat intervyuda ishlatiladi",
-        "B": "Qog‘oz va qalam Mid-Fi da, Figma/XD esa faqat server kodida ishlatiladi",
+        "B": "Qog‘oz va qalam Mid-Fi da, Figma/XD esa faqat kodlashda ishlatiladi",
         "C": "Qog‘oz/qalam Lo-Fi da, Figma/XD/Sketch Mid-Fi va High-Fi da",
         "D": "Barcha darajalarda doim faqat bitta qog‘oz va qalamdan foydalaniladi"
       },
       "correct": "C",
-      "explanation": "4.1-mavzu «Kerakli vositalar» ro‘yxatida qog‘oz va qalam Lo-Fi uchun, Figma, Adobe XD yoki Sketch esa Mid-Fi va High-Fi prototiplar uchun ko‘rsatilgan.",
+      "explanation": "Qog‘oz va qalam Lo-Fi prototip uchun, Figma, Adobe XD yoki Sketch esa Mid-Fi va High-Fi prototiplar uchun ishlatiladi.",
       "source": "IV bob, 4.1 (Kerakli vositalar)"
     },
     {
@@ -282,15 +282,15 @@
       "variant": 2,
       "type": "comparison",
       "difficulty": "hard",
-      "question": "4.1-mavzudagi 13.1-amaliy ish bilan 13.2-amaliy ish qamrovi nimasi bilan farqlanadi?",
+      "question": "Wireframe’larning aniqlik bo‘yicha rivojlanish tartibi qaysi javobda to‘g‘ri ko‘rsatilgan?",
       "options": {
-        "A": "13.1 UX flow chizadi, 13.2 esa empatiya xaritasi tayyorlaydi",
-        "B": "13.1 High-Fi yaratadi, 13.2 esa qog‘ozda Lo-Fi eskiz chizadi",
-        "C": "Ikkala amaliy ish ham bir xil mobil ilova to‘lov oynasini yozadi",
-        "D": "13.1 Lo-Fi va Mid-Fi, 13.2 esa High-Fi Wireframe’ga bag‘ishlangan"
+        "A": "High-Fi (yakuniy ko‘rinish) → Mid-Fi → Lo-Fi (qog‘oz eskiz)",
+        "B": "Mid-Fi (tugmalar/kartalar) → High-Fi → Lo-Fi (rangli rasm)",
+        "C": "Barcha loyihalarda faqat bitta bosqichli High-Fi yaratiladi",
+        "D": "Lo-Fi (sodda bloklar) → Mid-Fi (mantiq) → High-Fi (real dizayn)"
       },
       "correct": "D",
-      "explanation": "13.1-amaliy ishda past (Lo-Fi) va o‘rta (Mid-Fi) aniqlikdagi Wireframe chiziladi; 13.2-amaliy ishda esa yuqori (High-Fi) aniqlikdagi Wireframe yaratiladi.",
+      "explanation": "Wireframe’lar odatda past aniqlikdagi (Lo-Fi) shakldan boshlanib, o‘rta (Mid-Fi) va nihoyat yuqori aniqlikdagi (High-Fi) real ko‘rinishga o‘tadi.",
       "source": "IV bob, 4.1 (13.1–13.2-amaliy ishlar)"
     },
     {
@@ -298,15 +298,15 @@
       "variant": 2,
       "type": "case",
       "difficulty": "medium",
-      "question": "Dizayner tugmalarni bosish, sahifalararo o‘tish va animatsiyalarni sinovdan o‘tkazmoqchi. 4-bobga ko‘ra u nima tayyorlashi kerak?",
+      "question": "Dizayner tugmalarni bosish, sahifalararo o‘tish va animatsiyalarni sinovdan o‘tkazmoqchi. Buning uchun u nima tayyorlashi kerak?",
       "options": {
         "A": "Faqat statik va rangsiz qog‘oz bloklar chizmasini",
         "B": "Mijozlarning yoshini ko‘rsatuvchi segmentlash jadvalini",
         "C": "Foydalanuvchi bilan o‘zaro aloqani ko‘rsatuvchi prototipni",
-        "D": "Kompaniya ranglarining hex kodlari ro‘yxatini"
+        "D": "Faqat ranglar palitrasi ro‘yxati yozilgan hujjatni"
       },
       "correct": "C",
-      "explanation": "Matnda tugmalarni bosish, sahifalar o‘rtasida o‘tish, animatsiyalar va umumiy foydalanish jarayoni aynan prototip yordamida sinab ko‘rilishi ko‘rsatilgan.",
+      "explanation": "Tugmalarni bosish, sahifalar o‘rtasida o‘tish, animatsiyalar va umumiy foydalanish jarayoni aynan prototip yordamida sinab ko‘riladi.",
       "source": "IV bob, 4.1 (Umumiy ma’lumot)"
     },
     {
@@ -322,8 +322,136 @@
         "D": "Past aniqlikdagi (Lo-Fi) Wireframe sxemasini yaratish"
       },
       "correct": "D",
-      "explanation": "4-bobga ko‘ra, Wireframe’da ranglar va grafik bezaklar ikkinchi darajali bo‘lib, asosiy e’tibor funksionallik va tuzilishga qaratiladi; ish Lo-Fi shaklidan boshlanadi.",
+      "explanation": "Wireframe’da ranglar va grafik bezaklar ikkinchi darajali bo‘lib, asosiy e’tibor funksionallik va tuzilishga qaratiladi; ish Lo-Fi shaklidan boshlanadi.",
       "source": "IV bob, 4.1 (Umumiy ma’lumot, 13.1-amaliy ish)"
+    },
+    {
+      "id": "b4-t4.1-v3-01",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "Wireframe’da ichiga diagonal xoch («X») chizilgan to‘rtburchak nimani anglatadi?",
+      "options": {
+        "A": "Kelajakda rasm joylashtiriladigan shartli o‘rinni (Image placeholder)",
+        "B": "Foydalanuvchi tomonidan o‘chirib tashlanishi kerak bo‘lgan blokni",
+        "C": "Sahifada xatolik yuz berganini bildiruvchi ogohlantirish oynasini",
+        "D": "Parol yoki maxfiy ma’lumot yashiriladigan himoyalangan maydonni"
+      },
+      "correct": "A",
+      "explanation": "Wireframe’da rasmlar o‘rniga ichiga diagonal xoch («X») chizilgan to‘rtburchaklar — Image placeholder qo‘yiladi.",
+      "source": "AXV 9-sinf, 5-dars"
+    },
+    {
+      "id": "b4-t4.1-v3-02",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "Balsamiq dasturidagi «Quick Add» funksiyasi dizaynerga qanday qulaylik yaratadi?",
+      "options": {
+        "A": "Tayyor rang palitrasini avtomatik ravishda butun loyihaga qo‘llaydi",
+        "B": "Element nomini klaviaturada yozib, uni ish maydoniga tezkor qo‘yadi",
+        "C": "Chizilgan wireframe sahifalarini tayyor HTML kodiga aylantirib beradi",
+        "D": "Boshqa foydalanuvchilarning sharhlarini tartib bilan saralab ko‘rsatadi"
+      },
+      "correct": "B",
+      "explanation": "Quick Add funksiyasi orqali klaviaturadan element nomini (masalan, Button, Input, Image) yozib, uni bir soniyada ekranga joylash mumkin.",
+      "source": "AXV 9-sinf, 5-dars"
+    },
+    {
+      "id": "b4-t4.1-v3-03",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "Wireframe chizishda matnlar bilan ishlash qoidasiga ko‘ra qaysi yozuvlar albatta aniq ko‘rsatilishi shart?",
+      "options": {
+        "A": "Faqat mualliflik huquqi haqidagi sahifa osti yuridik matnlari",
+        "B": "Saytning barcha uzun maqolalari va batafsil mahsulot tavsiflari",
+        "C": "Muhim sarlavhalar hamda asosiy tugma yozuvlari («Sotib olish» kabi)",
+        "D": "Dasturchilar foydalanadigan server va ma’lumotlar bazasi kodlari"
+      },
+      "correct": "C",
+      "explanation": "Oddiy matn o‘rniga Lorem Ipsum yoki chiziqlar qo‘yilsa-da, muhim sarlavha va tugma yozuvlari aniq bo‘lishi shart, chunki foydalanuvchi ularning vazifasini tushunishi kerak.",
+      "source": "AXV 9-sinf, 5-dars"
+    },
+    {
+      "id": "b4-t4.1-v3-04",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "Rangsiz wireframe’da kulrang tuslar ierarxiyasidan (Grayscale) foydalanganda to‘q kulrang odatda qaysi elementlarga beriladi?",
+      "options": {
+        "A": "Sahifaning umumiy orqa foni va yordamchi ajratuvchi qutilarga",
+        "B": "Katta bo‘sh joylarni to‘ldiruvchi vaqtinchalik tasvir ramkalariga",
+        "C": "Sana, muallif nomi va ikkilamchi yordamchi izoh matnlariga",
+        "D": "Asosiy sarlavhalar va eng muhim harakat tugmalariga (CTA)"
+      },
+      "correct": "D",
+      "explanation": "Grayscale ierarxiyasida to‘q kulrang asosiy sarlavhalar va eng muhim harakat tugmalariga (CTA) beriladi, chunki inson ko‘zi eng avval to‘q elementga qaraydi.",
+      "source": "AXV 9-sinf, 6-dars"
+    },
+    {
+      "id": "b4-t4.1-v3-05",
+      "variant": 3,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "Balsamiq va Axure RP dasturlarining asosiy vazifasi qaysi javobda to‘g‘ri solishtirilgan?",
+      "options": {
+        "A": "Balsamiq tezkor eskiz uchun, Axure RP murakkab mantiqli maketlar uchun",
+        "B": "Balsamiq yakuniy kod uchun, Axure RP faqat rasmlarni tahrirlash uchun",
+        "C": "Balsamiq murakkab shartlar uchun, Axure RP qo‘lda chizish uslubi uchun",
+        "D": "Balsamiq faqat mobil ilovalar, Axure RP faqat chop etiluvchi jurnal uchun"
+      },
+      "correct": "A",
+      "explanation": "Balsamiq dastlabki tezkor qalamaki eskizlar uchun, Axure RP esa aniq geometriyali, shartli mantiqli va batafsil texnik maketlar uchun mo‘ljallangan.",
+      "source": "AXV 9-sinf, 5-dars, 6-dars"
+    },
+    {
+      "id": "b4-t4.1-v3-06",
+      "variant": 3,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "Balsamiq ishchi muhitidagi Canvas va Property Inspector qismlari nimasi bilan farqlanadi?",
+      "options": {
+        "A": "Canvas ruxsatlarni beradi, Property Inspector sahifalarni nomlaydi",
+        "B": "Canvas elementlar teriladigan maydon, Inspector xossalarni sozlaydi",
+        "C": "Canvas ranglarni tanlaydi, Property Inspector eksport faylini ochadi",
+        "D": "Canvas tayyor bloklarni saqlaydi, Inspector klaviatura tilini o‘zgartiradi"
+      },
+      "correct": "B",
+      "explanation": "Canvas — markazdagi elementlar joylashtiriladigan asosiy ish maydoni, Property Inspector esa tanlangan elementning o‘lchami, shrifti va holatini sozlovchi o‘ng paneldir.",
+      "source": "AXV 9-sinf, 5-dars"
+    },
+    {
+      "id": "b4-t4.1-v3-07",
+      "variant": 3,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Jamoa «savatda 3 tadan ko‘p tovar bo‘lsa, 10% chegirma ko‘rinsin» kabi shartli mantiqni kod yozmasdan sinamoqchi. Qaysi vosita eng mos?",
+      "options": {
+        "A": "Balsamiq’dagi qalamaki eskiz uslubidagi oddiy bloklar kutubxonasi",
+        "B": "Qog‘ozga chizilgan rangsiz sahifa karkasi va oddiy qalam eskizi",
+        "C": "Shartli mantiq va o‘zgaruvchilarni qo‘llaydigan Axure RP dasturi",
+        "D": "Faqat ikonka va shriftlarni saqlaydigan oddiy SVG tasvir fayli"
+      },
+      "correct": "C",
+      "explanation": "Axure RP dasturida kod yozmasdan shartli mantiq va o‘zgaruvchilar orqali murakkab savat hamda tizim xatti-harakatlarini sinash mumkin.",
+      "source": "AXV 9-sinf, 6-dars"
+    },
+    {
+      "id": "b4-t4.1-v3-08",
+      "variant": 3,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Bir nechta sahifali e-kutubxona wireframe’i ustida jamoa chalkashmasdan ishlashi uchun Axure RP’da qaysi amalni bajarish eng to‘g‘ri?",
+      "options": {
+        "A": "Barcha sahifalarni nomlamasdan bitta umumiy ish maydonida saqlash",
+        "B": "Har bir sahifa nomini tasodifiy raqamlar bilan ketma-ket belgilash",
+        "C": "Muhim sarlavhalar o‘rniga barcha bloklarni faqat rang bilan ajratish",
+        "D": "Pages panelida sahifalarni ierarxik tartiblab, aniq inglizcha nomlash"
+      },
+      "correct": "D",
+      "explanation": "Axure RP dagi Pages paneli sahifalarni ierarxik daraxt ko‘rinishida boshqaradi; Home_books, Search_results, Profile kabi aniq nomlash jamoa o‘rtasidagi chalkashlikning oldini oladi.",
+      "source": "AXV 9-sinf, 6-dars"
     }
   ]
 }

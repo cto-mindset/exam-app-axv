@@ -10,7 +10,7 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "easy",
-      "question": "Raqamli UX flow diagrammalarini yaratish uchun 4.2-mavzuda qaysi dasturlar ko‘rsatilgan?",
+      "question": "Raqamli UX flow diagrammalarini yaratish uchun qaysi dasturlar ko‘proq qo‘llaniladi?",
       "options": {
         "A": "Figma, Adobe XD, Miro yoki Whimsical",
         "B": "Photoshop, Premiere Pro va After Effects",
@@ -18,7 +18,7 @@
         "D": "VS Code, Git, Node.js va Docker"
       },
       "correct": "A",
-      "explanation": "4.2-mavzuning «Kerakli vositalar» ro‘yxatida raqamli diagrammalar uchun Figma, Adobe XD, Miro yoki Whimsical keltirilgan.",
+      "explanation": "Raqamli UX flow diagrammalarini yaratishda Figma, Adobe XD, Miro yoki Whimsical vositalaridan foydalaniladi.",
       "source": "IV bob, 4.2 (Kerakli vositalar)"
     },
     {
@@ -26,7 +26,7 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "easy",
-      "question": "4.2-mavzuda Sticky notes va markerlar nima uchun tavsiya etilgan?",
+      "question": "UX flow diagrammasini qog‘ozda tayyorlashda sticky notes va markerlar nima uchun ishlatiladi?",
       "options": {
         "A": "Saytning yakuniy shrift o‘lchamlarini kodda yozish uchun",
         "B": "Bosqichlarni ajratish va rangli belgilash uchun",
@@ -34,7 +34,7 @@
         "D": "To‘lov tizimidagi xatoliklarni avtomatik tuzatish uchun"
       },
       "correct": "B",
-      "explanation": "Kerakli vositalarda «Sticky notes va markerlar (bosqichlarni ajratish va rangli belgilash)» deb yozilgan.",
+      "explanation": "Sticky notes va markerlar foydalanuvchi oqimidagi bosqichlarni bir-biridan ajratish va rangli belgilash uchun ishlatiladi.",
       "source": "IV bob, 4.2 (Kerakli vositalar)"
     },
     {
@@ -50,7 +50,7 @@
         "D": "Saytdagi ranglar palitrasida nechta qizil tugma borligi"
       },
       "correct": "C",
-      "explanation": "UX flow ketma-ketligida «Buyurtmani davom ettirish tugmasini bosadi» dan so‘ng foydalanuvchi holati (ro‘yxatdan o‘tgan/o‘tmaganligi) tekshiriladi.",
+      "explanation": "«Buyurtmani davom ettirish» bosilgach tizim foydalanuvchining holatini (ro‘yxatdan o‘tgan yoki o‘tmaganligini) tekshiradi.",
       "source": "IV bob, 4.2 (Amaliy qismi)"
     },
     {
@@ -58,7 +58,7 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "medium",
-      "question": "UX flow diagrammasida to‘lov jarayonidan keyingi ikki shoxlanish qanday ko‘rsatilgan?",
+      "question": "UX flow diagrammasida to‘lov jarayonidan keyingi ikki shoxlanish qanday ko‘rsatiladi?",
       "options": {
         "A": "Tez to‘lov → chegirma; sekin to‘lov → reklama oynasi chiqadi",
         "B": "Karta → login sahifasi; naqd → mahsulotlar ro‘yxatiga qaytish",
@@ -66,7 +66,7 @@
         "D": "Muvaffaqiyatli → davom etadi; xatolik → xato xabari chiqadi"
       },
       "correct": "D",
-      "explanation": "Matnda: «Agar to‘lov muvaffaqiyatli bo‘lsa → davom etadi. Agar to‘lovda xatolik bo‘lsa → xato xabari chiqadi.»",
+      "explanation": "To‘lov muvaffaqiyatli bo‘lsa oqim davom etadi va buyurtma yakunlanadi; agar to‘lovda xatolik bo‘lsa foydalanuvchiga xato xabari chiqariladi.",
       "source": "IV bob, 4.2 (Amaliy qismi)"
     },
     {
@@ -82,7 +82,7 @@
         "D": "Ikkala holatda ham hech qanday tekshiruvsiz to‘lov yakunlanadi"
       },
       "correct": "A",
-      "explanation": "Flow sharti: ro‘yxatdan o‘tgan bo‘lsa → keyingi bosqichga o‘tadi; ro‘yxatdan o‘tmagan bo‘lsa → login / ro‘yxatdan o‘tish sahifasiga yo‘naltiriladi.",
+      "explanation": "Agar foydalanuvchi ro‘yxatdan o‘tgan bo‘lsa → keyingi bosqichga o‘tadi; ro‘yxatdan o‘tmagan bo‘lsa → login / ro‘yxatdan o‘tish sahifasiga yo‘naltiriladi.",
       "source": "IV bob, 4.2 (Amaliy qismi)"
     },
     {
@@ -90,15 +90,15 @@
       "variant": 1,
       "type": "comparison",
       "difficulty": "hard",
-      "question": "4.2-mavzudagi boshlang‘ich qog‘oz vositalari bilan raqamli UX flow vositalari nimasi bilan farqlanadi?",
+      "question": "Boshlang‘ich qog‘oz vositalari bilan raqamli UX flow vositalari nimasi bilan farqlanadi?",
       "options": {
-        "A": "Qog‘oz-qalam yakuniy prototipga, Figma esa faqat rang tanlashga xizmat qiladi",
+        "A": "Qog‘oz-qalam yakuniy prototipga, Figma faqat rang tanlashga xizmat qiladi",
         "B": "Qog‘oz-qalam boshlang‘ich diagrammaga, Figma/Miro raqamli diagrammaga",
-        "C": "Qog‘oz-qalam serverni sozlaydi, Whimsical esa intervyu natijasini sanaydi",
+        "C": "Qog‘oz-qalam sahifa rangini, Whimsical intervyu natijasini sanaydi",
         "D": "Ikkala vosita guruhi ham faqat 3D mahsulot modellarini yaratish uchundir"
       },
       "correct": "B",
-      "explanation": "Kerakli vositalarda qog‘oz va qalam boshlang‘ich diagrammalar uchun, Figma, Adobe XD, Miro yoki Whimsical esa raqamli diagrammalar yaratish uchun ajratilgan.",
+      "explanation": "Qog‘oz va qalam boshlang‘ich diagrammalar uchun, Figma, Adobe XD, Miro yoki Whimsical esa raqamli diagrammalar yaratish uchun qo‘llaniladi.",
       "source": "IV bob, 4.2 (Kerakli vositalar)"
     },
     {
@@ -106,7 +106,7 @@
       "variant": 1,
       "type": "case",
       "difficulty": "easy",
-      "question": "Ro‘yxatdan o‘tmagan xaridor savatchani ko‘rib «Buyurtmani davom ettirish» tugmasini bosdi. Flow bo‘yicha u qayerga yuboriladi?",
+      "question": "Ro‘yxatdan o‘tmagan xaridor savatchani ko‘rib «Buyurtmani davom ettirish» tugmasini bosdi. UX flow bo‘yicha u qayerga yuboriladi?",
       "options": {
         "A": "Buyurtmani muvaffaqiyatli yakunlash oynasiga",
         "B": "To‘lovda xatolik chiqqan ogohlantirish ekraniga",
@@ -114,7 +114,7 @@
         "D": "Mahsulotlar katalogi bosh sahifasiga qaytib"
       },
       "correct": "C",
-      "explanation": "UX flow’ga ko‘ra, agar foydalanuvchi ro‘yxatdan o‘tmagan bo‘lsa, u login / ro‘yxatdan o‘tish sahifasiga yo‘naltiriladi.",
+      "explanation": "Agar foydalanuvchi ro‘yxatdan o‘tmagan bo‘lsa, UX flow bo‘yicha u login / ro‘yxatdan o‘tish sahifasiga yo‘naltiriladi.",
       "source": "IV bob, 4.2 (Amaliy qismi)"
     },
     {
@@ -130,7 +130,7 @@
         "D": "Foydalanuvchiga xato xabari chiqarish (to‘lov xatosi shoxi)"
       },
       "correct": "D",
-      "explanation": "To‘lov shartiga ko‘ra, «Agar to‘lovda xatolik bo‘lsa → xato xabari chiqadi».",
+      "explanation": "To‘lov shartiga ko‘ra, to‘lovda xatolik yuz berganda foydalanuvchiga xato xabari chiqariladi.",
       "source": "IV bob, 4.2 (Amaliy qismi)"
     },
     {
@@ -146,7 +146,7 @@
         "D": "Tafsilotlar → kirish → to‘lov → qidirish → buyurtma holati"
       },
       "correct": "A",
-      "explanation": "4.2-mavzuda savatchaga qo‘shishdan oldingi tartib: saytga kiradi → ko‘radi/qidiradi → ro‘yxatga o‘tadi → tanlaydi → tafsilotlarni ko‘radi.",
+      "explanation": "Savatchaga qo‘shishdan oldingi tartib: saytga kiradi → mahsulotlarni ko‘radi/qidiradi → ro‘yxatga o‘tadi → tanlaydi → tafsilotlarni ko‘radi.",
       "source": "IV bob, 4.2 (Amaliy qismi)"
     },
     {
@@ -154,7 +154,7 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "easy",
-      "question": "UX flow’ning eng oxirgi ikkita qadami qanday yakunlanadi?",
+      "question": "Online shop UX flow’ning eng oxirgi ikkita qadami qanday yakunlanadi?",
       "options": {
         "A": "Mahsulot tafsiloti ko‘riladi va savatchaga qo‘shiladi",
         "B": "Buyurtma yakunlanadi va holati haqida ma’lumot beriladi",
@@ -162,7 +162,7 @@
         "D": "Mahsulot qidiriladi va reklama havolasi bosiladi"
       },
       "correct": "B",
-      "explanation": "4.2-mavzu oxirgi ikki bandi: «Buyurtma muvaffaqiyatli yakunlanadi» va «Buyurtma holati haqida ma’lumot beriladi».",
+      "explanation": "To‘lov muvaffaqiyatli o‘tgach buyurtma yakunlanadi va foydalanuvchiga buyurtma holati haqida ma’lumot beriladi.",
       "source": "IV bob, 4.2 (Amaliy qismi)"
     },
     {
@@ -186,7 +186,7 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "medium",
-      "question": "UX flow diagrammasiga oid beshta amaliy topshiriq ichiga qaysi band KIRMAYDI?",
+      "question": "UX flow diagrammasini loyihalash va taqdim etish bosqichiga qaysi amal KIRMAYDI?",
       "options": {
         "A": "Harakatlar ketma-ketligini qog‘ozga chizib chiqish",
         "B": "Har bir bosqichni rang bilan belgilab hissiyotni yozish",
@@ -194,7 +194,7 @@
         "D": "CSS animatsiya va Media Queries yordamida kod yozish"
       },
       "correct": "D",
-      "explanation": "4.2 amaliy topshiriqlari: qog‘ozga chizish, rang/his-tuyg‘u belgilash, Figma/FigJam raqamlashtirish, qiyinchiliklarni aniqlash va sinfda taqdim etish.",
+      "explanation": "UX flow jarayoni qog‘ozda chizish, rang/his-tuyg‘u belgilash, Figma/FigJam raqamlashtirish, qiyinchiliklarni aniqlash va taqdim etishni o‘z ichiga oladi; CSS kodlash kirmaydi.",
       "source": "IV bob, 4.2 (Amaliy topshiriqlar)"
     },
     {
@@ -204,9 +204,9 @@
       "difficulty": "medium",
       "question": "UX flow’dagi «avtorizatsiya sharti» bilan «to‘lov sharti» qaror nuqtalari qanday farqlanadi?",
       "options": {
-        "A": "Avtorizatsiya ro‘yxatdan o‘tganlikni, to‘lov esa muvaffaqiyatni tekshiradi",
-        "B": "Avtorizatsiya ranglarni, to‘lov esa mahsulot kartasidagi shriftni tekshiradi",
-        "C": "Avtorizatsiya yakunda, to‘lov esa saytga kirishdan oldin tekshirib olinadi",
+        "A": "Avtorizatsiya ro‘yxatdan o‘tganlikni, to‘lov muvaffaqiyatni tekshiradi",
+        "B": "Avtorizatsiya ranglarni, to‘lov mahsulot kartasidagi shriftni tekshiradi",
+        "C": "Avtorizatsiya yakunda, to‘lov saytga kirishdan oldin tekshirib olinadi",
         "D": "Ikkala qaror nuqtasi ham faqat foydalanuvchini login oynasiga yuboradi"
       },
       "correct": "A",
@@ -220,7 +220,7 @@
       "difficulty": "hard",
       "question": "Online shop flow’da «Savatchani ko‘rish» bosqichi «Buyurtmani tasdiqlash» bosqichidan nimasi bilan farqlanadi?",
       "options": {
-        "A": "Savatcha ko‘rish to‘lovdan keyin, tasdiqlash esa kirishdan oldin bo‘ladi",
+        "A": "Savatcha ko‘rish to‘lovdan keyin, tasdiqlash kirishdan oldin bo‘ladi",
         "B": "Savatcha ko‘rish tekshiruvdan oldin, tasdiqlash to‘lovdan oldin keladi",
         "C": "Savatcha ko‘rishda login qilinadi, tasdiqlashda mahsulotlar qidiriladi",
         "D": "Ikkala bosqich ham faqat xato xabarini ko‘rsatishga xizmat qiladi"
@@ -234,15 +234,15 @@
       "variant": 2,
       "type": "case",
       "difficulty": "easy",
-      "question": "UX flow’da turli foydalanuvchi holatlarini (masalan, xatolik yoki muvaffaqiyat) vizual farqlash uchun qaysi vosita ko‘rsatilgan?",
+      "question": "UX flow’da turli foydalanuvchi holatlarini (masalan, xatolik yoki muvaffaqiyat) vizual farqlash uchun qaysi vosita eng qulay?",
       "options": {
         "A": "Matn shrifti o‘lchamini pasaytiruvchi jadval",
-        "B": "Server yuklamasini kuzatuvchi dastur",
+        "B": "Mahsulot rasmlarini saqlaydigan papkalar",
         "C": "Rang palitrasi (turli holatlarni farqlash)",
         "D": "Mahsulot narxini hisoblovchi formula"
       },
       "correct": "C",
-      "explanation": "Kerakli vositalarda «Rang palitrasi (turli foydalanuvchi holatlarini farqlash uchun)» deb aniq ko‘rsatilgan.",
+      "explanation": "Rang palitrasi UX flow diagrammasidagi turli foydalanuvchi holatlarini tez va aniq vizual farqlashga yordam beradi.",
       "source": "IV bob, 4.2 (Kerakli vositalar)"
     },
     {
@@ -250,7 +250,7 @@
       "variant": 2,
       "type": "case",
       "difficulty": "hard",
-      "question": "Talaba Figma Jam’da raqamli UX flow chizdi (3-topshiriq). Sinfda taqdim etishdan (5-topshiriq) oldin 4-topshiriqda u nima qilishi kerak?",
+      "question": "Dizayner FigJam’da raqamli UX flow diagrammasini chizib bo‘ldi. Uni jamoada taqdim etishdan oldin qaysi muhim tahlil amalini bajarish kerak?",
       "options": {
         "A": "Tayyor diagrammani o‘chirib, boshidan qog‘ozga qayta chizib chiqish",
         "B": "Faqat sayt ranglarini o‘zgartirib, hissiyotlarni o‘chirib tashlash",
@@ -258,8 +258,136 @@
         "D": "Diagrammadagi qiyinchiliklar va yaxshilash imkoniyatlarini aniqlash"
       },
       "correct": "D",
-      "explanation": "4.2-mavzu amaliy topshiriqlarining 4-bandida «Diagrammadagi qiyinchiliklar va yaxshilash imkoniyatlarini aniqlang» deyilgan.",
+      "explanation": "Raqamli UX flow tayyor bo‘lgach, uni taqdim etishdan oldin diagrammadagi qiyinchiliklar va yaxshilash imkoniyatlarini aniqlash lozim.",
       "source": "IV bob, 4.2 (Amaliy topshiriqlar, 4-band)"
+    },
+    {
+      "id": "b4-t4.2-v3-01",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "User Flow blok-sxemasida to‘rtburchak va romb shakllari qaysi ma’nolarni anglatadi?",
+      "options": {
+        "A": "To‘rtburchak — xatolik xabari, romb — foydalanuvchi profili sahifasi",
+        "B": "To‘rtburchak — ekran yoki qadam, romb — qaror sharti (Ha / Yo‘q)",
+        "C": "To‘rtburchak — ma’lumotlar bazasi, romb — ranglar palitrasi namunasi",
+        "D": "To‘rtburchak — tashqi reklama, romb — dasturning yakuniy fayl hajmi"
+      },
+      "correct": "B",
+      "explanation": "User Flow’da to‘rtburchaklar ekranlarni, romblar qaror qabul qilish shartlarini (Ha / Yo‘q), o‘qlar esa harakat yo‘nalishini bildiradi.",
+      "source": "AXV 9-sinf, 4-dars"
+    },
+    {
+      "id": "b4-t4.2-v3-02",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "User Flow diagrammasini tuzishdagi asosiy «oltin qoida»lardan biri nimani talab qiladi?",
+      "options": {
+        "A": "Har bir ekranga kamida beshta rangli reklama banneri qo‘shib chiqishni",
+        "B": "Barcha qaror nuqtalarini bitta katta kvadrat ichiga yozib joylashtirishni",
+        "C": "Boshi berk ko‘cha qoldirmaslik va har bir qadamdan chiqish yo‘lini belgilashni",
+        "D": "Faqat bitta ekran chizib, qolgan o‘tishlarni og‘zaki tushuntirish bilan cheklanishni"
+      },
+      "correct": "C",
+      "explanation": "Yaxshi User Flow diagrammasida foydalanuvchi «qamalib» qoladigan boshi berk ekranlar (dead end) bo‘lmaydi; har bir qadamda aniq chiqish yoki qaytish yo‘li bo‘ladi.",
+      "source": "AXV 9-sinf, 4-dars"
+    },
+    {
+      "id": "b4-t4.2-v3-03",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "Axure RP’dagi interaktiv bog‘lanish (Interactions) mexanizmi qaysi uchta qismdan tashkil topadi?",
+      "options": {
+        "A": "Font (shrift) → Color (rang) → Grid (to‘r tizimi)",
+        "B": "Canvas (maydon) → Export (saqlash) → Share (ulashish)",
+        "C": "Header (sarlavha) → Card (karta) → Footer (pastki qism)",
+        "D": "Trigger (hodisa) → Action (harakat) → Target (nishon)"
+      },
+      "correct": "D",
+      "explanation": "Interactions tuzilishi Trigger (hodisa — masalan, OnClick), Action (harakat — masalan, Open Link) va Target (ta’sir qiluvchi nishon) zanjiridan iborat.",
+      "source": "AXV 9-sinf, 7-dars"
+    },
+    {
+      "id": "b4-t4.2-v3-04",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "Axure RP’da Dynamic Panel (dinamik panel) qaysi muammoni hal qilishda eng qulay vosita hisoblanadi?",
+      "options": {
+        "A": "Bitta ekranda yangi sahifa ochmasdan bir nechta holatni almashtirish",
+        "B": "Rastr fotosuratlarni vektorli SVG shakllarga avtomatik o‘tkazish",
+        "C": "Butun veb-sayt uchun rang va shrift tokenlarini PDF qilib saqlash",
+        "D": "Foydalanuvchining hissiy sayohatini bosqichma-bosqich jadvalda yozish"
+      },
+      "correct": "A",
+      "explanation": "Dynamic Panel bir joyning o‘zida bir nechta holatni (States) saqlaydi va sahifani ko‘paytirmasdan tab, modal oyna hamda slayderlarni boshqarishga yordam beradi.",
+      "source": "AXV 9-sinf, 7-dars"
+    },
+    {
+      "id": "b4-t4.2-v3-05",
+      "variant": 3,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "Customer Journey Map (CJM) odatiy User Flow blok-sxemasidan nimasi bilan farq qiladi?",
+      "options": {
+        "A": "CJM faqat tugmalar joylashuvini, User Flow esa marketing budjetini ko‘rsatadi",
+        "B": "CJM hissiy holat va og‘riq nuqtalarini, User Flow ekran qadamlarini ko‘rsatadi",
+        "C": "CJM dasturchi kodini yozib beradi, User Flow esa faqat logotip chizadi",
+        "D": "CJM faqat bitta modal oynani, User Flow esa bir yillik reja tuzishni qamraydi"
+      },
+      "correct": "B",
+      "explanation": "CJM foydalanuvchining mahsulot bilan to‘liq hissiy sayohati va og‘riq nuqtalarini (pain points) aks ettiradi; User Flow esa ekranlar va qaror qadamlari blok-sxemasidir.",
+      "source": "AXV 9-sinf, 4-dars"
+    },
+    {
+      "id": "b4-t4.2-v3-06",
+      "variant": 3,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "Axure RP’da OnClick va OnMouseEnter hodisalari (Trigger) o‘rtasidagi asosiy farq nima?",
+      "options": {
+        "A": "OnClick sahifani eksport qiladi, OnMouseEnter qatlamni qulflab qo‘yadi",
+        "B": "OnClick faqat matn kiritishda, OnMouseEnter faqat mobil ekranda ishlaydi",
+        "C": "OnClick bosilganda, OnMouseEnter kursor element ustiga kelganda ishga tushadi",
+        "D": "OnClick holatni yashiradi, OnMouseEnter yangi brauzer oynasini yopadi"
+      },
+      "correct": "C",
+      "explanation": "OnClick foydalanuvchi elementni bosganida, OnMouseEnter (OnHover) esa kursor element ustiga olib borilganda interaktiv harakatni ishga tushiradi.",
+      "source": "AXV 9-sinf, 7-dars"
+    },
+    {
+      "id": "b4-t4.2-v3-07",
+      "variant": 3,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Kitob sahifasida «Annotatsiya», «Muallif haqida» va «Fikrlar» tablarini bitta ekranda almashtirmoqchisiz. Axure RP’da eng to‘g‘ri yechim qaysi?",
+      "options": {
+        "A": "Har bir tab uchun mutlaqo alohida sahifa yaratib, Open Link qo‘yish",
+        "B": "Hamma matnni bitta uzun blokga joylab, foydalanuvchiga scroll qildirish",
+        "C": "Uchta tabni qulflangan referens rasm sifatida PNG formatda eksport qilish",
+        "D": "Uchta State’li Dynamic Panel yaratib, tablarda Set Panel State ishlatish"
+      },
+      "correct": "D",
+      "explanation": "Tablarni yangi sahifa ochmasdan almashtirish uchun har bir tab mazmunini alohida State sifatida saqlaydigan Dynamic Panel yaratiladi va Set Panel State buyrug‘i qo‘llanadi.",
+      "source": "AXV 9-sinf, 7-dars"
+    },
+    {
+      "id": "b4-t4.2-v3-08",
+      "variant": 3,
+      "type": "case",
+      "difficulty": "easy",
+      "question": "Onlayn test ilovasining User Flow’ida «Barcha savollarga javob berildimi?» tekshiruvi qo‘yildi. «Yo‘q» javobi bo‘lganda qayerga yo‘naltirish mantiqan to‘g‘ri?",
+      "options": {
+        "A": "Javobsiz qolgan savollarni ko‘rsatib, foydalanuvchini qayta tekshirishga",
+        "B": "Testni darhol bekor qilib, foydalanuvchini ro‘yxatdan chiqarib yuborishga",
+        "C": "Barcha to‘g‘ri javoblarni yashirib, foydalanuvchidan to‘lov talab qilishga",
+        "D": "Harakatni uzib qo‘yib, ilovadan chiqish imkonisiz «tupik» holat qoldirishga"
+      },
+      "correct": "A",
+      "explanation": "User Flow foydalanuvchini «tupik» holatlardan asrashi kerak; shart bajarilmasa («Yo‘q»), javobsiz savollarni ko‘rsatib qaytish imkonini berish to‘g‘ri yechimdir.",
+      "source": "AXV 9-sinf, 4-dars"
     }
   ]
 }

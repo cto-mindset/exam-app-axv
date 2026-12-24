@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import type { GuideLoadResult, TopicGuide, TopicMeta } from '../types/test';
 import { getGuideChecklist, toggleGuideChecklistStep } from '../lib/storage';
+import { TopicDiagram } from './diagrams/TopicDiagram';
 
 interface GuideContentProps {
   loading: boolean;
@@ -88,6 +89,9 @@ function GuideArticle({ guide, compact }: { guide: TopicGuide; compact: boolean 
         <p className="text-sm font-semibold text-[var(--accent-fg)]">Qisqa xulosa</p>
         <p className="mt-1.5 text-[15px] leading-relaxed text-[var(--text)]">{guide.summary}</p>
       </section>
+
+      {/* Topic SVG diagram */}
+      <TopicDiagram topic={guide.topic} />
 
       {/* Key points */}
       <section className="space-y-3">

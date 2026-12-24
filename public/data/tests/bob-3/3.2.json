@@ -42,15 +42,15 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "medium",
-      "question": "Raqamli dizaynda gridlar estetikadan tashqari qaysi to‘rtta vazifani bajaradi?",
+      "question": "Raqamli dizaynda gridlar estetikadan tashqari qaysi asosiy vazifalarni bajaradi?",
       "options": {
-        "A": "Rang tanlash, matn yozish, reklama berish, narx belgilash",
-        "B": "SEO sozlash, domen olish, rasm chizish, video montaj qilish",
+        "A": "Rang tanlash, matn yozish, reklama berish va narx belgilash",
+        "B": "SEO sozlash, domen olish, rasm chizish va video montaj qilish",
         "C": "Responsiv dizayn, moslashuvchanlik, tekislik/tartib, kodga o‘tkazish",
-        "D": "Intervyu olish, so‘rov tuzish, kuzatish, persona yaratish"
+        "D": "Intervyu olish, so‘rov tuzish, kuzatish va persona yaratish"
       },
       "correct": "C",
-      "explanation": "Matnga ko‘ra, gridlar responsiv dizayn, qurilmalar bo‘yicha moslashuvchanlik, aniq tekislik va tartib hamda kodga oson o‘tkazish uchun muhim.",
+      "explanation": "Gridlar responsiv dizayn, qurilmalar bo‘yicha moslashuvchanlik, aniq tekislik va tartib hamda kodga oson o‘tkazish uchun muhimdir.",
       "source": "III bob, 3.2 (Grid vazifalari)"
     },
     {
@@ -58,7 +58,7 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "medium",
-      "question": "Figmada mobil va desktop ekranlari uchun qaysi ustunli grid yondashuvi misol qilib keltirilgan?",
+      "question": "Figmada mobil va desktop ekranlari uchun keng qo‘llaniladigan ustunli grid yondashuvi qaysi?",
       "options": {
         "A": "Mobil uchun 3 ustunli, desktop uchun 12 ustunli grid",
         "B": "Mobil uchun 12 ustunli, desktop uchun 1 ustunli grid",
@@ -66,7 +66,7 @@
         "D": "Ikkala ekran uchun ham doim faqat 6 ustunli grid"
       },
       "correct": "A",
-      "explanation": "3.2-mavzuda mobil uchun 3 ustunli gridda boshlanib, desktop uchun 12 ustunli gridga o‘tish Figmadagi asosiy yondashuv sifatida keltirilgan.",
+      "explanation": "Mobil uchun 3 ustunli griddan boshlanib, desktop uchun 12 ustunli gridga o‘tish Figmada ishlatiladigan asosiy responsiv yondashuvdir.",
       "source": "III bob, 3.2 (Responsiv grid)"
     },
     {
@@ -108,9 +108,9 @@
       "difficulty": "medium",
       "question": "Pixel Grid bilan Manuscript Grid qo‘llanilish jihatidan nimasi bilan ajralib turadi?",
       "options": {
-        "A": "Pixel Grid faqat kitob sahifasida, Manuscript Grid esa Photoshopda ishlatiladi",
-        "B": "Pixel Grid ustunlar orasini o‘lchaydi, Manuscript Grid esa hover holatni beradi",
-        "C": "Pixel Grid kod yozishga, Manuscript Grid esa server tezligiga javob beradi",
+        "A": "Pixel Grid faqat kitob sahifasida, Manuscript Grid Photoshopda ishlatiladi",
+        "B": "Pixel Grid ustunlar orasini o‘lchaydi, Manuscript Grid hover holatni beradi",
+        "C": "Pixel Grid kod yozishga, Manuscript Grid esa sahifa rangiga javob beradi",
         "D": "Pixel Grid piksel darajasida, Manuscript Grid matn joylashuvida ishlatiladi"
       },
       "correct": "D",
@@ -122,7 +122,7 @@
       "variant": 1,
       "type": "comparison",
       "difficulty": "hard",
-      "question": "3.2-mavzuga ko‘ra, mobil va desktop gridlarining ustunlar soni o‘rtasidagi munosabat qanday?",
+      "question": "Responsiv dizaynda mobil va desktop gridlarining ustunlar soni o‘rtasidagi munosabat qanday?",
       "options": {
         "A": "Mobil 12 ustundan boshlanib, desktopda 3 ustunga qisqartiriladi",
         "B": "Mobil 3 ustundan boshlanib, desktopda 12 ustunga kengaytiriladi",
@@ -130,7 +130,7 @@
         "D": "Mobilda umuman grid ishlatilmaydi, faqat desktopda 4 ustun bo‘ladi"
       },
       "correct": "B",
-      "explanation": "Matnda mobil uchun 3 ustunli gridda boshlanib, desktop uchun 12 ustunli gridga o‘tish Figmada ishlatiladigan asosiy yondashuv deb yozilgan.",
+      "explanation": "Mobil uchun 3 ustunli griddan boshlanib, desktop uchun 12 ustunli gridga o‘tish Figmada ishlatiladigan asosiy yondashuvdir.",
       "source": "III bob, 3.2 (Responsiv grid)"
     },
     {
@@ -146,7 +146,7 @@
         "D": "Gutter Grid (ustunlar oralig‘i panjarasi)"
       },
       "correct": "C",
-      "explanation": "3.2-mavzuda Photoshopda rasmni juda yaqin kattalashtirganda ko‘rinadigan panjara Pixel Grid (pikselli panjara) deb atalgan.",
+      "explanation": "Photoshopda rasmni juda yaqin kattalashtirganda ko‘rinadigan panjara Pixel Grid (pikselli panjara) deb ataladi.",
       "source": "III bob, 3.2 (Pixel Grid)"
     },
     {
@@ -162,7 +162,7 @@
         "D": "Retina ekranlarda aniqlik, proporsionallik va oson responsivlik"
       },
       "correct": "D",
-      "explanation": "3.2-mavzuda retina ekranlarda aniq chiqishi, elementlar o‘zaro proporsional bo‘lishi va dizaynni responsiv qilishni osonlashtirishi ta’kidlangan.",
+      "explanation": "Gutter va 8px grid retina ekranlarda aniq chiqishi, elementlarning o‘zaro proporsional bo‘lishi va dizaynni responsiv qilishni osonlashtirishi bilan afzaldir.",
       "source": "III bob, 3.2 (Gutter, 3.9-rasm)"
     },
     {
@@ -170,7 +170,7 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "easy",
-      "question": "3.2-mavzuda nima uchun dizaynerlar ba’zan Pixel Grid bo‘yicha ishlashi tushuntirilgan?",
+      "question": "Nima uchun dizaynerlar ba’zan Pixel Grid bo‘yicha ishlaydi?",
       "options": {
         "A": "An’anaviy bosma kitoblar faqat katta piksellardan tashkil topgani uchun",
         "B": "Grid marginlari faqat qog‘oz maketlarda ko‘rinib turgani uchun",
@@ -178,7 +178,7 @@
         "D": "Tailwind kutubxonasi faqat piksel panjarasiz ishlashi sababli"
       },
       "correct": "C",
-      "explanation": "Matnda raqamli ekranlar millionlab piksellardan tashkil topgani uchun dizaynerlar ba’zida piksel bo‘yicha ishlashi yozilgan.",
+      "explanation": "Raqamli ekranlar millionlab piksellardan tashkil topgani uchun dizaynerlar ba’zida piksel bo‘yicha (Pixel Grid) ishlaydi.",
       "source": "III bob, 3.2 (Pixel Grid)"
     },
     {
@@ -186,15 +186,15 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "easy",
-      "question": "Grid tamoyillariga asoslanadigan qaysi front-end texnologiyalar 3.2-mavzuda sanab o‘tilgan?",
+      "question": "Grid tamoyillariga asoslanadigan front-end texnologiyalar qaysi qatorda to‘g‘ri ko‘rsatilgan?",
       "options": {
         "A": "Tailwind, Flexbox va CSS Grid texnologiyalari",
-        "B": "PostgreSQL, MongoDB va Redis ma’lumotlar bazalari",
-        "C": "Python, Django va Flask server freymvorklari",
-        "D": "Photoshop, Illustrator va CorelDRAW dasturlari"
+        "B": "Photoshop, Illustrator va CorelDRAW dasturlari",
+        "C": "Figma, FigJam va Sketch prototiplash dasturlari",
+        "D": "Google Docs, Word va PDF ko‘ruvchi dasturlari"
       },
       "correct": "A",
-      "explanation": "Matnda «Frontend texnologiyalar — tailwind, flexbox, CSS grid — bularning barchasi grid tamoyillariga asoslanadi» deyilgan.",
+      "explanation": "Tailwind, Flexbox va CSS Grid texnologiyalarining barchasi grid tamoyillariga asoslanadi.",
       "source": "III bob, 3.2 (Grid va front-end)"
     },
     {
@@ -202,7 +202,7 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "medium",
-      "question": "Matnlarning sahifadagi uyg‘unligini oshirish uchun 3.2-mavzuda qaysi amaliy maslahat berilgan?",
+      "question": "Grid bilan ishlashda matnlarning sahifadagi uyg‘unligini oshirish uchun qaysi qoida tavsiya etiladi?",
       "options": {
         "A": "Har bir abzatsni turlicha qalinlik va tasodifiy ranglarda yozish",
         "B": "Matnlarning pastki qismidagi chiziqlar bir-biriga mos bo‘lishi",
@@ -210,7 +210,7 @@
         "D": "Sahifa marginlarini butunlay nolga tenglashtirib qo‘yish"
       },
       "correct": "B",
-      "explanation": "3.2-mavzuda «Matnlarning pastki qismidagi chiziqlar bir-biriga mos bo‘lsa, dizayn ancha uyg‘un ko‘rinadi» degan maslahat berilgan.",
+      "explanation": "Matnlarning pastki qismidagi chiziqlar bir-biriga mos bo‘lsa, dizayn ancha uyg‘un va tartibli ko‘rinadi.",
       "source": "III bob, 3.2 (5 ta maslahat, 3.8-rasm)"
     },
     {
@@ -218,15 +218,15 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "medium",
-      "question": "3.9-rasmda UX/UI dizaynida qaysi o‘lchamli griddan foydalanish ko‘rsatilgan?",
+      "question": "Zamonaviy UX/UI dizaynida proporsional oraliqlar uchun keng qo‘llaniladigan o‘lchamli grid tizimi qaysi?",
       "options": {
-        "A": "5px o‘lchamli grid tizimidan foydalanish",
-        "B": "8px o‘lchamli grid tizimidan foydalanish",
-        "C": "15px o‘lchamli grid tizimidan foydalanish",
-        "D": "25px o‘lchamli grid tizimidan foydalanish"
+        "A": "5px o‘lchamli grid tizimi",
+        "B": "8px o‘lchamli grid tizimi",
+        "C": "15px o‘lchamli grid tizimi",
+        "D": "25px o‘lchamli grid tizimi"
       },
       "correct": "B",
-      "explanation": "3.9-rasm sarlavhasida «UX/UI dizaynda 8px griddan foydalanish» deb ko‘rsatilgan.",
+      "explanation": "UX/UI dizaynida elementlarning proporsionalligi va retina ekranlarda aniqligi uchun 8px grid tizimidan foydalaniladi.",
       "source": "III bob, 3.2 (3.9-rasm)"
     },
     {
@@ -234,15 +234,15 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "hard",
-      "question": "Gridning sahifadagi joylashuvi bo‘yicha 3.2-mavzuda qaysi unsurlar natijaga katta ta’sir qilishi aytilgan?",
+      "question": "Gridning sahifadagi joylashuvida qaysi unsurlar yakuniy natijaga katta ta’sir qiladi?",
       "options": {
         "A": "Chegaralar va marginlar natijaga katta ta’sir qiladi",
         "B": "Faqat sayt logotipining rangi va nomi ta’sir qiladi",
-        "C": "Veb-brauzer kengaytmalari va xosting tezligi ta’sir qiladi",
-        "D": "Dasturlash muhiti shrifti va fon rangi ta’sir qiladi"
+        "C": "Veb-brauzer kengaytmalari va kesh hajmi ta’sir qiladi",
+        "D": "Rasmlarga berilgan fayl nomlari va kengaytmalar ta’sir qiladi"
       },
       "correct": "A",
-      "explanation": "Matnda «Gridning sahifadagi joylashuvi (chegaralar, marginlar) natijaga katta ta’sir qiladi» deyilgan.",
+      "explanation": "Gridning sahifadagi joylashuvi — chegaralar va marginlar — umumiy kompozitsiya natijasiga katta ta’sir ko‘rsatadi.",
       "source": "III bob, 3.2 (5 ta maslahat, 3.5-rasm)"
     },
     {
@@ -250,7 +250,7 @@
       "variant": 2,
       "type": "comparison",
       "difficulty": "easy",
-      "question": "Har loyihada bir xil odatiy gridni ishlatish bilan 3.2-mavzudagi maslahat o‘rtasidagi farq nimada?",
+      "question": "Har loyihada bir xil odatiy gridni ishlatish bilan loyihaga mos yondashuv o‘rtasidagi farq nimada?",
       "options": {
         "A": "Hamma loyihada doim faqat bitta Manuscript Grid ishlatish shart",
         "B": "Gridni umuman ishlatmasdan elementlarni tasodifiy joylash kerak",
@@ -258,7 +258,7 @@
         "D": "Har loyihada ustunlarni olib tashlab faqat gutter qoldirish lozim"
       },
       "correct": "C",
-      "explanation": "3.2-mavzu maslahatida «Har loyihada odatdagi gridni ishlatish o‘rniga, loyihaga mos yangi gridni ishlab chiqing» deb yozilgan.",
+      "explanation": "Har loyihada odatdagi gridni takrorlash o‘rniga, loyiha tarkibi va ehtiyojiga mos yangi gridni ishlab chiqish tavsiya etiladi.",
       "source": "III bob, 3.2 (5 ta maslahat, 3.6-rasm)"
     },
     {
@@ -274,7 +274,7 @@
         "D": "To‘g‘ri: ustunlarni ajratish; noto‘g‘ri: ichiga element joylashtirish"
       },
       "correct": "D",
-      "explanation": "Matnda aniq yozilgan: «Gutter — ustunlar orasidagi bo‘shliq. U faqat ajratish uchun, element joylashtirish uchun emas.»",
+      "explanation": "Gutter — ustunlar orasidagi bo‘shliq; u faqat ustunlarni ajratish uchun xizmat qiladi, unga element joylashtirilmaydi.",
       "source": "III bob, 3.2 (Gutter)"
     },
     {
@@ -286,7 +286,7 @@
       "options": {
         "A": "Hierarchical veb-tarkibga mos, Pixel Grid piksel aniqligidagi tahrirda",
         "B": "Hierarchical bosma kitoblarda, Pixel Grid esa Flexbox kodida ishlatiladi",
-        "C": "Hierarchical rasm kattalashtirishda, Pixel Grid esa menyu tuzishda kerak",
+        "C": "Hierarchical rasm kattalashtirishda, Pixel Grid menyu tuzishda kerak",
         "D": "Ikkala panjara ham faqat mobil ekranlar uchun 3 ustunli qilib yasaladi"
       },
       "correct": "A",
@@ -303,10 +303,10 @@
         "A": "Manuscript Grid — matnni bitta tekis ustunda ushlab turish",
         "B": "Pixel Grid — rasmni kattalashtirib piksellarni sanash",
         "C": "Hierarchical Grid — tarkib ehtiyojidan kelib chiqib qurish",
-        "D": "Faqat bo‘shliq qoldirmaydigan ustunsiz oddiy sahifa"
+        "D": "Bo‘shliq qoldirmaydigan ustunsiz oddiy sahifa"
       },
       "correct": "C",
-      "explanation": "Matnda Hierarchical Grid tarkib ehtiyojidan kelib chiqishi va dizaynga «qutilar ichida qolib ketgan» ko‘rinish bermasligi bilan zamonaviy saytlarda ishlatilishi ko‘rsatilgan.",
+      "explanation": "Hierarchical Grid tarkib ehtiyojidan kelib chiqadi va dizaynga «qutilar ichida qolib ketgan» ko‘rinish bermagani uchun zamonaviy saytlarga mos keladi.",
       "source": "III bob, 3.2 (Hierarchical Grid)"
     },
     {
@@ -314,7 +314,7 @@
       "variant": 2,
       "type": "case",
       "difficulty": "hard",
-      "question": "O‘quvchi maketda kichik ikonka va tugmalarni ustunlar orasidagi Gutter bo‘shlig‘i ichiga joylab qo‘ydi. 3.2-mavzuga ko‘ra bu xatomi?",
+      "question": "Dizayner maketda kichik ikonka va tugmalarni ustunlar orasidagi Gutter bo‘shlig‘i ichiga joylab qo‘ydi. Grid qoidasiga ko‘ra bu xatomi?",
       "options": {
         "A": "Yo‘q, gutter aynan mayda ikonka va tugmalarni joylash uchun yaratilgan",
         "B": "Yo‘q, agar tugmalar 8px bo‘lsa ularni gutterga qo‘yish majburiydir",
@@ -322,8 +322,136 @@
         "D": "Ha, gutter faqat ajratish uchun bo‘lib, unga element joylashtirilmaydi"
       },
       "correct": "D",
-      "explanation": "3.2-mavzudagi qoidaga ko‘ra, gutter ustunlar orasidagi bo‘shliq bo‘lib, u faqat ajratish uchun xizmat qiladi, element joylashtirish uchun emas.",
+      "explanation": "Gutter ustunlar orasidagi bo‘shliq bo‘lib, u faqat ajratish uchun xizmat qiladi, element joylashtirish uchun emas.",
       "source": "III bob, 3.2 (Gutter)"
+    },
+    {
+      "id": "b3-t3.2-v3-01",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "UI kompozitsiyasining to‘rtta asosiy tamoyili qaysi qatorda to‘g‘ri ko‘rsatilgan?",
+      "options": {
+        "A": "Rang kodi, shrift nomi, rasm formati va ekran o‘lchami",
+        "B": "Bozor tahlili, narx siyosati, sotuv rejasi va reklama",
+        "C": "Balans, kompozitsion markaz, ritm va kontrast tamoyillari",
+        "D": "Qidiruv maydoni, menyu tugmasi, logo va izohlar bloki"
+      },
+      "correct": "C",
+      "explanation": "UI kompozitsiyasining 4 asosiy tamoyili: balans (muvozanat), kompozitsion markaz (Focal Point), ritm va kontrastdan iborat.",
+      "source": "AXV 9-sinf, 12-dars"
+    },
+    {
+      "id": "b3-t3.2-v3-02",
+      "variant": 3,
+      "type": "comparison",
+      "difficulty": "easy",
+      "question": "Simmetrik va asimmetrik balans o‘rtasidagi asosiy farq nimada?",
+      "options": {
+        "A": "Simmetrikda ikki tomon bir xil, asimmetrikda vazn teng",
+        "B": "Simmetrikda elementlar tartibsiz, asimmetrikda markazda",
+        "C": "Simmetrik faqat mobilda, asimmetrik desktopda ishlatiladi",
+        "D": "Ikkala balans turida ham bo‘sh joy butunlay taqiqlanadi"
+      },
+      "correct": "A",
+      "explanation": "Simmetrik balansda chap va o‘ng tomonlar bir xil joylashadi; asimmetrikda esa elementlar har xil bo‘lsa-da, vizual og‘irligi teng taqsimlanadi.",
+      "source": "AXV 9-sinf, 12-dars"
+    },
+    {
+      "id": "b3-t3.2-v3-03",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "Interfeys kompozitsiyasidagi «Focal Point» (kompozitsion markaz) nimani anglatadi?",
+      "options": {
+        "A": "Sahifaning eng pastki burchagidagi mualliflik yozuvini",
+        "B": "Foydalanuvchining ko‘zidan yashirilgan yordamchi menyuni",
+        "C": "Barcha kartalarning o‘lchamini bir xil qiluvchi chiziqni",
+        "D": "Ko‘z birinchi to‘xtaydigan eng asosiy diqqat nuqtasini"
+      },
+      "correct": "D",
+      "explanation": "Kompozitsion markaz (Focal Point) — ekranga qaraganda ko‘z birinchi to‘xtaydigan eng asosiy nuqta (masalan, katta banner yoki CTA tugma).",
+      "source": "AXV 9-sinf, 12-dars"
+    },
+    {
+      "id": "b3-t3.2-v3-04",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "Nima uchun UI dizaynda bo‘sh joy (White Space) xato emas, balki muhim vosita sanaladi?",
+      "options": {
+        "A": "U ekranga ko‘proq reklama bannerlarini sig‘dirishga yordam beradi",
+        "B": "U elementlar yopishishining oldini olib, ko‘zga dam beradi",
+        "C": "U matn shrifti o‘lchamini avtomatik kichraytirib turadi",
+        "D": "U dasturchiga CSS kodini umuman yozmaslik imkonini beradi"
+      },
+      "correct": "B",
+      "explanation": "Bo‘sh joy (White Space / Negative Space) elementlar bir-biriga yopishib ketmasligi va foydalanuvchi miyasiga tanaffus berish uchun zarur.",
+      "source": "AXV 9-sinf, 12-dars"
+    },
+    {
+      "id": "b3-t3.2-v3-05",
+      "variant": 3,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "F-pattern va Z-pattern skanerlash naqshlari qaysi sahifalarda qo‘llanilishi bilan farqlanadi?",
+      "options": {
+        "A": "F-pattern reklama bannerida, Z-pattern kitob sahifasida",
+        "B": "F-pattern faqat tugmalarda, Z-pattern jadval ichida",
+        "C": "F-pattern ko‘p matnli saytda, Z-pattern landing sahifada",
+        "D": "Ikkala naqsh ham faqat mobil pastki menyuda qo‘llaniladi"
+      },
+      "correct": "C",
+      "explanation": "F-pattern matn ko‘p bo‘lgan saytlarda (yangilik, blog), Z-pattern esa landing page va ilova bosh sahifalarida (logo → menyu → rasm → CTA) ishlaydi.",
+      "source": "AXV 9-sinf, 12-dars"
+    },
+    {
+      "id": "b3-t3.2-v3-06",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "hard",
+      "question": "Kompozitsiyadagi «3 soniya qoidasi» dizayner oldiga qanday talab qo‘yadi?",
+      "options": {
+        "A": "Foydalanuvchi ilova mazmuni va asosiy tugmani tez anglashi",
+        "B": "Barcha sahifadagi animatsiyalar kamida 3 soniya cho‘zilishi",
+        "C": "Foydalanuvchi har 3 soniyada bitta bannerni yopishi kerakligi",
+        "D": "Ekranning 3 foizigina bo‘sh joy sifatida qoldirilishi shartligi"
+      },
+      "correct": "A",
+      "explanation": "«3 soniya qoidasi»ga ko‘ra, foydalanuvchi ekranga qaraganidan so‘ng 3 soniya ichida ilova nima haqidaligini va qaysi tugmani bosishini tushunishi kerak.",
+      "source": "AXV 9-sinf, 12-dars"
+    },
+    {
+      "id": "b3-t3.2-v3-07",
+      "variant": 3,
+      "type": "case",
+      "difficulty": "medium",
+      "question": "Ekranda elementlar orasidagi masofalar 7px, 13px va 22px qilib berilgan. 8-point grid tizimi bo‘yicha ularni qanday tuzatish to‘g‘ri?",
+      "options": {
+        "A": "5px, 10px va 25px kabi beshga karrali qiymatlarga o‘tkazish",
+        "B": "9px, 19px va 29px kabi toq sonli oraliqlarga almashtirish",
+        "C": "Barcha oraliqlarni butunlay olib tashlab 0px ga tenglashtirish",
+        "D": "8px, 16px va 24px kabi sakkizga karrali qiymatlarga keltirish"
+      },
+      "correct": "D",
+      "explanation": "8-point grid tizimida barcha masofalar, o‘lchamlar va chekinishlar 8 ga karrali (8, 16, 24, 32, 48px) qilib belgilanadi.",
+      "source": "AXV 9-sinf, 12-dars"
+    },
+    {
+      "id": "b3-t3.2-v3-08",
+      "variant": 3,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Kam matnli reklama sahifasida ko‘z yo‘lini logotipdan menyuga, keyin markaziy rasm va asosiy tugmaga olib borish kerak. Qaysi naqsh mos?",
+      "options": {
+        "A": "F-pattern — uzun maqola matnlarini o‘qishga mos naqsh",
+        "B": "Z-pattern — diqqatni asosiy CTA tugmaga boshlovchi naqsh",
+        "C": "Gridni butunlay bekor qiluvchi erkin tasodifiy joylashuv",
+        "D": "Hamma elementni bitta qatorda zich yig‘uvchi tor ustun"
+      },
+      "correct": "B",
+      "explanation": "Z-pattern kam matnli landing va reklama sahifalarida foydalanuvchi nigohini logotip → menyu → markaziy rasm → asosiy CTA tugmaga yo‘naltiradi.",
+      "source": "AXV 9-sinf, 12-dars"
     }
   ]
 }

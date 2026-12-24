@@ -10,7 +10,7 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "easy",
-      "question": "Matnga ko‘ra, UX (User Experience) dizayn qaysi jarayonni ifodalaydi?",
+      "question": "UX (User Experience) dizayn qaysi jarayonni ifodalaydi?",
       "options": {
         "A": "Faqat tugmalar va sahifa ranglarini estetik bezash hamda joylashtirish jarayoni",
         "B": "Foydalanuvchining mahsulot bilan bog‘liq barcha tajribasini rejalashtirish jarayoni",
@@ -18,7 +18,7 @@
         "D": "Raqobatchi mahsulotlar narxlarini taqqoslash va reklama kampaniyasi tuzish jarayoni"
       },
       "correct": "B",
-      "explanation": "1-bob umumiy ma’lumotiga ko‘ra, UX dizayn foydalanuvchining mahsulot bilan bog‘liq barcha tajribasini rejalashtirish jarayoni bo‘lib, u faqat ranglar yoki tugmalar bilan cheklanmaydi.",
+      "explanation": "UX dizayn foydalanuvchining mahsulot bilan bog‘liq barcha tajribasini rejalashtirish jarayoni bo‘lib, u faqat ranglar yoki tugmalar joylashuvi bilan cheklanmaydi.",
       "source": "I bob, 1.1"
     },
     {
@@ -34,7 +34,7 @@
         "D": "Soddalashtirilgan tekshirish jarayonini qo‘llash orqali ortiqcha qiyinchiliklarni kamaytirish"
       },
       "correct": "D",
-      "explanation": "1.1-mavzuning 3-bosqichida soddalashtirilgan tekshirish jarayonida foydalanuvchi charchamasligi va xarid yakunlanishi ta’kidlangan.",
+      "explanation": "Soddalashtirilgan tekshirish (checkout) jarayonida foydalanuvchi charchamaydi va xaridni oxirigacha yakunlash ehtimoli yuqori bo‘ladi.",
       "source": "I bob, 1.1"
     }
   ]

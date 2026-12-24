@@ -10,15 +10,15 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "easy",
-      "question": "User Journey Map chizish uchun 2.4-mavzuda tavsiya etilgan dasturlar to‘plami qaysi?",
+      "question": "Raqamli User Journey Map (foydalanuvchi yo‘li xaritasi) chizishda qaysi dasturlar to‘plami eng mos keladi?",
       "options": {
-        "A": "Google Docs/Word, Miro/Canva, Figma/Figma Jam, PDF ko‘ruvchi",
-        "B": "Visual Studio Code, Git, Node.js va Docker vositalari",
-        "C": "Adobe Premiere, After Effects va Audition dasturlari",
-        "D": "Microsoft Excel, PowerPoint, Access va Publisher dasturlari"
+        "A": "Google Docs/Word, Miro/Canva, Figma/FigJam",
+        "B": "Visual Studio Code, Git va Node.js muhiti",
+        "C": "Adobe Premiere, After Effects va Audition",
+        "D": "Microsoft Access va Publisher ofis dasturlari"
       },
       "correct": "A",
-      "explanation": "2.4-mavzuning dasturiy vositalari: Google Docs / Word, Miro yoki Canva, Figma yoki Figma Jam, PDF ko‘ruvchi.",
+      "explanation": "User Journey Map tuzish va vizual chizishda Google Docs / Word, Miro yoki Canva, Figma yoki FigJam vositalaridan foydalaniladi.",
       "source": "II bob, 2.4 (Kerakli vositalar)"
     },
     {
@@ -26,15 +26,15 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "easy",
-      "question": "1-bosqichga ko‘ra, tadqiqot obyekti sifatida nima uchun online internet do‘koni tanlangan?",
+      "question": "Online internet do‘konida User Journey Map yaratish nima uchun ayniqsa muhim?",
       "options": {
         "A": "Unda faqat bitta sahifa bo‘lib, hech qanday foydalanuvchi qarori yo‘qligi uchun",
         "B": "Kichik noqulaylik ham xarid jarayoniga salbiy ta’sir ko‘rsatishi mumkinligi uchun",
         "C": "Online do‘konlarda dizayn va interfeys qulayligi mutlaqo muhim emasligi uchun",
-        "D": "Faqat shunday saytlarda reklama bannerlarisiz ishlash imkoni mavjudligi uchun"
+        "D": "Bunday saytlarda foydalanuvchi tadqiqotlari o‘tkazish imkoni yo‘qligi uchun"
       },
       "correct": "B",
-      "explanation": "1-bosqichda online do‘konlarda foydalanuvchi tajribasi juda muhimligi va kichik noqulaylik ham xarid jarayoniga salbiy ta’sir ko‘rsatishi yozilgan.",
+      "explanation": "Online do‘konlarda foydalanuvchi tajribasi juda muhim bo‘lib, kichik noqulaylik ham xaridorning buyurtmadan voz kechishiga olib kelishi mumkin.",
       "source": "II bob, 2.4 (1-bosqich)"
     },
     {
@@ -42,15 +42,15 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "medium",
-      "question": "3-bosqichda tasvirlangan Jamshid personasining qurilmadan foydalanish odati qanday?",
+      "question": "User Journey Map tuzishdan oldin asosiy foydalanuvchi personasi nimaga asoslanib tanlanadi?",
       "options": {
-        "A": "Faqat statsionar kompyuter va qog‘oz katalog orqali xarid qiladi",
-        "B": "Internetga faqat planshet va aqlli soat orqali ulanib turadi",
-        "C": "Asosan mobil telefondan, ba’zan esa noutbukdan foydalanadi",
-        "D": "Faqat do‘konga borib, internet xizmatlaridan umuman foydalanmaydi"
+        "A": "Faqat dizaynerning shaxsiy taxmini va tasodifiy ismlar ro‘yxatiga",
+        "B": "Sayt egasi belgilagan yillik sotuv va chegirma rejalariga",
+        "C": "Real foydalanuvchilardan yig‘ilgan ma’lumotlar va umumiy xususiyatlarga",
+        "D": "Saytdagi ranglar soni va grid ustunlarining o‘lchamlariga"
       },
       "correct": "C",
-      "explanation": "3-bosqichda Jamshid (24 yosh) asosan mobil telefon orqali internetdan foydalanishi, ba’zi hollarda esa noutbukdan ham foydalanishi yozilgan.",
+      "explanation": "Asosiy persona tadqiqotda to‘plangan ma’lumotlar hamda real foydalanuvchilarning umumiy xususiyatlariga (yosh, tajriba, qurilma odati) tayanib tanlanadi.",
       "source": "II bob, 2.4 (3-bosqich)"
     },
     {
@@ -58,7 +58,7 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "medium",
-      "question": "2.8-jadvalga ko‘ra, foydalanuvchi yo‘lining 8 ta bosqichi to‘g‘ri ketma-ketligini belgilang.",
+      "question": "Online do‘kon User Journey xaritasidagi asosiy xarid bosqichlarining to‘g‘ri ketma-ketligini tanlang.",
       "options": {
         "A": "Saytga kirish → Muammoni anglash → To‘lov → Qidirish → Tanlash → Savat → Checkout → Natija",
         "B": "Muammoni anglash → Qidirish → Savat → Saytga kirish → Tanlash → Checkout → To‘lov → Natija",
@@ -66,7 +66,7 @@
         "D": "Qidirish → Saytga kirish → Muammoni anglash → Savat → Tanlash → To‘lov → Checkout → Natija"
       },
       "correct": "C",
-      "explanation": "2.8-jadvaldagi 8 bosqich: 1) Muammoni anglash, 2) Saytga kirish, 3) Mahsulotni qidirish, 4) Mahsulotni tanlash, 5) Savatga qo‘shish, 6) Buyurtmani rasmiylashtirish (Checkout), 7) To‘lov, 8) Yakuniy natijani ko‘rish.",
+      "explanation": "Mantiqiy ketma-ketlik: muammoni anglash → saytga kirish → qidirish → tanlash → savatga qo‘shish → checkout → to‘lov → yakuniy natijani ko‘rish.",
       "source": "II bob, 2.4 (2.8-jadval)"
     },
     {
@@ -74,7 +74,7 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "hard",
-      "question": "2.8-jadvalda 1-bosqich (Muammoni anglash) qiyinchiliklari (pain points) qatorida nimalar keltirilgan?",
+      "question": "Xaridorning «Muammoni anglash» bosqichida (o‘ziga kerakli mahsulotni aniqlashda) qaysi qiyinchiliklar (pain points) uchraydi?",
       "options": {
         "A": "Sayt sekin yuklanishi, reklama ko‘pligi va menyu tushunarsizligi",
         "B": "To‘lov oynasining noaniqligi va tasdiqlash xatoliklari chiqishi",
@@ -82,7 +82,7 @@
         "D": "Ishonchsizlik, narxlar farqi va mahsulot sifati haqida shubha"
       },
       "correct": "D",
-      "explanation": "2.8-jadval 1-qatorida «Muammoni anglash» qiyinchiliklari: ishonchsizlik, narxlar farqi va mahsulot sifati haqida shubha.",
+      "explanation": "Muammoni anglash bosqichida foydalanuvchi «qayerdan tez va ishonchli olsam bo‘ladi?» deb o‘ylaydi; pain points: ishonchsizlik, narxlar farqi va sifat shubhasi.",
       "source": "II bob, 2.4 (2.8-jadval)"
     },
     {
@@ -90,15 +90,15 @@
       "variant": 1,
       "type": "comparison",
       "difficulty": "easy",
-      "question": "2.8-jadvalda 2-bosqich (Saytga kirish) va 3-bosqich (Qidirish) pain pointlari qanday farqlanadi?",
+      "question": "User Journey Map’da «Saytga kirish» va «Mahsulotni qidirish» pain pointlari qanday farqlanadi?",
       "options": {
-        "A": "2-bosqichda sekin yuklanish/reklama, 3-bosqichda sust qidiruv/filtr yo‘qligi",
-        "B": "2-bosqichda to‘lov xatosi, 3-bosqichda esa SMS xabarnoma kelmasligi berilgan",
-        "C": "2-bosqichda miqdor xatoligi, 3-bosqichda esa kafolat ma’lumoti yashiringani",
+        "A": "Kirishda sekin yuklanish/reklama, qidirishda sust qidiruv/filtr yo‘qligi",
+        "B": "Kirishda to‘lov xatosi, qidirishda esa SMS xabarnoma kelmasligi berilgan",
+        "C": "Kirishda miqdor xatoligi, qidirishda esa kafolat ma’lumoti yashiringani",
         "D": "Ikkala bosqichda ham faqat checkout maydonlari ko‘pligi muammo bo‘lgan"
       },
       "correct": "A",
-      "explanation": "2-bosqichda sayt sekin yuklanishi, reklama ko‘pligi va tushunarsiz menyu; 3-bosqichda esa sust qidiruv, filtr/sort ko‘rinmasligi va natijalar ko‘pligi ko‘rsatilgan.",
+      "explanation": "Saytga kirishda sekin yuklanish, reklama ko‘pligi va tushunarsiz menyu; qidirishda esa sust qidiruv, filtr/sort ko‘rinmasligi va natijalar ko‘pligi muammo bo‘ladi.",
       "source": "II bob, 2.4 (2.8-jadval)"
     },
     {
@@ -106,15 +106,15 @@
       "variant": 1,
       "type": "comparison",
       "difficulty": "medium",
-      "question": "2.8-jadvalda 6-bosqich (Checkout) bilan 7-bosqich (To‘lov) qiyinchiliklari nimasi bilan ajralib turadi?",
+      "question": "«Buyurtmani rasmiylashtirish (Checkout)» bilan «To‘lovni amalga oshirish» qiyinchiliklari nimasi bilan ajralib turadi?",
       "options": {
-        "A": "6-bosqichda sifat shubhasi bo‘ladi, 7-bosqichda esa menyu tushunarsiz chiqadi",
-        "B": "6-bosqichda uzun forma/ortiqcha maydon, 7-bosqichda noaniq to‘lov oynasi",
-        "C": "6-bosqichda review yetishmaydi, 7-bosqichda esa savat tugmasi ko‘rinmaydi",
-        "D": "6-bosqichda reklama ko‘pligi, 7-bosqichda esa natijalar saralanmagani turadi"
+        "A": "Checkoutda sifat shubhasi bo‘ladi, to‘lovda esa menyu tushunarsiz chiqadi",
+        "B": "Checkoutda uzun forma/ortiqcha maydon, to‘lovda noaniq to‘lov oynasi",
+        "C": "Checkoutda review yetishmaydi, to‘lovda esa savat tugmasi ko‘rinmaydi",
+        "D": "Checkoutda reklama ko‘pligi, to‘lovda esa natijalar saralanmagani turadi"
       },
       "correct": "B",
-      "explanation": "6-bosqichda checkout uzunligi, ortiqcha maydonlar va qayta-qayta tasdiqlash; 7-bosqichda esa to‘lov oynasi tushunarsizligi, noaniq tasdiqlash va xatoliklar ko‘rsatilgan.",
+      "explanation": "Checkoutda uzunlik, ortiqcha maydonlar va qayta-qayta tasdiqlash; to‘lovda esa tushunarsiz to‘lov oynasi, noaniq tasdiqlash va xatoliklar uchraydi.",
       "source": "II bob, 2.4 (2.8-jadval)"
     },
     {
@@ -122,15 +122,15 @@
       "variant": 1,
       "type": "comparison",
       "difficulty": "hard",
-      "question": "Foydalanuvchi yo‘li xaritasini tuzishda 4-bosqich (bosqichlarga ajratish) va 5-bosqich (vizual chizma) nimasi bilan farqlanadi?",
+      "question": "Yo‘lni mantiqiy bosqichlarga ajratish bilan xaritani vizual shaklda chizish nimasi bilan farqlanadi?",
       "options": {
-        "A": "4-bosqichda ma’lumot yig‘iladi, 5-bosqichda esa persona tanlab olinadi",
-        "B": "4-bosqichda reklama joylanadi, 5-bosqichda esa kodlar tekshirib chiqiladi",
-        "C": "4-bosqichda to‘lov sinovdan o‘tadi, 5-bosqichda loyiha obyekti tanlanadi",
-        "D": "4-bosqichda yo‘l 8 qismga bo‘linadi, 5-bosqichda xarita vizual chiziladi"
+        "A": "Bosqichlarga ajratishda ma’lumot yig‘iladi, chizmada persona tanlanadi",
+        "B": "Bosqichlarga ajratishda reklama joylanadi, chizmada kodlar tekshiriladi",
+        "C": "Bosqichlarga ajratishda to‘lov sinovdan o‘tadi, chizmada obyekt tanlanadi",
+        "D": "Bosqichlarga ajratishda yo‘l tizimlanadi, chizmada u vizual aks ettiriladi"
       },
       "correct": "D",
-      "explanation": "4-bosqichda foydalanuvchi yo‘li mantiqiy 8 bosqichga ajratilib jadvalga yoziladi; 5-bosqichda esa harakat, fikr, hissiyot va muammolar vizual xaritada aks ettiriladi.",
+      "explanation": "Bosqichlarga ajratishda foydalanuvchi yo‘li mantiqiy bo‘limlarga (Action, Decision, Pain points) bo‘linadi; vizual xaritada esa harakat, fikr, hissiyot va muammolar ko‘rsatiladi.",
       "source": "II bob, 2.4 (4–5-bosqichlar)"
     },
     {
@@ -138,15 +138,15 @@
       "variant": 1,
       "type": "case",
       "difficulty": "medium",
-      "question": "Buyurtma berilgach mijozga SMS/notification kelmayapti va buyurtma holatini kuzatib bo‘lmayapti. 2.8-jadvalga ko‘ra bu qaysi bosqich muammosi?",
+      "question": "Buyurtma berilgach mijozga SMS/notification kelmayapti va buyurtma holatini kuzatib bo‘lmayapti. Bu User Journey’ning qaysi bosqichi muammosi?",
       "options": {
-        "A": "8-bosqich — Yakuniy natijani ko‘rish (tracking ko‘rinmasligi)",
-        "B": "2-bosqich — Saytga kirish (sahifa sekin yuklanib qolishi)",
-        "C": "4-bosqich — Mahsulotni tanlash (sharhlar yetishmasligi)",
-        "D": "5-bosqich — Savatga qo‘shish (tugma ko‘rinmasligi)"
+        "A": "Yakuniy natijani ko‘rish (tracking ko‘rinmasligi)",
+        "B": "Saytga kirish (sahifa sekin yuklanib qolishi)",
+        "C": "Mahsulotni tanlash (sharhlar yetishmasligi)",
+        "D": "Savatga qo‘shish (tugma ko‘rinmasligi)"
       },
       "correct": "A",
-      "explanation": "2.8-jadvalning 8-qatorida «Buyurtma holati (tracking) ko‘rinmasligi, SMS/notification kelmasligi» yakuniy natija bosqichi qiyinchiligi sifatida yozilgan.",
+      "explanation": "Buyurtma holati (tracking) ko‘rinmasligi va SMS/notification kelmasligi «Yakuniy natijani ko‘rish» bosqichiga tegishli muammodir.",
       "source": "II bob, 2.4 (2.8-jadval)"
     },
     {
@@ -154,15 +154,15 @@
       "variant": 1,
       "type": "case",
       "difficulty": "hard",
-      "question": "Foydalanuvchi mahsulot miqdorini o‘zgartirganda narx xato chiqdi va tugma sezilmay qoldi. 2.8-jadvalda bu holat qaysi bosqichda yozilgan?",
+      "question": "Foydalanuvchi mahsulot miqdorini o‘zgartirganda narx xato chiqdi va qo‘shish tugmasi sezilmay qoldi. Bu holat qaysi bosqichga tegishli?",
       "options": {
-        "A": "1-bosqich — Muammoni anglash (narxlar farqi shubhasi)",
-        "B": "3-bosqich — Mahsulotni qidirish (filtr ko‘rinmasligi)",
-        "C": "6-bosqich — Checkout (ortiqcha maydonlar ko‘pligi)",
-        "D": "5-bosqich — Savatga qo‘shish (tugma va miqdor/narx xatosi)"
+        "A": "Muammoni anglash (narxlar farqi shubhasi)",
+        "B": "Mahsulotni qidirish (filtr ko‘rinmasligi)",
+        "C": "Checkout (ortiqcha maydonlar ko‘pligi)",
+        "D": "Savatga qo‘shish (tugma va miqdor/narx xatosi)"
       },
       "correct": "D",
-      "explanation": "2.8-jadvalning 5-qatorida «Savatchaga qo‘shish tugmasi sezilmasligi, xatoliklar (miqdor/narx)» qayd etilgan.",
+      "explanation": "«Savatchaga qo‘shish» tugmasi sezilmasligi hamda miqdor/narx xatoliklari bevosita «Savatga qo‘shish» bosqichida yuzaga keladi.",
       "source": "II bob, 2.4 (2.8-jadval)"
     },
     {
@@ -170,15 +170,15 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "easy",
-      "question": "2.4-mavzu 2-bosqichida foydalanuvchilarning real xatti-harakatlarini tushunish uchun qaysi manbalarga tayaniladi?",
+      "question": "User Journey Map tuzishda foydalanuvchilarning real xatti-harakatlarini tushunish uchun qaysi manbalarga tayaniladi?",
       "options": {
         "A": "Reklama hisobotlari, ombor jadvali va yetkazish shartnomasi",
         "B": "Intervyu, so‘rovnoma natijalari va saytda ishlashni kuzatish",
         "C": "Faqat sayt ranglari, shrift o‘lchami va logotip shakllari",
-        "D": "Dasturlash kodi, server jurnali va domen nomi statistikasi"
+        "D": "Mahsulot narxlari jadvali va hamkorlar bilan shartnomalar"
       },
       "correct": "B",
-      "explanation": "2-bosqichda intervyu va so‘rovnoma natijalariga hamda foydalanuvchilarning sayt bilan ishlashini kuzatishga e’tibor qaratilgani yozilgan.",
+      "explanation": "Real xatti-harakatlarni tushunish uchun intervyu, so‘rovnoma natijalari va foydalanuvchilarning sayt bilan ishlashini kuzatish ma’lumotlaridan foydalaniladi.",
       "source": "II bob, 2.4 (2-bosqich)"
     },
     {
@@ -186,15 +186,15 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "easy",
-      "question": "5-bosqichdagi vizual foydalanuvchi yo‘li xaritasida har bir bosqich bo‘yicha nimalar aniq ko‘rsatiladi?",
+      "question": "Vizual foydalanuvchi yo‘li xaritasida har bir bosqich bo‘yicha nimalar aniq ko‘rsatiladi?",
       "options": {
-        "A": "Server manzili, domen muddati, kesh hajmi va kod versiyasi",
+        "A": "Sayt sahifalarining kesh hajmi, rang kodlari va shrift nomlari",
         "B": "Xodimlarning ismi, lavozimi, ish jadvali va maosh miqdori",
         "C": "Harakat, fikr, hissiyot va muammolar aniq aks ettiriladi",
         "D": "Faqat savdo daromadi, soliq foizi va reklama xarajatlari"
       },
       "correct": "C",
-      "explanation": "5-bosqichda xaritada foydalanuvchining har bir bosqichdagi harakati, fikrlari, hissiyotlari va muammolari aniq ko‘rsatilgani yozilgan.",
+      "explanation": "Vizual User Journey xaritasi foydalanuvchining har bir bosqichdagi harakati, fikrlari, hissiyotlari va muammolarini aniq ko‘rsatadi.",
       "source": "II bob, 2.4 (5-bosqich)"
     },
     {
@@ -202,7 +202,7 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "medium",
-      "question": "2.8-jadval 4-bosqichida (Mahsulotni tanlash) qanday harakat va qiyinchilik ko‘rsatilgan?",
+      "question": "«Mahsulotni tanlash» bosqichida foydalanuvchi qanday harakat qiladi va qanday qiyinchilikka duch kelishi mumkin?",
       "options": {
         "A": "Qidiruvga nom yozadi; natijalar ko‘pligi va saralash yo‘qligi",
         "B": "Ism-manzil kiritadi; checkout uzunligi va ortiqcha maydonlar",
@@ -210,7 +210,7 @@
         "D": "To‘lov usulini tanlaydi; to‘lov oynasining noaniqligi va xatolik"
       },
       "correct": "C",
-      "explanation": "2.8-jadval 4-qatorida foydalanuvchi 2–3 ta mahsulotni ochib narx, review va yetkazishni solishtiradi; pain points: yetkazish/kafolat ko‘rinmasligi, review yetishmasligi.",
+      "explanation": "Mahsulotni tanlashda xaridor 2–3 ta mahsulotni ochib narx, review va yetkazishni solishtiradi; pain points: yetkazish/kafolat ko‘rinmasligi va review yetishmasligi.",
       "source": "II bob, 2.4 (2.8-jadval)"
     },
     {
@@ -218,15 +218,15 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "medium",
-      "question": "2.8-jadvalda 7-bosqich (To‘lovni amalga oshirish) dagi foydalanuvchi qaror/fikri qanday yozilgan?",
+      "question": "«To‘lovni amalga oshirish» bosqichida foydalanuvchining asosiy qaror/fikri (Decision) nimaga qaratilgan bo‘ladi?",
       "options": {
-        "A": "«Sayt ishonchlimi? tez ishlaydimi?»",
-        "B": "«To‘lov xavfsizmi? muammo bo‘lmaydimi?»",
-        "C": "«Kerakli mahsulotni tez topa olamanmi?»",
-        "D": "«Buyurtmam qachon yetib keladi?»"
+        "A": "«Sayt ishonchlimi va sahifalari tez ishlaydimi?»",
+        "B": "«To‘lov xavfsizmi va muammo bo‘lmaydimi?»",
+        "C": "«Kerakli mahsulotni qidiruvdan tez topa olamanmi?»",
+        "D": "«Buyurtmam qachon va qayerga yetib keladi?»"
       },
       "correct": "B",
-      "explanation": "2.8-jadval 7-qatorida «Decision» ustunida «To‘lov xavfsizmi? muammo bo‘lmaydimi?» savoli berilgan.",
+      "explanation": "To‘lov usulini tanlab tasdiqlash paytida foydalanuvchining asosiy savoli — «To‘lov xavfsizmi? muammo bo‘lmaydimi?».",
       "source": "II bob, 2.4 (2.8-jadval)"
     },
     {
@@ -234,15 +234,15 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "hard",
-      "question": "User Journey Map amaliy topshiriqlarida qaysi uchta vazifani bajarish so‘ralgan?",
+      "question": "O‘z loyihasi uchun User Journey Map yaratishni boshlayotgan dizayner qaysi uchta asosiy vazifani ketma-ket bajarishi kerak?",
       "options": {
         "A": "Persona aniqlash, asosiy maqsadni belgilash, bosqichlarni ketma-ket yozish",
         "B": "HTML/CSS kod yozish, JavaScript ulash va saytni internetga joylashtirish",
         "C": "Rang palitrasini tanlash, shrift juftlash va ikonka to‘plami chizish",
-        "D": "Server sozlash, domen sotib olish va reklama byudjetini hisoblab chiqish"
+        "D": "Savdo rejasini tuzish, chegirmalarni hisoblash va reklama joylashtirish"
       },
       "correct": "A",
-      "explanation": "Amaliy topshiriqlar: 1) foydalanuvchi personasini aniqlash, 2) asosiy maqsadini belgilash, 3) jarayon bosqichlarini ketma-ket yozib chiqish.",
+      "explanation": "User Journey Map tuzishda avval foydalanuvchi personasi aniqlanadi, so‘ng asosiy maqsadi belgilanadi va jarayon bosqichlari ketma-ket yozib chiqiladi.",
       "source": "II bob, 2.4 (Amaliy topshiriqlar)"
     },
     {
@@ -250,7 +250,7 @@
       "variant": 2,
       "type": "comparison",
       "difficulty": "easy",
-      "question": "2.8-jadvaldagi «Action» va «Decision» ustunlari o‘zaro nimasi bilan farqlanadi?",
+      "question": "User Journey jadvalidagi «Action» va «Decision» ustunlari o‘zaro nimasi bilan farqlanadi?",
       "options": {
         "A": "Action sayt xatosini sanaydi, Decision esa foydalanuvchi yoshini ko‘rsatadi",
         "B": "Action to‘lov kodini yozadi, Decision esa reklama bannerini almashtiradi",
@@ -258,7 +258,7 @@
         "D": "Action amaliy harakatni, Decision shu paytdagi fikr va savolni ifodalaydi"
       },
       "correct": "D",
-      "explanation": "2.8-jadvalda Action ustunida foydalanuvchi nima qilishi, Decision ustunida esa uning shu bosqichdagi qarori/fikri (savoli) yoziladi.",
+      "explanation": "Action foydalanuvchi bevosita nima qilishini, Decision esa o‘sha paytdagi fikri va qabul qilayotgan qarorini (savolini) ifodalaydi.",
       "source": "II bob, 2.4 (2.8-jadval)"
     },
     {
@@ -266,15 +266,15 @@
       "variant": 2,
       "type": "comparison",
       "difficulty": "medium",
-      "question": "2.8-jadvalda 1-bosqich bilan 8-bosqichdagi foydalanuvchi savollari (Decision) qanday farqlanadi?",
+      "question": "«Muammoni anglash» bilan «Yakuniy natijani ko‘rish» bosqichlaridagi foydalanuvchi savollari (Decision) qanday farqlanadi?",
       "options": {
-        "A": "1-bosqichda tracking so‘raladi, 8-bosqichda to‘lov xavfsizligi tekshiriladi",
-        "B": "1-bosqichda tezlik so‘raladi, 8-bosqichda savatchadagi miqdor tekshiriladi",
-        "C": "1-bosqichda filtr izlanadi, 8-bosqichda mahsulot narxi solishtirib chiqiladi",
-        "D": "1-bosqichda qayerdan olish, 8-bosqichda buyurtma qachon kelishi so‘raladi"
+        "A": "Birinchisida tracking so‘raladi, oxirgisida to‘lov xavfsizligi tekshiriladi",
+        "B": "Birinchisida tezlik so‘raladi, oxirgisida savatchadagi miqdor tekshiriladi",
+        "C": "Birinchisida filtr izlanadi, oxirgisida mahsulot narxi solishtirib chiqiladi",
+        "D": "Birinchisida qayerdan olish, oxirgisida buyurtma qachon kelishi so‘raladi"
       },
       "correct": "D",
-      "explanation": "1-bosqich savoli: «Qaerdan tez va ishonchli olsam bo‘ladi?»; 8-bosqich savoli: «Buyurtmam qachon keladi?».",
+      "explanation": "Muammoni anglashda «Qayerdan tez va ishonchli olsam bo‘ladi?», yakuniy natijada esa «Buyurtmam qachon keladi?» degan savol beriladi.",
       "source": "II bob, 2.4 (2.8-jadval)"
     },
     {
@@ -282,15 +282,15 @@
       "variant": 2,
       "type": "comparison",
       "difficulty": "hard",
-      "question": "2.8-jadvalda 3-bosqich (Qidirish) va 4-bosqich (Tanlash) harakatlari qaysi jihatdan farq qiladi?",
+      "question": "«Mahsulotni qidirish» va «Mahsulotni tanlash» bosqichlaridagi harakatlar qaysi jihatdan farq qiladi?",
       "options": {
-        "A": "3-bosqichda nom/filtr bilan izlanadi, 4-bosqichda 2–3 mahsulot solishtiriladi",
-        "B": "3-bosqichda to‘lov tasdiqlanadi, 4-bosqichda esa manzil maydoni to‘ldiriladi",
-        "C": "3-bosqichda savat tekshiriladi, 4-bosqichda esa sayt havolasi bosib ochiladi",
+        "A": "Qidirishda nom/filtr bilan izlanadi, tanlashda 2–3 mahsulot solishtiriladi",
+        "B": "Qidirishda to‘lov tasdiqlanadi, tanlashda esa manzil maydoni to‘ldiriladi",
+        "C": "Qidirishda savat tekshiriladi, tanlashda esa sayt havolasi bosib ochiladi",
         "D": "Ikkala bosqichda ham faqat buyurtma raqamini kuzatish amali bajariladi"
       },
       "correct": "A",
-      "explanation": "3-bosqichda qidiruvga nom yozilib kategoriya va filtr/sort ishlatiladi; 4-bosqichda esa 2–3 ta mahsulot kartasi ochilib narx, review va yetkazish solishtiriladi.",
+      "explanation": "Qidirishda qidiruv maydoni, kategoriya va filtr/sort ishlatiladi; tanlashda esa 2–3 ta mahsulot kartasi ochilib narx, review va yetkazish solishtiriladi.",
       "source": "II bob, 2.4 (2.8-jadval)"
     },
     {
@@ -298,15 +298,15 @@
       "variant": 2,
       "type": "case",
       "difficulty": "medium",
-      "question": "Mijoz havola orqali bosh sahifaga kirdi, ammo sahifa sekin yuklanib reklama bannerlari ko‘pligidan menyuni tushunmadi. Bu qaysi bosqich?",
+      "question": "Mijoz havola orqali bosh sahifaga kirdi, ammo sahifa sekin yuklanib reklama bannerlari ko‘pligidan menyuni tushunmadi. Bu qaysi bosqich muammosi?",
       "options": {
-        "A": "1-bosqich — Muammoni anglash (mahsulot sifatiga shubha)",
-        "B": "2-bosqich — Saytga kirish (yuklanish, reklama va menyu)",
-        "C": "6-bosqich — Checkout (ortiqcha kiritish maydonlari)",
-        "D": "8-bosqich — Yakuniy natija (tracking ko‘rinmasligi)"
+        "A": "Muammoni anglash (mahsulot sifatiga shubha)",
+        "B": "Saytga kirish (yuklanish, reklama va menyu)",
+        "C": "Checkout (ortiqcha kiritish maydonlari)",
+        "D": "Yakuniy natija (tracking ko‘rinmasligi)"
       },
       "correct": "B",
-      "explanation": "2.8-jadval 2-qatorida («Saytga kirish») pain points: sayt sekin yuklanishi, reklama ko‘pligi va menyu tushunarsizligi.",
+      "explanation": "Saytning sekin yuklanishi, reklama ko‘pligi va menyu tushunarsizligi «Saytga kirish» bosqichidagi pain points hisoblanadi.",
       "source": "II bob, 2.4 (2.8-jadval)"
     },
     {
@@ -314,16 +314,144 @@
       "variant": 2,
       "type": "case",
       "difficulty": "hard",
-      "question": "Buyurtmani rasmiylashtirishda ortiqcha maydonlar va qayta-qayta tasdiqlash xaridorlarni charchatmoqda. 2.8-jadvalga ko‘ra bu qaysi bosqichda yozilgan?",
+      "question": "Buyurtmani rasmiylashtirishda ortiqcha maydonlar va qayta-qayta tasdiqlash xaridorlarni charchatmoqda. Bu qaysi bosqich muammosi?",
       "options": {
-        "A": "3-bosqich — Mahsulotni qidirish (qidiruv natijalari ko‘pligi)",
-        "B": "4-bosqich — Mahsulotni tanlash (yetkazish va kafolat yashiringani)",
-        "C": "6-bosqich — Buyurtmani rasmiylashtirish (Checkout uzunligi)",
-        "D": "7-bosqich — To‘lovni amalga oshirish (to‘lov oynasi xatoligi)"
+        "A": "Mahsulotni qidirish (qidiruv natijalari ko‘pligi)",
+        "B": "Mahsulotni tanlash (yetkazish va kafolat yashiringani)",
+        "C": "Buyurtmani rasmiylashtirish (Checkout uzunligi)",
+        "D": "To‘lovni amalga oshirish (to‘lov oynasi xatoligi)"
       },
       "correct": "C",
-      "explanation": "2.8-jadval 6-qatorida («Buyurtmani rasmiylashtirish — Checkout») pain points: checkout uzunligi, ortiqcha maydonlar va qayta-qayta tasdiqlash.",
+      "explanation": "Checkout uzunligi, ortiqcha maydonlar va qayta-qayta tasdiqlash «Buyurtmani rasmiylashtirish (Checkout)» bosqichidagi pain points qatoriga kiradi.",
       "source": "II bob, 2.4 (2.8-jadval)"
+    },
+    {
+      "id": "b2-t2.4-v3-01",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "User Flow blok-sxemasida to‘rtburchak, romb va o‘qlar mos ravishda nimani ifodalaydi?",
+      "options": {
+        "A": "Ekranlar, shartli qaror nuqtalari (Ha / Yo‘q) va harakat yo‘nalishi",
+        "B": "Ranglar palitrasi, reklama bannerlari va foydalanuvchi hissiyotlari",
+        "C": "Shartli qaror nuqtalari, ekranlar va sahifaning yuklanish tezligi",
+        "D": "Foydalanuvchi profili, to‘lov summasi va buyurtma yetkazish manzili"
+      },
+      "correct": "A",
+      "explanation": "User Flow’da to‘rtburchaklar ekranlarni, romblar qaror qabul qilish shartlarini (Ha / Yo‘q), o‘qlar esa harakat yo‘nalishini bildiradi.",
+      "source": "AXV 9-sinf, 4-dars"
+    },
+    {
+      "id": "b2-t2.4-v3-02",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "User Flow tuzishdagi «Happy Path» atamasi nimani anglatadi?",
+      "options": {
+        "A": "Internet uzilganda yoki xatolik chiqqanda ochiladigan zaxira sahifa yo‘lini",
+        "B": "Foydalanuvchining to‘siqlarsiz, eng ideal va qisqa harakat yo‘lini",
+        "C": "Dizaynerning loyiha ranglari va rasmlarini tanlab chiqish tartibini",
+        "D": "Foydalanuvchi ilovadan norozi bo‘lib uni o‘chirib tashlash bosqichini"
+      },
+      "correct": "B",
+      "explanation": "Happy Path — foydalanuvchi hech qanday muammosiz to‘g‘ri maqsadga yetib boradigan eng ideal va qisqa asosiy yo‘ldir.",
+      "source": "AXV 9-sinf, 4-dars"
+    },
+    {
+      "id": "b2-t2.4-v3-03",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "User Flow’da qadamlar sonini kamaytirish nima sababdan muhim oltin qoida hisoblanadi?",
+      "options": {
+        "A": "Qadamlar kam bo‘lsa, ilovaning ranglari va shriftlari chiroyliroq ko‘rinadi",
+        "B": "Har bir qo‘shimcha qadam dizayner uchun dastur kodini ikki barobar oshiradi",
+        "C": "Ortiqcha bosish foydalanuvchilarning 10–20 foizini yo‘qotishga olib keladi",
+        "D": "Qadamlar soni qancha kam bo‘lsa, shuncha ko‘p reklama banneri sig‘adi"
+      },
+      "correct": "C",
+      "explanation": "Har bir qo‘shimcha bosqich yoki ortiqcha bosish (click) foydalanuvchilarning 10–20 foizini yo‘qotishga olib kelishi sababli yo‘lni qisqartirish va «tupik» holatlardan qochish zarur.",
+      "source": "AXV 9-sinf, 4-dars"
+    },
+    {
+      "id": "b2-t2.4-v3-04",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "hard",
+      "question": "Yaxshi ishlab chiqilgan User Flow tufayli foydalanuvchi amal bajarayotganda ortiqcha o‘ylanib qolmasligi UX’da qanday qoida deb ataladi?",
+      "options": {
+        "A": "«1-Click Ordering» — bir bosishda avtomatik to‘lovni tasdiqlash qoidasi",
+        "B": "«Touchpoint Map» — brend bilan muloqot nuqtalarini sanash qoidasi",
+        "C": "«Edge Case Rule» — kutilmagan xatoliklarni ko‘paytirish qoidasi",
+        "D": "«Don’t Make Me Think» — meni o‘ylashga majbur qilma qoidasi"
+      },
+      "correct": "D",
+      "explanation": "Sodda va mantiqiy User Flow foydalanuvchini ortiqcha o‘ylanmasdan amal bajarishga olib keladi — bu UX’da «Don’t Make Me Think» (Meni o‘ylashga majbur qilma) qoidasi deyiladi.",
+      "source": "AXV 9-sinf, 4-dars"
+    },
+    {
+      "id": "b2-t2.4-v3-05",
+      "variant": 3,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "Customer Journey Map (CJM) bilan odatiy User Flow o‘rtasidagi asosiy farq nimada?",
+      "options": {
+        "A": "CJM faqat ekran shakllarini chizadi, User Flow esa hissiyotni o‘lchaydi",
+        "B": "CJM faqat dasturlash bosqichida, User Flow esa sotuvdan keyin tuziladi",
+        "C": "Ikkala vosita ham faqat shartli romblar yordamida bir xil sxema chizadi",
+        "D": "User Flow blok-sxema, CJM esa to‘liq hissiy sayohat xaritasi"
+      },
+      "correct": "D",
+      "explanation": "User Flow ekranlar, tugmalar va qaror nuqtalarining blok-sxemasidir; CJM esa foydalanuvchining tanishuvdan foydalanishgacha bo‘lgan to‘liq hissiy sayohati va og‘riq nuqtalarini ko‘rsatadi.",
+      "source": "AXV 9-sinf, 4-dars"
+    },
+    {
+      "id": "b2-t2.4-v3-06",
+      "variant": 3,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "User Flow’dagi «Happy Path» bilan «Edge Cases» (kutilmagan holatlar) nimasi bilan farqlanadi?",
+      "options": {
+        "A": "Happy Path ideal yo‘lni, Edge Cases esa xato shartlarini beradi",
+        "B": "Happy Path xatolik holatlarini, Edge Cases esa eng qisqa asosiy yo‘lni beradi",
+        "C": "Happy Path romb shaklida, Edge Cases esa faqat o‘qlar yordamida chiziladi",
+        "D": "Ikkala tushuncha ham faqat CJM dagi mijoz shikoyatlarini sanab chiqadi"
+      },
+      "correct": "A",
+      "explanation": "Happy Path foydalanuvchi to‘siqsiz boradigan asosiy yo‘ldir; Edge Cases esa parol unutish, internet uzilishi yoki tovar qolmasligi kabi shartli kutilmagan holatlardir.",
+      "source": "AXV 9-sinf, 4-dars"
+    },
+    {
+      "id": "b2-t2.4-v3-07",
+      "variant": 3,
+      "type": "case",
+      "difficulty": "easy",
+      "question": "Onlayn test ilovasi User Flow’ida «Barcha savollarga javob berildimi? (Ha / Yo‘q)» tekshiruvi qo‘yilmoqda. U qaysi shakl bilan belgilanadi?",
+      "options": {
+        "A": "To‘rtburchak — alohida yangi ekran sifatida",
+        "B": "Romb — shartli qaror nuqtasi sifatida",
+        "C": "Doira — yakuniy muvaffaqiyat natijasi sifatida",
+        "D": "O‘q — harakatning yagona yo‘nalishi sifatida"
+      },
+      "correct": "B",
+      "explanation": "Ha yoki Yo‘q javobiga qarab yo‘nalishni ikkiga ajratadigan shartli tarmoqlanish nuqtasi User Flow’da romb (Decision Node) bilan chiziladi.",
+      "source": "AXV 9-sinf, 4-dars"
+    },
+    {
+      "id": "b2-t2.4-v3-08",
+      "variant": 3,
+      "type": "case",
+      "difficulty": "medium",
+      "question": "Taksi ilovasida «Haydovchi topilmadi» xabaridan keyin foydalanuvchilar hafsalasi pir bo‘lib ilovani yopmoqda. CJM asosida qaysi yechim bu og‘riq nuqtasini kamaytiradi?",
+      "options": {
+        "A": "Ilovaga kirishda qo‘shimcha ro‘yxatdan o‘tish oynalarini ko‘paytirib qo‘yish",
+        "B": "«Haydovchi topilmadi» yozuvini kichraytirib ekran burchagiga yashirib qo‘yish",
+        "C": "Foydalanuvchiga boshqa tariflar yoki taxminiy kutish vaqtini taklif qilish",
+        "D": "Xatolik xabaridan keyin foydalanuvchini darhol bosh sahifaga qaytarib yuborish"
+      },
+      "correct": "C",
+      "explanation": "CJM’da aniqlangan bunday og‘riq nuqtasida dizayner foydalanuvchini yo‘qotmaslik uchun boshqa tariflar yoki kutish vaqtini taklif qilishi maqsadga muvofiq.",
+      "source": "AXV 9-sinf, 4-dars"
     }
   ]
 }

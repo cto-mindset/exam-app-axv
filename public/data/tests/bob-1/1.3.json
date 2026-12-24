@@ -10,7 +10,7 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "easy",
-      "question": "1.3-mavzuda interfeys dizaynining qaysi uchta asosiy tamoyili o‘rganiladi?",
+      "question": "Sifatli interfeys dizaynining uchta asosiy tamoyili qaysi qatorda to‘g‘ri ko‘rsatilgan?",
       "options": {
         "A": "Usability, accessibility va simplicity tamoyillari",
         "B": "Marketing, animatsiya va reklama tamoyillari",
@@ -18,7 +18,7 @@
         "D": "Rangli bannerlar, pop-up oynalar va bezak tamoyillari"
       },
       "correct": "A",
-      "explanation": "1.3-mavzuda foydalanishga yaroqlilik (usability), qulaylik (accessibility) va oddiylik (simplicity) asosiy tamoyillar sifatida ko‘rib chiqiladi.",
+      "explanation": "Interfeys dizaynining uch asosiy tamoyili: foydalanishga yaroqlilik (usability), qulaylik (accessibility) va oddiylik (simplicity).",
       "source": "I bob, 1.3 (Sarlavha, 2–4-bosqichlar)"
     },
     {
@@ -26,7 +26,7 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "easy",
-      "question": "1-bosqichga ko‘ra, tahlil va o‘zgartirishlar olib borish uchun online do‘kondan qaysi sahifalar tanlanishi mumkin?",
+      "question": "Online do‘kon interfeysini tahlil qilishda birinchi navbatda qaysi turdagi asosiy sahifalar tanlanadi?",
       "options": {
         "A": "Faqat server sozlamalari va ma’lumotlar bazasi oynasi",
         "B": "Bosh sahifa, mahsulotlar ro‘yxati yoki mahsulot tafsilotlari",
@@ -34,7 +34,7 @@
         "D": "Xodimlarning oylik maosh jadvali va davomat bo‘limi"
       },
       "correct": "B",
-      "explanation": "1-bosqichda bitta asosiy sahifa — masalan, bosh sahifa, mahsulotlar ro‘yxati sahifasi yoki mahsulot tafsilotlari sahifasi tanlanishi ko‘rsatilgan.",
+      "explanation": "Interfeys tahlili va o‘zgartirishlari uchun bosh sahifa, mahsulotlar ro‘yxati yoki mahsulot tafsilotlari kabi bitta asosiy sahifa tanlanadi.",
       "source": "I bob, 1.3 (1-bosqich)"
     },
     {
@@ -42,7 +42,7 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "medium",
-      "question": "2-bosqichda foydalanishga yaroqlilik (Usability) ni tekshirishda quyidagilardan qaysi biri baholanadi?",
+      "question": "Foydalanishga yaroqlilik (Usability) ni tekshirishda quyidagilardan qaysi biri baholanadi?",
       "options": {
         "A": "Rasmlarga qisqa alt text yozilgani va ekran diktorida o‘qilishi",
         "B": "Sahifadagi reklama bannerlarining umumiy daromad keltirishi",
@@ -50,7 +50,7 @@
         "D": "Matn shriftlarining faqat dekorativ va murakkab ko‘rinishi"
       },
       "correct": "C",
-      "explanation": "2-bosqichda foydalanuvchi mahsulotni qanchalik tez topishi, savatga qo‘shish tugmasi aniq ko‘rinishi va navigatsiya (menu, filterlar, qidiruv) tushunarliligi tekshiriladi.",
+      "explanation": "Usability tekshiruvida foydalanuvchi mahsulotni qanchalik tez topishi, savatga qo‘shish tugmasi aniq ko‘rinishi va navigatsiya (menu, filterlar, qidiruv) tushunarliligi baholanadi.",
       "source": "I bob, 1.3 (2-bosqich)"
     },
     {
@@ -58,7 +58,7 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "medium",
-      "question": "3-bosqichda qulaylik (Accessibility) ni baholashda qaysi mezonlar tekshirib chiqiladi?",
+      "question": "Qulaylik (Accessibility) tamoyilini baholashda qaysi mezonlar tekshirib chiqiladi?",
       "options": {
         "A": "Filterlar soni haddan tashqari ko‘pligi va menyu qisqartirilgani",
         "B": "Barcha sahifalarda bir xil narx va chegirma belgilab qo‘yilgani",
@@ -66,7 +66,7 @@
         "D": "Matn o‘lchami, ranglar kontrasti, klaviatura boshqaruvi va alt text"
       },
       "correct": "D",
-      "explanation": "3-bosqichda matnlar kattaligi va o‘qilishi, ranglar kontrasti, tugmalarning klaviatura orqali bosilishi va rasmlarga alt text berilgani tekshiriladi.",
+      "explanation": "Accessibility baholashida matnlarning kattaligi va o‘qilishi, ranglar kontrasti, tugmalarning klaviatura orqali bosilishi va rasmlarga alt text berilgani tekshiriladi.",
       "source": "I bob, 1.3 (3-bosqich)"
     },
     {
@@ -74,15 +74,15 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "hard",
-      "question": "1.1-jadvalda (Muammolar ro‘yxati) «Foydalanishga yaroqlilik» qatori bo‘yicha qaysi kamchilik qayd etilgan?",
+      "question": "Online do‘kon sahifasida «savatga qo‘shish tugmasi pastda va sezilmaydi» degan kamchilik qaysi tamoyilga tegishli?",
       "options": {
-        "A": "Matn rangi sahifa foni bilan yetarlicha mos kelmaydi",
-        "B": "Filterlar soni juda ko‘p va tushunarsiz joylashtirilgan",
-        "C": "Rasmlarda qisqa izoh (alt text) umuman mavjud emas",
-        "D": "Savatga qo‘shish tugmasi pastda va sezilmaydi"
+        "A": "Qulaylik (Accessibility) — klaviatura boshqaruvi yo‘qligiga",
+        "B": "Oddiylik (Simplicity) — reklama bannerlari ko‘pligiga",
+        "C": "Qulaylik (Accessibility) — rasmlarda alt text yetishmasligiga",
+        "D": "Foydalanishga yaroqlilik (Usability) — tugma sezilmasligiga"
       },
       "correct": "D",
-      "explanation": "1.1-jadvalga ko‘ra, «Foydalanishga yaroqlilik» bo‘yicha aniqlangan muammo: «Savatga qo‘shish tugmasi pastda va sezilmaydi».",
+      "explanation": "Asosiy tugmaning pastda va sezilmay turishi foydalanuvchining harakatini qiyinlashtiradi, shuning uchun u Foydalanishga yaroqlilik (Usability) kamchiligi hisoblanadi.",
       "source": "I bob, 1.3 (1.1-jadval)"
     },
     {
@@ -90,7 +90,7 @@
       "variant": 1,
       "type": "comparison",
       "difficulty": "easy",
-      "question": "1.3-mavzuga ko‘ra, Usability (2-bosqich) bilan Accessibility (3-bosqich) tekshiruvi nimasi bilan farqlanadi?",
+      "question": "Interfeys tahlilida Usability bilan Accessibility tekshiruvi nimasi bilan farqlanadi?",
       "options": {
         "A": "Usability rang kontrastini, Accessibility esa filterlar ko‘pligini ko‘radi",
         "B": "Usability keraksiz bannerni, Accessibility esa eskiz chizishni baholaydi",
@@ -106,12 +106,12 @@
       "variant": 1,
       "type": "comparison",
       "difficulty": "medium",
-      "question": "Accessibility (3-bosqich) bilan Simplicity (4-bosqich) o‘rtasidagi asosiy farq qaysi javobda keltirilgan?",
+      "question": "Accessibility bilan Simplicity tamoyillari o‘rtasidagi asosiy farq qaysi javobda keltirilgan?",
       "options": {
-        "A": "Accessibility kodni tekshirib beradi, Simplicity esa server tezligini qayta o‘lchaydi",
+        "A": "Accessibility kodni tekshiradi, Simplicity esa server tezligini qayta o‘lchaydi",
         "B": "Accessibility alt text va kontrastga, Simplicity keraksiz elementlarni yo‘qotishga qaraydi",
-        "C": "Accessibility filterlarni ko‘paytiradi, Simplicity esa ranglarni qoraytirib qo‘yishni ko‘radi",
-        "D": "Accessibility qog‘ozda eskiz chizadi, Simplicity esa topilgan muammolarni jadvalga yozadi"
+        "C": "Accessibility filterlarni ko‘paytiradi, Simplicity esa ranglarni qoraytirib qo‘yadi",
+        "D": "Accessibility qog‘ozda eskiz chizadi, Simplicity esa muammolarni jadvalga yozadi"
       },
       "correct": "B",
       "explanation": "Accessibility o‘qilishi oson matn, kontrast, klaviatura va alt textni baholaydi; Simplicity esa ortiqcha banner, keraksiz matn va chalg‘ituvchi elementlarni aniqlaydi.",
@@ -122,15 +122,15 @@
       "variant": 1,
       "type": "comparison",
       "difficulty": "hard",
-      "question": "Amaliy qismdagi 5-bosqich bilan 6-bosqich natijalari qanday farqlanadi?",
+      "question": "Interfeys auditida muammolarni ro‘yxatga olish bilan takomillashtirish yechimlarini ishlab chiqish qanday farqlanadi?",
       "options": {
-        "A": "5-bosqichda muammolar jadvalga yoziladi, 6-bosqichda yechimlar taklif qilinadi",
-        "B": "5-bosqichda Wireframe chiziladi, 6-bosqichda asosiy sahifa tanlab olinadi",
-        "C": "5-bosqichda ranglar o‘zgartiriladi, 6-bosqichda foydalanuvchi so‘rovi olinadi",
-        "D": "Ikkala bosqichda ham faqat rasmlarga qisqa alt text qo‘shib chiqiladi"
+        "A": "Ro‘yxatda kamchiliklar qayd etiladi, yechimlarda aniq o‘zgarishlar taklif qilinadi",
+        "B": "Ro‘yxatda Wireframe chiziladi, yechimlarda esa asosiy sahifa tanlab olinadi",
+        "C": "Ro‘yxatda ranglar o‘zgartiriladi, yechimlarda foydalanuvchi so‘rovi o‘tkaziladi",
+        "D": "Ikkala ishda ham faqat rasmlarga qisqa alt text qo‘shib chiqish bilan cheklaniladi"
       },
       "correct": "A",
-      "explanation": "5-bosqichda barcha topilgan kamchiliklar jadvalga qisqa va aniq qayd etiladi; 6-bosqichda esa har bir muammo uchun takomillashtirish yechimi ishlab chiqiladi.",
+      "explanation": "Avval barcha topilgan kamchiliklar qisqa va aniq jadvalga qayd etiladi, so‘ng har bir muammo uchun takomillashtirish yechimi ishlab chiqiladi.",
       "source": "I bob, 1.3 (5–6-bosqichlar)"
     },
     {
@@ -138,15 +138,15 @@
       "variant": 1,
       "type": "case",
       "difficulty": "medium",
-      "question": "Saytda och kulrang matn oq fonda yozilgani uchun uni o‘qish ko‘zga og‘irlik qilmoqda. 1.3-mavzuga ko‘ra bu qaysi tamoyilning buzilishi?",
+      "question": "Saytda och kulrang matn oq fonda yozilgani uchun uni o‘qish ko‘zga og‘irlik qilmoqda. Bu qaysi tamoyilning buzilishi?",
       "options": {
         "A": "Oddiylik (Simplicity) — sahifada reklama bannerlari juda ko‘pligi",
         "B": "Foydalanishga yaroqlilik — qidiruv paneli umuman mavjud emasligi",
-        "C": "Tadqiqot bosqichi — foydalanuvchi bilan intervyu o‘tkazilmagani",
+        "C": "Tadqiqot jarayoni — foydalanuvchi bilan intervyu o‘tkazilmagani",
         "D": "Qulaylik (Accessibility) — ranglar kontrasti yetarli emasligi"
       },
       "correct": "D",
-      "explanation": "3-bosqich va 1.1-jadvalga ko‘ra, matn rangi fon bilan mos kelmasligi va kontrastning ko‘zga noqulayligi Accessibility (Qulaylik) tamoyiliga oid muammodir.",
+      "explanation": "Matn rangining fon bilan mos kelmasligi va kontrastning ko‘zga noqulayligi Accessibility (Qulaylik) tamoyiliga oid muammodir.",
       "source": "I bob, 1.3 (3-bosqich, 1.1-jadval)"
     },
     {
@@ -154,15 +154,15 @@
       "variant": 1,
       "type": "case",
       "difficulty": "hard",
-      "question": "Sahifada bir xil vazifani bajaruvchi uchta tugma, ortiqcha bannerlar va tushunarsiz filterlar bor. 4- va 6-bosqichlarga ko‘ra qanday chora ko‘riladi?",
+      "question": "Sahifada bir xil vazifani bajaruvchi uchta tugma, ortiqcha bannerlar va tushunarsiz filterlar bor. Interfeysni yaxshilash uchun qanday chora ko‘riladi?",
       "options": {
         "A": "Bannerlar hajmini kattalashtirib, sahifaga yana ikkita filter qo‘shish",
         "B": "Matn shriftini kichraytirib, barcha tugmalarni sahifa pastiga tushirish",
-        "C": "Simplicity bo‘yicha qayd etib, keraksiz elementlarni olib tashlash",
-        "D": "Bu muammoni chetlab o‘tib, faqat rasmlarga qisqa alt text yozib qo‘yish"
+        "C": "Simplicity muammosi sifatida belgilab, keraksiz elementlarni olib tashlash",
+        "D": "Bu holatni o‘zgartirmasdan, faqat rasmlarga qisqa alt text yozib qo‘yish"
       },
       "correct": "C",
-      "explanation": "4-bosqichda ortiqcha bannerlar, bir vazifali bir nechta tugmalar va ko‘p filterlar Simplicity muammosi sifatida belgilanadi; 6-bosqichda keraksiz elementlar olib tashlanib sahifa soddalashtiriladi.",
+      "explanation": "Ortiqcha bannerlar, bir vazifali bir nechta tugmalar va ko‘p filterlar Simplicity muammosi hisoblanadi; ularni olib tashlab sahifa soddalashtiriladi.",
       "source": "I bob, 1.3 (4- va 6-bosqichlar)"
     },
     {
@@ -170,15 +170,15 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "easy",
-      "question": "1.3-mavzuning «Dasturiy vositalar» ro‘yxatida qaysi dasturlar ko‘rsatilgan?",
+      "question": "Interfeys sahifasini uch tamoyil bo‘yicha tahlil qilish va eskiz chizishda qaysi dasturlar to‘plami eng mos keladi?",
       "options": {
-        "A": "Figma yoki FigJam, Google Docs / Word, Miro yoki Canva, PDF ko‘ruvchi",
-        "B": "Visual Studio Code, Node.js, Git va PostgreSQL dasturlash muhiti vositalari",
-        "C": "Adobe Premiere Pro, After Effects, Audition va Media Encoder dasturlari",
-        "D": "AutoCAD, SketchUp, Revit va 3ds Max me’moriy modellashtirish dasturlari"
+        "A": "Figma yoki FigJam, Google Docs / Word, Miro yoki Canva",
+        "B": "Visual Studio Code, Node.js, Git va PostgreSQL vositalari",
+        "C": "Adobe Premiere Pro, After Effects va Audition dasturlari",
+        "D": "AutoCAD, SketchUp, Revit va 3ds Max dasturlari"
       },
       "correct": "A",
-      "explanation": "1.3-mavzuning dasturiy vositalari ro‘yxatiga Figma yoki FigJam, Google Docs / Word, Miro yoki Canva va PDF ko‘ruvchi kiritilgan.",
+      "explanation": "Interfeys tahlili, muammolarni yozish va qayta dizayn eskizini yaratishda Figma/FigJam, Google Docs/Word va Miro/Canva ishlatiladi.",
       "source": "I bob, 1.3 (Kerakli vositalar)"
     },
     {
@@ -186,7 +186,7 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "easy",
-      "question": "4-bosqichda Oddiylik (Simplicity) ni tahlil qilish jarayonida qaysi elementlar aniqlanadi?",
+      "question": "Oddiylik (Simplicity) tahlili jarayonida sahifada qaysi chalg‘ituvchi elementlar aniqlanadi?",
       "options": {
         "A": "Rasmlardagi alt text yozuvlari va klaviatura yorliqlarining ishlashi",
         "B": "Ortiqcha bannerlar, keraksiz matn va bir vazifali takroriy tugmalar",
@@ -194,7 +194,7 @@
         "D": "Foydalanuvchining yoshi, kasbi va internetdan foydalanish odatlari"
       },
       "correct": "B",
-      "explanation": "4-bosqichda ortiqcha bannerlar, keraksiz matnlar yoki bir vazifani bajaruvchi bir nechta tugmalar kabi chalg‘ituvchi dizayn qismlari aniqlanadi.",
+      "explanation": "Simplicity tahlilida ortiqcha bannerlar, keraksiz matnlar yoki bir vazifani bajaruvchi bir nechta tugmalar kabi chalg‘ituvchi qismlar aniqlanadi.",
       "source": "I bob, 1.3 (4-bosqich)"
     },
     {
@@ -202,15 +202,15 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "medium",
-      "question": "1.1-jadvalda «Oddiylik» qatorida aniqlangan kamchilik qaysi javobda to‘g‘ri berilgan?",
+      "question": "Online do‘kon sahifasida «filterlar juda ko‘p va tushunarsiz» muammosi qaysi tamoyilga tegishli?",
       "options": {
-        "A": "Savatga qo‘shish tugmasi pastda va sezilmaydi",
-        "B": "Matn rangi fon bilan mos kelmaydi",
-        "C": "Filterlar juda ko‘p va tushunarsiz",
-        "D": "Sahifa mobil qurilmada sekin yuklanadi"
+        "A": "Foydalanishga yaroqlilik — tugma joylashuviga",
+        "B": "Qulaylik (Accessibility) — rang kontrastiga",
+        "C": "Oddiylik (Simplicity) — sahifadagi ortiqchalikka",
+        "D": "Qulaylik (Accessibility) — klaviatura boshqaruviga"
       },
       "correct": "C",
-      "explanation": "1.1-jadvalning 3-qatorida «Oddiylik» tamoyili bo‘yicha «Filterlar juda ko‘p va tushunarsiz» muammosi qayd etilgan.",
+      "explanation": "Filterlarning haddan tashqari ko‘p va tushunarsiz bo‘lishi foydalanuvchini chalg‘itadi, shuning uchun u Oddiylik (Simplicity) kamchiligi hisoblanadi.",
       "source": "I bob, 1.3 (1.1-jadval)"
     },
     {
@@ -218,15 +218,15 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "medium",
-      "question": "6-bosqichda takomillashtirish yechimlari sifatida qaysi o‘zgarishlar misol keltirilgan?",
+      "question": "Aniqlangan interfeys muammolarini takomillashtirish uchun qaysi yechimlar eng to‘g‘ri misol bo‘ladi?",
       "options": {
         "A": "Tugmalarni kattalashtirish, rang kontrastini kuchaytirish, sahifani soddalashtirish",
-        "B": "Ranglarni xiralashtirish, bannerlarni ko‘paytirish va matnlarni kichraytirib qo‘yish",
+        "B": "Ranglarni xiralashtirish, bannerlarni ko‘paytirish va matnlarni kichraytirish",
         "C": "Navigatsiya menyusini yashirish va filterlar sonini ikki barobar oshirib borish",
-        "D": "Asosiy tugmalarni sahifaning eng pastki qismiga ko‘chirib kichik holda joylashtirish"
+        "D": "Asosiy tugmalarni sahifaning eng pastki qismiga kichik holda joylashtirish"
       },
       "correct": "A",
-      "explanation": "6-bosqichda tugmalarni kattalashtirish, rang kontrastini kuchaytirish, keraksiz elementlarni olib tashlash va sahifani soddalashtirish kabi choralar keltirilgan.",
+      "explanation": "Muammolarni bartaraf etishda tugmalarni kattalashtirish, rang kontrastini kuchaytirish, keraksiz elementlarni olib tashlash va sahifani soddalashtirish qo‘llaniladi.",
       "source": "I bob, 1.3 (6-bosqich)"
     },
     {
@@ -234,7 +234,7 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "hard",
-      "question": "7-bosqichda qayta dizayn eskizini (Wireframe) yaratish qayerda amalga oshirilishi mumkin va uning asosiy maqsadi nima?",
+      "question": "Takomillashtirilgan sahifa uchun qayta dizayn eskizini (Wireframe) qayerda yaratish mumkin va asosiy maqsad nima?",
       "options": {
         "A": "Faqat kod muharririda bajariladi; maqsadi server tezligini oshirishdir",
         "B": "Figmada yoki qog‘ozda; maqsadi interfeysni tushunarli va qulay qilishdir",
@@ -242,7 +242,7 @@
         "D": "PowerPointda tayyorlanadi; maqsadi reklama bannerlari hajmini kengaytirishdir"
       },
       "correct": "B",
-      "explanation": "7-bosqichda soddalashtirilgan Wireframe yoki dizayn varianti Figmada yoki qog‘ozda tayyorlanishi mumkin, asosiy maqsad esa interfeysni tushunarli va qulay qilishdir.",
+      "explanation": "Soddalashtirilgan Wireframe yoki dizayn varianti Figmada yoki qog‘ozda yaratilishi mumkin; asosiy maqsad esa interfeysni tushunarli va qulay qilishdir.",
       "source": "I bob, 1.3 (7-bosqich)"
     },
     {
@@ -250,12 +250,12 @@
       "variant": 2,
       "type": "comparison",
       "difficulty": "easy",
-      "question": "Usability (2-bosqich) va Simplicity (4-bosqich) tahlilining fokuslari qanday farqlanadi?",
+      "question": "Usability va Simplicity tahlilining asosiy e’tibor markazlari qanday farqlanadi?",
       "options": {
-        "A": "Usability faqat matn shriftini, Simplicity esa faqat rasm hajmini sinchiklab ko‘rib chiqadi",
-        "B": "Usability reklama banner qo‘shadi, Simplicity esa klaviatura sinovini to‘liq o‘tkazib beradi",
+        "A": "Usability faqat matn shriftini, Simplicity esa faqat rasm hajmini ko‘rib chiqadi",
+        "B": "Usability reklama banner qo‘shadi, Simplicity esa klaviatura sinovini o‘tkazadi",
         "C": "Usability topish va bosish osonligini, Simplicity chalg‘ituvchi ortiqchalikni ko‘radi",
-        "D": "Ikkala bosqich ham faqat jadvalga ma’lumot kiritish hamda saqlash bilan cheklanadi"
+        "D": "Ikkala tamoyil ham faqat jadvalga ma’lumot kiritish hamda saqlash bilan cheklanadi"
       },
       "correct": "C",
       "explanation": "Usability navigatsiya va tugmalar tushunarliligini (mahsulotni tez topish, ikkilanmaslik), Simplicity esa keraksiz elementlar va ortiqcha matn/bannerlarni aniqlaydi.",
@@ -266,7 +266,7 @@
       "variant": 2,
       "type": "comparison",
       "difficulty": "medium",
-      "question": "1.1-jadvalga asosan qaysi juftlikda muammo va tamoyil noto‘g‘ri bog‘langan?",
+      "question": "Qaysi juftlikda interfeys muammosi va tamoyil noto‘g‘ri bog‘langan?",
       "options": {
         "A": "Savatga qo‘shish tugmasi pastda va sezilmaydi — Foydalanishga yaroqlilik",
         "B": "Matn rangi fon bilan mos kelmaydi — Qulaylik (Accessibility)",
@@ -274,7 +274,7 @@
         "D": "Matn rangi fon bilan mos kelmaydi — Oddiylik (Simplicity)"
       },
       "correct": "D",
-      "explanation": "1.1-jadvalda matn rangi fon bilan mos kelmasligi «Qulaylik» (Accessibility) qatoriga yozilgan, «Oddiylik» qatorida esa filterlar ko‘pligi keltirilgan.",
+      "explanation": "Matn rangi fon bilan mos kelmasligi «Qulaylik» (Accessibility) muammosi hisoblanadi; «Oddiylik» esa ortiqcha elementlar va ko‘p filterlarga tegishli.",
       "source": "I bob, 1.3 (1.1-jadval)"
     },
     {
@@ -282,15 +282,15 @@
       "variant": 2,
       "type": "comparison",
       "difficulty": "hard",
-      "question": "Amaliy qismdagi 6-bosqich bilan 7-bosqich mahsuli nimasi bilan ajralib turadi?",
+      "question": "Yechimlar ishlab chiqish bilan qayta dizayn eskizini yaratish natijalari nimasi bilan ajralib turadi?",
       "options": {
-        "A": "6-bosqichda yechim takliflari rejalashtiriladi, 7-bosqichda qayta dizayn eskizi chiziladi",
-        "B": "6-bosqichda asosiy sahifa tanlab olinadi, 7-bosqichda muammolar ro‘yxati jadvali tuziladi",
-        "C": "6-bosqichda foydalanuvchi intervyusi olinadi, 7-bosqichda empatiya xaritasi tayyorlanadi",
-        "D": "6-bosqichda yakuniy dastur kodi yoziladi, 7-bosqichda sayt internetga to‘liq joylashtiriladi"
+        "A": "Yechimlarda o‘zgarishlar rejalashtiriladi, eskizda yangi Wireframe chiziladi",
+        "B": "Yechimlarda asosiy sahifa tanlanadi, eskizda muammolar jadvali tuziladi",
+        "C": "Yechimlarda intervyu olinadi, eskizda empatiya xaritasi tayyorlanadi",
+        "D": "Yechimlarda dastur kodi yoziladi, eskizda sayt internetga joylashtiriladi"
       },
       "correct": "A",
-      "explanation": "6-bosqichda har bir muammo uchun yechimlar ishlab chiqilib rejalashtiriladi, 7-bosqichda esa shu o‘zgarishlar asosida soddalashtirilgan Wireframe (eskiz) yaratiladi.",
+      "explanation": "Yechim ishlab chiqishda har bir muammoga oddiy va aniq o‘zgarishlar rejalashtiriladi; qayta dizayn eskizida esa shu o‘zgarishlar asosida soddalashtirilgan Wireframe yaratiladi.",
       "source": "I bob, 1.3 (6–7-bosqichlar)"
     },
     {
@@ -298,15 +298,15 @@
       "variant": 2,
       "type": "case",
       "difficulty": "medium",
-      "question": "Foydalanuvchi tugmalarni klaviatura orqali bosa olmayapti va rasmlarda alt text yo‘q. Bu qaysi bosqich tekshiruvida aniqlanadigan kamchilik?",
+      "question": "Foydalanuvchi tugmalarni klaviatura orqali bosa olmayapti va rasmlarda alt text yo‘q. Bu qaysi tamoyil tekshiruvida aniqlanadigan kamchilik?",
       "options": {
-        "A": "1-bosqich — loyiha sahifasini tanlashda",
-        "B": "2-bosqich — foydalanishga yaroqlilikda",
-        "C": "3-bosqich — qulaylik (Accessibility) ni baholashda",
-        "D": "4-bosqich — oddiylik (Simplicity) ni tahlil qilishda"
+        "A": "Loyiha sahifasini tanlash jarayonida",
+        "B": "Foydalanishga yaroqlilik (Usability) da",
+        "C": "Qulaylik (Accessibility) ni baholashda",
+        "D": "Oddiylik (Simplicity) ni tahlil qilishda"
       },
       "correct": "C",
-      "explanation": "Tugmalar klaviatura orqali bosilishi va rasmlarga qisqa izoh (alt text) berilgani 3-bosqich — Qulaylik (Accessibility) tekshiruvida baholanadi.",
+      "explanation": "Tugmalarning klaviatura orqali bosilishi va rasmlarga qisqa izoh (alt text) berilgani Qulaylik (Accessibility) tekshiruvida baholanadi.",
       "source": "I bob, 1.3 (3-bosqich)"
     },
     {
@@ -314,16 +314,144 @@
       "variant": 2,
       "type": "case",
       "difficulty": "hard",
-      "question": "Savatga qo‘shish tugmasi pastda sezilmasligi 1.1-jadvalga qayd etildi. 6- va 7-bosqichlarga ko‘ra keyingi to‘g‘ri ketma-ketlik qaysi?",
+      "question": "Savatga qo‘shish tugmasi pastda sezilmayotgani muammolar ro‘yxatiga kiritildi. Navbatdagi to‘g‘ri ketma-ketlik qaysi?",
       "options": {
-        "A": "Muammoni jadvaldan o‘chirib tashlab, sahifaga yana qo‘shimcha reklama banner joylashtirish",
-        "B": "Tugmani menyu ichiga yashirib, 1-bosqichdan boshqa asosiy sahifani tanlab olish",
-        "C": "Rang kontrastini pasaytirib, matnlarni kichraytirish rejasini qog‘ozga yozib chiqish",
+        "A": "Muammoni ro‘yxatdan o‘chirib, sahifaga qo‘shimcha reklama banner joylashtirish",
+        "B": "Tugmani menyu ichiga yashirib, boshqa sahifani qaytadan tahlilga olish",
+        "C": "Rang kontrastini pasaytirib, matnlarni kichraytirish rejasini yozib chiqish",
         "D": "Tugmani kattalashtirish yechimini rejalashtirib, soddalashtirilgan Wireframe chizish"
       },
       "correct": "D",
-      "explanation": "5-bosqichda muammo jadvalga yozilgach, 6-bosqichda tugmani kattalashtirish kabi yechim rejalashtiriladi, 7-bosqichda esa yangi soddalashtirilgan Wireframe tayyorlanadi.",
+      "explanation": "Muammo ro‘yxatga olingach, avval tugmani kattalashtirish kabi aniq yechim rejalashtiriladi, so‘ng soddalashtirilgan Wireframe eskizi tayyorlanadi.",
       "source": "I bob, 1.3 (5–7-bosqichlar)"
+    },
+    {
+      "id": "b1-t1.3-v3-01",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "Formadagi kiritish maydonining «Disabled» (nofaol) holati foydalanuvchi uchun nima maqsadda qo‘llaniladi?",
+      "options": {
+        "A": "Oldingi shart bajarilmaguncha maydonni vaqtincha tahrirlab bo‘lmasligini bildirish uchun",
+        "B": "Foydalanuvchiga xato kiritilgan matnni darhol qizil chiziq bilan ko‘rsatish uchun",
+        "C": "Kiritiladigan matn formati bo‘yicha misolni maydon ichida xira ko‘rsatish uchun",
+        "D": "Maydonga kursor joylashganda yozishga tayyor ekanini yorqin chegara bilan ko‘rsatish uchun"
+      },
+      "correct": "A",
+      "explanation": "Disabled holat foydalanuvchi avvalgi shartni bajarmaguncha yoki ruxsatga ega bo‘lmaguncha maydon yoki tugma hozircha faol emasligini aniq ko‘rsatadi.",
+      "source": "AXV 9-sinf, 8-dars"
+    },
+    {
+      "id": "b1-t1.3-v3-02",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "Nima uchun kiritish maydonida faqat «Placeholder» matnini qoldirib, «Label» yozuvidan voz kechish noto‘g‘ri?",
+      "options": {
+        "A": "Placeholder matni aksariyat veb-brauzerlarda umuman ko‘rinmay qoladi",
+        "B": "Yozish boshlanganda Placeholder yo‘qolib, maydon vazifasi unutiladi",
+        "C": "Placeholder maydon holatini doimiy qizil xatolik ko‘rinishiga o‘tkazadi",
+        "D": "Placeholder tufayli foydalanuvchi tugmani klaviaturada bosa olmaydi"
+      },
+      "correct": "B",
+      "explanation": "Placeholder yozishni boshlaganda yo‘qolib ketadi. Chalg‘igan foydalanuvchi maydonga nima kiritayotganini unutadi, shu sababli doimiy Label bo‘lishi shart.",
+      "source": "AXV 9-sinf, 8-dars"
+    },
+    {
+      "id": "b1-t1.3-v3-03",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "Formalardan charchash (Form Fatigue) nimani anglatadi va uni kamaytirish uchun nima qilish kerak?",
+      "options": {
+        "A": "Tugma rangining xiraligi; yechim — barcha tugmalarni yorqin qizil qilish",
+        "B": "Ekranning kichikligi; yechim — barcha yozuvlarni yirikroq shriftda berish",
+        "C": "Keraksiz maydon ko‘pligidan tark etish; yechim — kamroq maydon so‘rash",
+        "D": "Parol unutilishi; yechim — ro‘yxatdan o‘tishda parolni bekor qilish"
+      },
+      "correct": "C",
+      "explanation": "Form Fatigue — haddan tashqari ko‘p va keraksiz maydonlar so‘rash sababli mijozlarning saytni tark etishidir. Kamroq maydon ko‘proq natija beradi.",
+      "source": "AXV 9-sinf, 8-dars"
+    },
+    {
+      "id": "b1-t1.3-v3-04",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "Rang ajrata olmaslik (daltonizm) xususiyatiga ega foydalanuvchilarga qulaylik yaratish uchun dizayner nimaga amal qilishi kerak?",
+      "options": {
+        "A": "Interfeysda oq va qora ranglarni butunlay o‘chirib tashlashi kerak",
+        "B": "Barcha tugmalarga bir xil yorqin sariq fon va oq matn qo‘llashi kerak",
+        "C": "Xato va muvaffaqiyat holatlarini faqat rang o‘zgarishi bilan farqlashi kerak",
+        "D": "Muhim ma’lumotni rang bilan birga matn yoki belgi bilan ifodalashi kerak"
+      },
+      "correct": "D",
+      "explanation": "Daltonizmga ega odamlar uchun muhim ma’lumotlarni faqat rang orqali emas, balki qo‘shimcha matn yoki belgi (ikonka) bilan ham ifodalash zarur.",
+      "source": "AXV 9-sinf, 11-dars"
+    },
+    {
+      "id": "b1-t1.3-v3-05",
+      "variant": 3,
+      "type": "comparison",
+      "difficulty": "easy",
+      "question": "Forma elementlari orasida Radio Button, Checkbox va Dropdown qachon qo‘llanilishi bilan farqlanadi?",
+      "options": {
+        "A": "Radio — bitta; Checkbox — bir nechta; Dropdown — uzun ro‘yxatdan bitta",
+        "B": "Radio — bir nechta; Checkbox — bitta; Dropdown — erkin matn kiritish",
+        "C": "Radio — uzun ro‘yxat; Checkbox — yuborish tugmasi; Dropdown — parol",
+        "D": "Radio — rozilik; Checkbox — faqat bitta; Dropdown — xatolik xabari"
+      },
+      "correct": "A",
+      "explanation": "Radio Button o‘zaro istisno qiluvchi bitta variantni, Checkbox bir nechta variant yoki rozilikni, Dropdown esa uzun ro‘yxatdan bitta variantni tanlashda ishlatiladi.",
+      "source": "AXV 9-sinf, 8-dars"
+    },
+    {
+      "id": "b1-t1.3-v3-06",
+      "variant": 3,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "Formada «Inline Validation» an’anaviy xatolik xabaridan qaysi jihati bilan farq qiladi?",
+      "options": {
+        "A": "Xatoni yashirib qo‘yadi va foydalanuvchiga faqat raqamli kod ko‘rsatadi",
+        "B": "Xatoni jo‘natishdan oldin maydon tagida darhol tushunarli ko‘rsatadi",
+        "C": "Formani to‘ldirishdan oldin barcha maydonlarni nofaol holatga o‘tkazadi",
+        "D": "Xatolik chiqqanda sahifani yangilab, barcha javoblarni tozalab yuboradi"
+      },
+      "correct": "B",
+      "explanation": "Inline Validation xatolikni forma jo‘natilgandan keyin emas, balki kiritish paytidayoq maydon tagida darhol, tushunarli va yordam beruvchi ohangda ko‘rsatadi.",
+      "source": "AXV 9-sinf, 8-dars"
+    },
+    {
+      "id": "b1-t1.3-v3-07",
+      "variant": 3,
+      "type": "case",
+      "difficulty": "medium",
+      "question": "Bitta ekranda o‘nlab banner, yetti xil yorqin rang va beshta bir xil rangdagi tugma joylashtirilgan. Bu qaysi ikkita qoida buzilganini ko‘rsatadi?",
+      "options": {
+        "A": "Feedback va Control tamoyillari qo‘pol ravishda buzilgan",
+        "B": "Consistency va daltonizm talablari bir vaqtda buzilgan",
+        "C": "Cognitive Load va 60-30-10 rang taqsimoti qoidasi buzilgan",
+        "D": "Inline Validation va doimiy Label qo‘yish qoidasi buzilgan"
+      },
+      "correct": "C",
+      "explanation": "Ko‘plab banner va bir xil tugmalar miyaga ortiqcha yuk (Cognitive Load) tushiradi, yetti xil yorqin rang esa 60-30-10 rang qoidasini (60% fon, 30% struktura, 10% aksent) buzadi.",
+      "source": "AXV 9-sinf, 2-dars, 11-dars"
+    },
+    {
+      "id": "b1-t1.3-v3-08",
+      "variant": 3,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Elektron pochta maydoniga noto‘g‘ri manzil kiritilganda «Xatolik! 400 Bad Request» o‘rniga qaysi mikro-matn yaxshiroq yordam beradi?",
+      "options": {
+        "A": "«Noto‘g‘ri kiritish! Dastur kiritilgan so‘rovni bajara olmadi.»",
+        "B": "«Tizim xatosi yuz berdi. Qayta urinib ko‘ring yoki chiqib keting.»",
+        "C": "«Maydon noto‘g‘ri to‘ldirildi. Texnik xatolik kodi: 400.»",
+        "D": "«Elektron pochtada @ belgisi tushib qoldi, namunani tekshiring.»"
+      },
+      "correct": "D",
+      "explanation": "Yaxshi mikro-matn texnik kod bilan qo‘rqitmaydi, balki do‘stona tarzda aniq xatoni va uni tuzatish yo‘lini ko‘rsatadi.",
+      "source": "AXV 9-sinf, 8-dars"
     }
   ]
 }

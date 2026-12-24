@@ -10,23 +10,23 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "easy",
-      "question": "2.2-mavzuda persona va empatiya xaritasini yaratish uchun qaysi dasturiy vosita ko‘rsatilgan?",
+      "question": "Persona va empatiya xaritasini yaratishdan ko‘zlangan asosiy maqsad nima?",
       "options": {
-        "A": "Microsoft Excel jadval muharriri",
-        "B": "FigJam hamkorlik taxta vositasi",
-        "C": "Adobe Premiere video muharriri",
-        "D": "Visual Studio Code kod muharriri"
+        "A": "Saytning ranglar palitrasi va shrift juftligini tez tanlab olish",
+        "B": "Foydalanuvchining ehtiyoj, muammo, fikr va his-tuyg‘ularini tushunish",
+        "C": "Dasturlash kodini optimallashtirish va sahifa tezligini oshirish",
+        "D": "Reklama bannerlari sonini kamaytirish va byudjetni rejalashtirish"
       },
       "correct": "B",
-      "explanation": "2.2-mavzuning «Dasturiy vositalar» qismida FigJam ko‘rsatilgan.",
-      "source": "II bob, 2.2 (Kerakli vositalar)"
+      "explanation": "Persona va empatiya xaritasining asosiy maqsadi foydalanuvchini yaxshiroq tushunish — uning ehtiyojlari, muammolari, fikrlari va his-tuyg‘ularini aniqlab, mos dizayn yaratishdir.",
+      "source": "II bob, 2.2 (Kirish qismi)"
     },
     {
       "id": "b2-t2.2-v1-02",
       "variant": 1,
       "type": "theory",
       "difficulty": "easy",
-      "question": "Amaliy ishning 1-bosqichida (Maqsadni aniqlash) qanday natija olinadi?",
+      "question": "Persona yaratishdan oldin maqsadni aniqlash qanday natija beradi?",
       "options": {
         "A": "Tayyor empatiya xaritasi bo‘limlari to‘liq to‘ldirilib chiqiladi",
         "B": "Barcha ishtirokchilarning so‘rovnoma ballari jadvalga qo‘shiladi",
@@ -34,7 +34,7 @@
         "D": "Foydalanuvchi profilining yakuniy rasmi va shiori tayyorlanadi"
       },
       "correct": "C",
-      "explanation": "1-bosqichda persona nima uchun yaratilayotgani va qaysi mahsulot/servis uchun tuzilishi aniqlanib, natijada persona yo‘nalishi va fokusi olinadi.",
+      "explanation": "Persona nima uchun va qaysi mahsulot/servis uchun yaratilayotganini belgilash orqali persona yo‘nalishi va fokusi aniqlanadi.",
       "source": "II bob, 2.2 (1-bosqich)"
     },
     {
@@ -42,15 +42,15 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "medium",
-      "question": "2.4-jadval (20 nafar ishtirokchi) da eng yuqori muammo ko‘rsatkichi (Qisman+Yo‘q = 14) qaysi savolda chiqqan?",
+      "question": "So‘rovnoma statistikasida «muammo ko‘rsatkichi» qaysi javoblar yig‘indisi sifatida hisoblanadi?",
       "options": {
-        "A": "Sayt qulaymi? (muammo ko‘rsatkichi: 9)",
-        "B": "Ranglar yoqdimi? (muammo ko‘rsatkichi: 6)",
-        "C": "Filtrlash va saralash (sort) qulaymi? (14)",
-        "D": "Buyurtma berish jarayoni tushunarlimi? (10)"
+        "A": "Faqat «Ha» javoblarining umumiy ishtirokchilar soniga nisbati",
+        "B": "«Ha» va «Qisman» javoblarining o‘rtacha arifmetik qiymati",
+        "C": "«Qisman» va «Yo‘q» javoblarining birgalikdagi yig‘indisi",
+        "D": "Faqat «Yo‘q» javoblarining «Ha» javoblaridan ayirilgan qoldig‘i"
       },
       "correct": "C",
-      "explanation": "2.4-jadvalda 5-savol («Filtrlash va saralash (sort) qulaymi?») uchun Qisman=8 + Yo‘q=6 = 14 eng yuqori muammo ko‘rsatkichidir.",
+      "explanation": "So‘rovnoma jadvalida muammo ko‘rsatkichi «Qisman + Yo‘q» yig‘indisi orqali aniqlanadi — bu qaysi jihatda qiyinchilik ko‘proq ekanini ko‘rsatadi.",
       "source": "II bob, 2.2 (2.4-jadval)"
     },
     {
@@ -58,7 +58,7 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "medium",
-      "question": "2.5-jadvalga ko‘ra, «Segment 1: Tezkor xaridorlar» qaysi persona turiga mos keladi?",
+      "question": "Onlayn do‘konga mobil orqali muntazam kirib, mahsulotni tez topish va tez sotib olishni istaydigan «Tezkor xaridorlar» segmenti qaysi persona turiga mos keladi?",
       "options": {
         "A": "Primary Persona (asosiy persona)",
         "B": "Secondary Persona (ikkilamchi)",
@@ -66,7 +66,7 @@
         "D": "Anti-Persona (maqsadsiz guruh)"
       },
       "correct": "A",
-      "explanation": "2.5-jadvalda «Segment 1: Tezkor xaridorlar» (24–30 yosh, o‘rta-yuqori tajriba) Primary Persona sifatida belgilangan.",
+      "explanation": "Eng ko‘p uchraydigan va loyiha uchun eng muhim segment — «Tezkor xaridorlar» — Primary Persona sifatida belgilanadi.",
       "source": "II bob, 2.2 (2.5-jadval)"
     },
     {
@@ -74,15 +74,15 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "hard",
-      "question": "2.6-rasm (Persona kartasi) da Aziza Karimovaning shiori (quote) qaysi javobda to‘g‘ri berilgan?",
+      "question": "Persona kartasidagi «shior (quote)» qismi nimani ifodalaydi?",
       "options": {
-        "A": "«Barcha chegirmalarni o‘rganib chiqib, eng arzon mahsulotni qidiraman.»",
-        "B": "«Kerakli mahsulotni tez topib, 2–3 daqiqada buyurtma bermoqchiman.»",
-        "C": "«Avval saytdagi barcha izohlarni to‘liq o‘qib, keyin qaror qilaman.»",
-        "D": "«Yetkazib berish kafolatini tekshirmasdan hech qachon to‘lov qilmayman.»"
+        "A": "Do‘konning marketing bo‘limi tayyorlagan reklama chaqirig‘ini",
+        "B": "Foydalanuvchining asosiy istagini qisqa bir gapda ochuvchi iqtibosni",
+        "C": "Saytdagi barcha chegirma va aksiyalar ro‘yxatining sarlavhasini",
+        "D": "Dizayner jamoasi uchun yozilgan texnik topshiriqning yakuniy qismini"
       },
       "correct": "B",
-      "explanation": "2.6-rasm (Persona kartasi) da Aziza Karimova shiori: «Kerakli mahsulotni tez topib, 2–3 daqiqada buyurtma bermoqchiman.»",
+      "explanation": "Persona shiori (quote) foydalanuvchining asosiy maqsadi va kutgan natijasini uning o‘z tilida qisqa bir gap bilan (masalan, «tez topib, 2–3 daqiqada buyurtma bermoqchiman») ifodalaydi.",
       "source": "II bob, 2.2 (2.6-rasm)"
     },
     {
@@ -90,7 +90,7 @@
       "variant": 1,
       "type": "comparison",
       "difficulty": "easy",
-      "question": "2.5-jadvaldagi Primary, Secondary va Support persona turlari nimasi bilan farqlanadi?",
+      "question": "Segmentlashdagi Primary, Secondary va Support persona turlari nimasi bilan farqlanadi?",
       "options": {
         "A": "Primary — tezkor, Secondary — yangi/talabchan, Support — ehtiyotkor xaridorlar",
         "B": "Primary — dizaynerlar, Secondary — dasturchilar, Support — kuryerlar guruhi",
@@ -98,7 +98,7 @@
         "D": "Uchala persona turi ham bir xil yosh, maqsad va foydalanish odatlariga ega"
       },
       "correct": "A",
-      "explanation": "2.5-jadvalda Segment 1 (Tezkor) — Primary, Segment 2 (Yangi) va 3 (Talabchan) — Secondary, Segment 4 (Ehtiyotkor xaridorlar) — Support Persona deb ajratilgan.",
+      "explanation": "Segmentlashda Tezkor xaridorlar — Primary, Yangi va Talabchan foydalanuvchilar — Secondary, Ehtiyotkor xaridorlar (kafolat/yetkazish tekshiruvchilar) — Support Persona sifatida ajratiladi.",
       "source": "II bob, 2.2 (2.5-jadval)"
     },
     {
@@ -106,7 +106,7 @@
       "variant": 1,
       "type": "comparison",
       "difficulty": "medium",
-      "question": "2.7-jadvalda «Nimani ko‘radi? (Sees)» bilan «Nimani eshitadi? (Hears)» bo‘limlari qanday farqlanadi?",
+      "question": "Empatiya xaritasida «Nimani ko‘radi? (Sees)» bilan «Nimani eshitadi? (Hears)» bo‘limlari qanday farqlanadi?",
       "options": {
         "A": "Sees foydalanuvchi hissiyotlarini, Hears esa tugma o‘lchamlarini ko‘rsatadi",
         "B": "Sees checkout xatolarini, Hears esa tezkor xarid natijalarini bayon qiladi",
@@ -114,7 +114,7 @@
         "D": "Sees saytdagi banner/karta/tugmalarni, Hears do‘st, oila va blog fikrlarini"
       },
       "correct": "D",
-      "explanation": "2.7-jadvalda Sees — bosh sahifadagi bannerlar, kategoriyalar, chegirmalar va kichik tugmalar; Hears — do‘stlar, oila, ijtimoiy tarmoq va review’lardan eshitilgan fikrlar.",
+      "explanation": "Sees — bosh sahifadagi bannerlar, kategoriyalar, chegirmalar va kichik tugmalar; Hears — do‘stlar, oila, ijtimoiy tarmoq va review’lardan eshitilgan fikrlardir.",
       "source": "II bob, 2.2 (2.7-jadval)"
     },
     {
@@ -122,15 +122,15 @@
       "variant": 1,
       "type": "comparison",
       "difficulty": "hard",
-      "question": "2.7-jadvalda Pain (og‘riq nuqtalari) va Gain (kutgan natija) o‘rtasidagi farq qaysi javobda aniq?",
+      "question": "Empatiya xaritasidagi Pain (og‘riq nuqtalari) va Gain (kutgan natija) o‘rtasidagi farq qaysi javobda aniq?",
       "options": {
         "A": "Pain bannerlar ro‘yxatini beradi, Gain esa foydalanuvchi yoshini ko‘rsatadi",
-        "B": "Pain filtr/checkout qiyinchiligini, Gain tez topish va 1–2 bosqichli xaridni beradi",
+        "B": "Pain filtr/checkout qiyinchiligini, Gain tez topish va sodda xaridni beradi",
         "C": "Pain foydalanuvchi shiorini yozadi, Gain esa ijtimoiy tarmoq havolasini kiritadi",
         "D": "Ikkala bo‘limda ham faqat yetkazish va kafolat ma’lumotlari yashiringani yozilgan"
       },
       "correct": "B",
-      "explanation": "2.7-jadvalda Pain — filtr/sort topish qiyinligi, noaniq qidiruv, uzun checkout, past kontrastli CTA; Gain — 1–2 daqiqada topish, aniq yetkazish/to‘lov, 1–2 bosqichli checkout.",
+      "explanation": "Pain — filtr/sort topish qiyinligi, noaniq qidiruv, uzun checkout, past kontrastli CTA; Gain — 1–2 daqiqada topish, aniq yetkazish/to‘lov va 1–2 bosqichli checkout.",
       "source": "II bob, 2.2 (2.7-jadval)"
     },
     {
@@ -138,15 +138,15 @@
       "variant": 1,
       "type": "case",
       "difficulty": "medium",
-      "question": "30–45 yoshli xaridor kamroq kiradi, ammo xarid oldidan kafolat va yetkazish shartlarini ko‘p tekshiradi. 2.5-jadvalga ko‘ra u qaysi segment?",
+      "question": "Xaridor saytga kamroq kiradi, ammo xarid oldidan kafolat va yetkazish shartlarini batafsil tekshiradi. Segmentlashda u qaysi persona turiga kiradi?",
       "options": {
-        "A": "Segment 1: Tezkor xaridorlar (Primary Persona)",
-        "B": "Segment 2: Yangi foydalanuvchilar (Secondary Persona)",
-        "C": "Segment 4: Ehtiyotkor xaridorlar (Support Persona)",
-        "D": "Segment 3: Talabchan foydalanuvchilar (Secondary Persona)"
+        "A": "Primary Persona — tezkor xaridorlar segmentiga",
+        "B": "Secondary Persona — yangi foydalanuvchilar segmentiga",
+        "C": "Support Persona — ehtiyotkor xaridorlar segmentiga",
+        "D": "Secondary Persona — talabchan foydalanuvchilar segmentiga"
       },
       "correct": "C",
-      "explanation": "2.5-jadvalda 30–45 yosh, o‘rta tajribali, kafolat+yetkazish bilan ishonchli buyurtma berishni istaydigan guruh «Segment 4: Ehtiyotkor xaridorlar» (Support Persona).",
+      "explanation": "Kamroq kirib, xarid oldidan kafolat va yetkazish shartlarini ko‘p tekshiradigan ehtiyotkor xaridorlar «Support Persona» segmentiga kiradi.",
       "source": "II bob, 2.2 (2.5-jadval)"
     },
     {
@@ -154,15 +154,15 @@
       "variant": 1,
       "type": "case",
       "difficulty": "hard",
-      "question": "Empatiya xaritasining «Thinks & Feels» bo‘limiga ko‘ra, chalkash joylarda foydalanuvchida qanday holat yuzaga keladi?",
+      "question": "Empatiya xaritasining «Thinks & Feels» bo‘limiga ko‘ra, saytdagi chalkash joylar foydalanuvchida qanday holat uyg‘otadi?",
       "options": {
-        "A": "Asosiy menyudagi barcha tugmalarni birma-bir bosib ko‘ra boshlaydi",
-        "B": "Saytdagi barcha mahsulotlarni darhol savatchaga qo‘shib qo‘yadi",
-        "C": "Boshqalarga shu saytni ishonchli deb tavsiya qilishga kirishadi",
-        "D": "Asabiylashadi va saytga bo‘lgan ishonchi pasayadi"
+        "A": "Asosiy menyudagi barcha tugmalarni birma-bir bosib ko‘rishga undaydi",
+        "B": "Saytdagi barcha mahsulotlarni darhol savatchaga qo‘shib qo‘yishiga olib keladi",
+        "C": "Boshqalarga shu saytni ishonchli deb tavsiya qilish istagini kuchaytiradi",
+        "D": "Asabiylashishiga va saytga bo‘lgan ishonchining pasayishiga olib keladi"
       },
       "correct": "D",
-      "explanation": "2.7-jadvalning «Nimani o‘ylaydi va his qiladi?» qatorida chalkash joylarda asabiylashishi va ishonchi pasayishi, tez ishlasa esa xursand bo‘lib qayta foydalanishi yozilgan.",
+      "explanation": "Chalkash joylarda foydalanuvchi asabiylashadi va ishonchi pasayadi; hammasi tez ishlasa esa xursand bo‘lib qayta foydalanadi.",
       "source": "II bob, 2.2 (2.7-jadval)"
     },
     {
@@ -170,15 +170,15 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "easy",
-      "question": "Persona yaratishning 2-bosqichida tadqiqot ma’lumotlari qaysi uchta manbadan yig‘iladi?",
+      "question": "Persona yaratish uchun tadqiqot ma’lumotlari qaysi uchta asosiy manbadan yig‘iladi?",
       "options": {
         "A": "Intervyu, so‘rovnoma (anketa) va kuzatish (observation) natijalari",
         "B": "Reklama bannerlari, ijtimoiy tarmoq postlari va narxlar jadvali",
-        "C": "Server jurnallari, domen muddati va to‘lov tizimi shartnomasi",
-        "D": "Shriftlar to‘plami, rang palitrasi va tayyor ikonka kutubxonasi"
+        "C": "Sayt shriftlari, rang palitrasi va tayyor ikonka kutubxonasi",
+        "D": "Do‘konning oylik daromadi, xodimlar soni va soliq hisobotlari"
       },
       "correct": "A",
-      "explanation": "2-bosqichda intervyu, so‘rovnoma (anketa) va kuzatish (observation) natijalaridan foydalanilishi ko‘rsatilgan.",
+      "explanation": "Persona tuzishda intervyu, so‘rovnoma (anketa) va kuzatish (observation) natijalari asosiy tadqiqot manbalari hisoblanadi.",
       "source": "II bob, 2.2 (2-bosqich)"
     },
     {
@@ -186,7 +186,7 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "easy",
-      "question": "3-bosqichda (Foydalanuvchilarni segmentlash) o‘xshash foydalanuvchilar qaysi mezonlar bilan ajratiladi?",
+      "question": "Foydalanuvchilarni segmentlashda (guruhlashda) qaysi mezonlarga tayanib o‘xshash guruhlar ajratiladi?",
       "options": {
         "A": "Telefon rangi, parol uzunligi, bank nomi va kuryer raqami",
         "B": "Yoshi/tajribasi, maqsadi, muammolari va foydalanish odatlari",
@@ -194,7 +194,7 @@
         "D": "Kompaniya daromadi, xodim soni, soliq stavkasi va ofis hajmi"
       },
       "correct": "B",
-      "explanation": "3-bosqichda segmentlash mezonlari: yoshi va tajribasi, maqsadi, muammolari va foydalanish odatlari.",
+      "explanation": "Segmentlash mezonlari: yoshi va tajribasi, maqsadi, muammolari hamda foydalanish odatlari.",
       "source": "II bob, 2.2 (3-bosqich)"
     },
     {
@@ -202,15 +202,15 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "medium",
-      "question": "2.4-jadval (20 ishtirokchi) da eng past muammo ko‘rsatkichi (6) qaysi savolga tegishli?",
+      "question": "Onlayn do‘kon tadqiqotida qaysi ko‘rinishdagi muammo ko‘pincha eng yuqori shikoyat ko‘rsatkichini keltirib chiqaradi?",
       "options": {
-        "A": "Ranglar yoqdimi? (Qisman=4, Yo‘q=2)",
-        "B": "Sayt qulaymi? (Qisman=6, Yo‘q=3)",
-        "C": "Foydalanish oson bo‘ldimi? (Qisman=7, Yo‘q=4)",
-        "D": "Kerakli mahsulotni tez topa oldingizmi? (Qisman=7, Yo‘q=5)"
+        "A": "Filtrlash va saralash (sort) ning noqulayligi yoki ko‘rinmasligi",
+        "B": "Bosh sahifaning orqa fon rangida och tuslar ishlatilganligi",
+        "C": "Mahsulot kartasida brend logotipining chap tomonda joylashganligi",
+        "D": "Tugmalarning burchaklari yumaloq shaklda bezatilganligi"
       },
       "correct": "A",
-      "explanation": "2.4-jadvalda 2-savol («Ranglar yoqdimi?») uchun muammo ko‘rsatkichi Qisman+Yo‘q = 4+2 = 6 bo‘lib, jadvaldagi eng past qiymatdir.",
+      "explanation": "Katta ro‘yxatlar bilan ishlaganda filtrlash va saralash (sort) noqulayligi eng ko‘p «Qisman» va «Yo‘q» javoblarini oluvchi asosiy muammolardan biridir.",
       "source": "II bob, 2.2 (2.4-jadval)"
     },
     {
@@ -218,15 +218,15 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "medium",
-      "question": "2.6-rasm (Persona kartasi) da Aziza Karimovaning motivatsiyasi qanday bayon etilgan?",
+      "question": "Persona kartasida «motivatsiya» bo‘limi nimani tavsiflash uchun to‘ldiriladi?",
       "options": {
-        "A": "Har bir mahsulot haqida uzoq izoh yozib qoldirish va baho berish",
-        "B": "Saytning ichki reklama bannerlarini to‘liq o‘rganib chiqish",
-        "C": "Vaqtni tejash va qulaylik, ortiqcha murakkabliksiz xarid qilish",
-        "D": "Faqat eng yangi funksiyalarni kompyuter ekranida sinab ko‘rish"
+        "A": "Foydalanuvchining qaysi brauzer va operatsion tizimda ishlashini",
+        "B": "Sayt egasining reklama orqali ko‘proq daromad olish rejasini",
+        "C": "Foydalanuvchini xizmatdan foydalanishga undovchi sabab va istakni",
+        "D": "Ilova interfeysida ishlatilgan ranglar va shrift o‘lchamlarini"
       },
       "correct": "C",
-      "explanation": "2.6-rasmda Aziza Karimovaning motivatsiyasi: «Vaqtni tejash va qulaylik, ortiqcha murakkabliksiz xarid qilish».",
+      "explanation": "Motivatsiya foydalanuvchini harakatga undovchi omilni (masalan, vaqtni tejash, qulaylik va ortiqcha murakkabliksiz xarid qilish) ko‘rsatadi.",
       "source": "II bob, 2.2 (2.6-rasm)"
     },
     {
@@ -234,7 +234,7 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "hard",
-      "question": "6-bosqichda empatiya xaritasi (Empathy Map) qaysi to‘rtta asosiy bo‘lim bo‘yicha to‘ldiriladi?",
+      "question": "Empatiya xaritasining (Empathy Map) to‘rtta asosiy bo‘limi qaysi qatorda to‘g‘ri ko‘rsatilgan?",
       "options": {
         "A": "Yoshi, kasbi, qurilma turi va shaxsiy shiori",
         "B": "Kirish nuqtasi, qidiruv, savatcha va to‘lov bosqichi",
@@ -242,7 +242,7 @@
         "D": "Sees, Hears, Thinks & Feels hamda Says & Does"
       },
       "correct": "D",
-      "explanation": "6-bosqichda empatiya xaritasining 4 asosiy bo‘limi: Nimani ko‘radi (Sees), Nimani eshitadi (Hears), Nimani o‘ylaydi va his qiladi (Thinks & Feels), Nima qiladi (Says & Does).",
+      "explanation": "Empatiya xaritasining 4 asosiy bo‘limi: Nimani ko‘radi (Sees), Nimani eshitadi (Hears), Nimani o‘ylaydi va his qiladi (Thinks & Feels), Nima qiladi (Says & Does).",
       "source": "II bob, 2.2 (6-bosqich)"
     },
     {
@@ -250,15 +250,15 @@
       "variant": 2,
       "type": "comparison",
       "difficulty": "easy",
-      "question": "2.5-jadvalda Segment 2 (Yangi foydalanuvchilar) bilan Segment 3 (Talabchan foydalanuvchilar) qanday farqlanadi?",
+      "question": "Segmentlashda «Yangi foydalanuvchilar» bilan «Talabchan foydalanuvchilar» qanday farqlanadi?",
       "options": {
-        "A": "Segment 2 saytni o‘rganadi, Segment 3 solishtirib sifatli tanlov qiladi",
-        "B": "Segment 2 yuqori tajribali, Segment 3 esa mutlaqo yangi foydalanuvchilardir",
-        "C": "Segment 2 Primary Persona, Segment 3 esa Support Persona deb belgilangan",
-        "D": "Segment 2 faqat review o‘qiydi, Segment 3 esa savol berish bilan cheklanadi"
+        "A": "Yangi foydalanuvchi saytni o‘rganadi, talabchan solishtirib sifatli tanlaydi",
+        "B": "Yangi foydalanuvchi yuqori tajribali, talabchan esa mutlaqo yangi xaridor",
+        "C": "Yangi foydalanuvchi Primary Persona, talabchan esa Support Persona bo‘ladi",
+        "D": "Yangi foydalanuvchi faqat review o‘qiydi, talabchan faqat savol berib o‘tiradi"
       },
       "correct": "A",
-      "explanation": "2.5-jadvalda Segment 2 (18–24 yosh, yangi/o‘rta) saytni o‘rganib ishonch hosil qiladi; Segment 3 (28–40 yosh, yuqori tajriba) filtr/sort va review’ga tayanib sifatli tanlov qiladi.",
+      "explanation": "Yangi foydalanuvchilar saytni o‘rganib ishonch hosil qiladi; talabchan foydalanuvchilar esa filtr/sort va review’ga tayanib mahsulotlarni solishtirib sifatli tanlov qiladi.",
       "source": "II bob, 2.2 (2.5-jadval)"
     },
     {
@@ -266,15 +266,15 @@
       "variant": 2,
       "type": "comparison",
       "difficulty": "medium",
-      "question": "Amaliy ishda 4-bosqich (Asosiy personani tanlash) va 5-bosqich (Persona kartasini yaratish) nimasi bilan farqlanadi?",
+      "question": "Asosiy (Primary) personani tanlash bilan Persona kartasini yaratish nimasi bilan farqlanadi?",
       "options": {
-        "A": "4-bosqich empatiya xaritasi chizadi, 5-bosqich so‘rovnoma natijasini sanaydi",
-        "B": "4-bosqich muhim segmentni ajratadi, 5-bosqich uning batafsil kartasini tuzadi",
-        "C": "4-bosqich ma’lumot yig‘ishni boshlaydi, 5-bosqich loyiha maqsadini belgilaydi",
-        "D": "Ikkala bosqich ham faqat foydalanuvchining qurilma turini aniqlab beradi"
+        "A": "Tanlash empatiya xaritasi chizadi, karta esa so‘rovnoma natijasini sanaydi",
+        "B": "Tanlash muhim segmentni ajratadi, karta uning batafsil profilini tuzadi",
+        "C": "Tanlash ma’lumot yig‘ishni boshlaydi, karta loyiha maqsadini belgilaydi",
+        "D": "Ikkala ish ham faqat foydalanuvchining qurilma turini aniqlab beradi"
       },
       "correct": "B",
-      "explanation": "4-bosqichda eng muhim segment (Primary Persona) tanlansa, 5-bosqichda uning ismi, yoshi, maqsadi, ehtiyoji, muammosi, qurilmasi va shiori bilan to‘liq kartasi yaratiladi.",
+      "explanation": "Avval eng muhim segment (Primary Persona) tanlanadi, keyin esa uning yoshi, maqsadi, ehtiyoji, muammosi, qurilmasi va shiori bilan to‘liq persona kartasi yaratiladi.",
       "source": "II bob, 2.2 (4–5-bosqichlar)"
     },
     {
@@ -282,15 +282,15 @@
       "variant": 2,
       "type": "comparison",
       "difficulty": "hard",
-      "question": "2.7-jadvalda «Thinks & Feels» bilan «Says & Does» qatorlari o‘rtasidagi farq qaysi?",
+      "question": "Empatiya xaritasidagi «Thinks & Feels» bilan «Says & Does» bo‘limlari o‘rtasidagi farq qaysi?",
       "options": {
-        "A": "Thinks & Feels bannerlarni sanaydi, Says & Does esa blog fikrlarini keltiradi",
-        "B": "Thinks & Feels 1–2 bosqichli checkoutni, Says & Does og‘riq nuqtalarini beradi",
+        "A": "Thinks & Feels bannerlarni sanaydi, Says & Does blog fikrlarini keltiradi",
+        "B": "Thinks & Feels checkout qadamini, Says & Does og‘riq nuqtalarini beradi",
         "C": "Thinks & Feels ichki fikr va hissiyotni, Says & Does amaliy harakatni ko‘rsatadi",
         "D": "Ikkala bo‘lim ham faqat foydalanuvchining oiladan eshitgan gaplarini yozadi"
       },
       "correct": "C",
-      "explanation": "Thinks & Feels foydalanuvchining ichki fikri va hissiyotini («Vaqtim kam», asabiylashadi/xursand bo‘ladi), Says & Does esa amaliy harakatlarini (qidirish, scroll qilish, tashlab ketish) aks ettiradi.",
+      "explanation": "Thinks & Feels foydalanuvchining ichki fikri va hissiyotini (masalan, «Vaqtim kam», asabiylashadi/xursand bo‘ladi), Says & Does esa amaliy harakatlarini (qidirish, scroll qilish) aks ettiradi.",
       "source": "II bob, 2.2 (2.7-jadval)"
     },
     {
@@ -298,7 +298,7 @@
       "variant": 2,
       "type": "case",
       "difficulty": "medium",
-      "question": "Dizayner foydalanuvchining kutgan natijasini (Gain) oshirish uchun checkout bosqichlarini kamaytirmoqchi. 2.7-jadvalga ko‘ra nechta bosqich maqsad qilingan?",
+      "question": "Dizayner foydalanuvchining kutgan natijasini (Gain) oshirish uchun checkout jarayonini soddalashtirmoqchi. Qaysi yechim eng maqbul?",
       "options": {
         "A": "6–8 bosqichli batafsil tekshirish formasini saqlab qolish",
         "B": "4–5 bosqichli qo‘shimcha tasdiqlash oynalarini qo‘shish",
@@ -306,7 +306,7 @@
         "D": "1–2 bosqichli oson va tez checkout jarayonini yaratish"
       },
       "correct": "D",
-      "explanation": "2.7-jadvalning «Gain (foyda, kutgan natija)» bo‘limida «1–2 bosqichli checkout» aniq ko‘rsatilgan.",
+      "explanation": "Empatiya xaritasining Gain bo‘limiga ko‘ra, foydalanuvchi 1–2 bosqichli oson, tez va ishonchli checkout tajribasini kutadi.",
       "source": "II bob, 2.2 (2.7-jadval)"
     },
     {
@@ -314,16 +314,144 @@
       "variant": 2,
       "type": "case",
       "difficulty": "hard",
-      "question": "2.6-rasm (Persona kartasi) dagi Aziza Telegram’da ko‘rgan mahsulotini saytdan izlab topa olmadi. Uning xulq-atvoriga ko‘ra u nima qiladi?",
+      "question": "Tezkor xaridni xohlaydigan mobil foydalanuvchi ijtimoiy tarmoqda ko‘rgan mahsulotini saytdan izlab topa olmadi. Bunday foydalanuvchi odatda qanday yo‘l tutadi?",
       "options": {
         "A": "Qo‘llab-quvvatlash xizmatiga qo‘ng‘iroq qilib uzoq kutib o‘tiradi",
         "B": "Saytdagi barcha kategoriyalarni birma-bir qog‘ozga yozib chiqadi",
         "C": "Qidiruv natijasi yo‘qligi sabab saytdagi reklamalarni ko‘rib chiqadi",
-        "D": "Tezda saytdan chiqib ketishi mumkin (topolmasa tez tark etadi)"
+        "D": "Izlab topa olmagach saytni tezda tark etib chiqib ketadi"
       },
       "correct": "D",
-      "explanation": "2.6-rasmda Aziza Karimovaning xulq-atvori (behavior): «Telegram/Instagram’da mahsulot ko‘rib, keyin saytdan izlaydi», «Izlab topa olmasa tez chiqib ketadi».",
+      "explanation": "Tezkor mobil xaridor xulq-atvoriga ko‘ra, u mahsulotni saytdan tezda izlab topa olmasa saytdan chiqib ketishi mumkin.",
       "source": "II bob, 2.2 (2.6-rasm)"
+    },
+    {
+      "id": "b2-t2.2-v3-01",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "Foydalanuvchi tadqiqotida «segmentatsiya» tushunchasi nimani anglatadi?",
+      "options": {
+        "A": "Ilovadagi barcha ekranlarni ranglari bo‘yicha alohida papkalarga ajratish",
+        "B": "O‘xshash ehtiyojga ega foydalanuvchilarni alohida guruhlarga ajratib chiqish",
+        "C": "Bitta foydalanuvchining intervyusini bir nechta qisqa videolarga bo‘lib chiqish",
+        "D": "Saytdagi tugma va sarlavhalarning o‘lchamini mobil ekranga moslab qisqartirish"
+      },
+      "correct": "B",
+      "explanation": "Segmentatsiya — o‘xshash ehtiyoj, odat va xususiyatlarga ega foydalanuvchilarni guruhlarga ajratish jarayonidir.",
+      "source": "AXV 9-sinf, 3-dars"
+    },
+    {
+      "id": "b2-t2.2-v3-02",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "Persona shunchaki xayoliy to‘qima bo‘lib qolmasligi uchun qaysi asosiy qoidaga amal qilish zarur?",
+      "options": {
+        "A": "Persona kartasiga iloji boricha chiroyli va rang-barang rasmlar joylashtirish kerak",
+        "B": "Persona matnida foydalanuvchining barcha ijtimoiy tarmoq havolalarini yozish kerak",
+        "C": "Personaning har bir bandi intervyu, so‘rovnoma yoki kuzatuvga asoslanishi kerak",
+        "D": "Persona faqat kompaniya rahbarining shaxsiy takliflari asosida yozilishi kerak"
+      },
+      "correct": "C",
+      "explanation": "Intervyusiz yoki ma’lumotsiz tuzilgan persona taxmin bo‘lib qoladi; shuning uchun uning har bir bandi real tadqiqot natijalaridan kelib chiqishi shart.",
+      "source": "AXV 9-sinf, 3-dars"
+    },
+    {
+      "id": "b2-t2.2-v3-03",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "Foydalanuvchining ehtiyojini aniqlashda qaysi uchta asosiy omil birgalikda qaraladi?",
+      "options": {
+        "A": "Ranglar palitrasi, shrift turi va tugmalarning joylashuv o‘lchami",
+        "B": "Sahifa tezligi, reklama soni va serverning umumiy xotira hajmi",
+        "C": "Ishtirokchi ismi, telefon raqami va yashash shahrining pochta kodi",
+        "D": "Foydalanish konteksti, og‘riq nuqtalari va asosiy erishish maqsadi"
+      },
+      "correct": "D",
+      "explanation": "Foydalanuvchi ehtiyojini uchta asosiy omil belgilaydi: kontekst (sharoit), og‘riq nuqtalari (pain points) va maqsad.",
+      "source": "AXV 9-sinf, 3-dars"
+    },
+    {
+      "id": "b2-t2.2-v3-04",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "hard",
+      "question": "«Hamma foydalanuvchilar uchun» bir xil dizayn qilish qiyin bo‘lgan sharoitda persona jamoaga qanday amaliy yordam beradi?",
+      "options": {
+        "A": "Bitta turdagi foydalanuvchining «yuzi» bo‘lib, dizayn bahslarini qisqartiradi",
+        "B": "Dasturchilarga interfeys kodlarini avtomatik ravishda yaratib beradi",
+        "C": "Barcha foydalanuvchilarning shaxsiy parollarini xavfsiz saqlashni ta’minlaydi",
+        "D": "Saytdagi reklama bannerlarini to‘liq olib tashlash haqida qaror chiqaradi"
+      },
+      "correct": "A",
+      "explanation": "Ehtiyojlar turlicha bo‘lgani uchun hamma uchun birdaniga dizayn qilish mumkin emas; persona bir segmentning «yuzi» sifatida jamoaga aniq fokus beradi va bahslarni kamaytiradi.",
+      "source": "AXV 9-sinf, 3-dars"
+    },
+    {
+      "id": "b2-t2.2-v3-05",
+      "variant": 3,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "Ehtiyoj xaritasidagi «kontekst» bilan «og‘riq nuqtasi» (pain point) tushunchalari qanday farqlanadi?",
+      "options": {
+        "A": "Kontekst foydalanish sharoitini, og‘riq nuqtasi duch kelinadigan qiyinchilikni bildiradi",
+        "B": "Kontekst ko‘zlangan maqsadni, og‘riq nuqtasi esa foydalanuvchi yoshini bildiradi",
+        "C": "Kontekst dastur ranglarini, og‘riq nuqtasi esa ilovadagi narxlar jadvalini bildiradi",
+        "D": "Ikkala tushuncha ham foydalanuvchi nechta tugma bosishini sanash uchun ishlatiladi"
+      },
+      "correct": "A",
+      "explanation": "Kontekst foydalanuvchining qayerda, qachon va qanday sharoitda (masalan, yo‘lda, sekin internetda) ishlashini; og‘riq nuqtasi esa hozirgi sharoitdagi qiyinchilik va umidsizligini ifodalaydi.",
+      "source": "AXV 9-sinf, 3-dars"
+    },
+    {
+      "id": "b2-t2.2-v3-06",
+      "variant": 3,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "Tadqiqotsiz tuzilgan persona bilan real tadqiqotga tayangan persona o‘rtasidagi asosiy farq qaysi?",
+      "options": {
+        "A": "Tadqiqotsiz persona uzunroq matn bo‘ladi, tadqiqotga tayanganida rasm bo‘lmaydi",
+        "B": "Tadqiqotsiz persona faqat kattalar uchun, ikkinchisi faqat bolalar uchun tuziladi",
+        "C": "Birinchisi shunchaki taxmin bo‘ladi, ikkinchisi real odat va muammoni aks ettiradi",
+        "D": "Ikkala persona turi ham loyihada bir xil aniqlik va ishonchlilik darajasini beradi"
+      },
+      "correct": "C",
+      "explanation": "Intervyu, so‘rovnoma va kuzatuvsiz yasalgan persona taxmindan iborat bo‘ladi; tadqiqotga tayangan persona esa foydalanuvchining haqiqiy ehtiyoj va muammolarini ochadi.",
+      "source": "AXV 9-sinf, 3-dars"
+    },
+    {
+      "id": "b2-t2.2-v3-07",
+      "variant": 3,
+      "type": "case",
+      "difficulty": "easy",
+      "question": "Elektron kutubxona ilovasidan o‘quvchi, o‘qituvchi va kutubxonachi turli maqsadlarda foydalanadi. Persona soni qanday belgilanadi?",
+      "options": {
+        "A": "Faqat bitta umumiy persona tuzilib, barcha farqli ehtiyojlar bitta kartaga yoziladi",
+        "B": "Hech qanday persona tuzilmaydi, chunki foydalanuvchilar soni birdan ko‘p",
+        "C": "Faqat dizayner o‘ziga eng yaqin bo‘lgan bitta guruh uchun profil yaratadi",
+        "D": "Har bir asosiy segmentga mos keladigan bir nechta alohida persona tuziladi"
+      },
+      "correct": "D",
+      "explanation": "Bitta mahsulotning bir nechta personasi bo‘lishi mumkin: masalan, E-Kutubxonada o‘quvchi, o‘qituvchi va kutubxonachi uchun alohida personalar shakllantiriladi.",
+      "source": "AXV 9-sinf, 3-dars"
+    },
+    {
+      "id": "b2-t2.2-v3-08",
+      "variant": 3,
+      "type": "case",
+      "difficulty": "medium",
+      "question": "Foydalanuvchi yo‘lda kichik ekran va sekin internet orqali 5 daqiqada kitob topmoqchi, ammo qidiruv ko‘p ortiqcha natija chiqaryapti. Bunda «yo‘lda, kichik ekran va sekin internet» qaysi elementga kiradi?",
+      "options": {
+        "A": "Foydalanuvchining asosiy maqsadi — erishmoqchi bo‘lgan natija",
+        "B": "Foydalanish konteksti — qayerda va qanday sharoitda ishlayotgani",
+        "C": "Og‘riq nuqtasi — qidiruv tizimi chiqargan ortiqcha natijalar",
+        "D": "Segmentatsiya natijasi — o‘xshash foydalanuvchilar sonining foizi"
+      },
+      "correct": "B",
+      "explanation": "Yo‘lda bo‘lish, kichik ekran va sekin internet foydalanuvchining muhit va sharoitini bildirgani uchun kontekst elementiga kiradi; ortiqcha natijalar og‘riq nuqtasi, 5 daqiqada topish esa maqsaddir.",
+      "source": "AXV 9-sinf, 3-dars"
     }
   ]
 }

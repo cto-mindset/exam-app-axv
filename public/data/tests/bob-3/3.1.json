@@ -10,15 +10,15 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "easy",
-      "question": "3-bob umumiy ma’lumotiga ko‘ra, vizual ierarxiya interfeysda nimani ko‘rsatib beradi?",
+      "question": "UI dizaynida vizual ierarxiya foydalanuvchiga nimani aniq ko‘rsatib beradi?",
       "options": {
         "A": "Qaysi element asosiy, qaysilari ikkilamchi ekanligini",
-        "B": "Sayt serveri qaysi mamlakatda joylashgani haqida xabarni",
+        "B": "Saytdagi rasmlarning umumiy fayl hajmi va formatini",
         "C": "Mahsulotlar omborida qancha zaxira qolgani hisobini",
         "D": "Kompaniyaning barcha reklama byudjetlari taqsimotini"
       },
       "correct": "A",
-      "explanation": "3-bob umumiy ma’lumotida vizual ierarxiya qaysi element asosiy, qaysilari ikkilamchi ekanini aniq ko‘rsatib, foydalanuvchini mantiqiy harakatlar ketma-ketligiga yo‘naltirishi yozilgan.",
+      "explanation": "Vizual ierarxiya interfeysda qaysi element asosiy, qaysilari ikkilamchi ekanini aniq ko‘rsatib, foydalanuvchini mantiqiy harakatlar ketma-ketligiga yo‘naltiradi.",
       "source": "III bob, 3.1 (Umumiy ma’lumot)"
     },
     {
@@ -26,15 +26,15 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "easy",
-      "question": "Online do‘kon palitrasida #10355b (to‘q ko‘k) asosiy rangi foydalanuvchida qanday hissiyot uyg‘otadi?",
+      "question": "Online do‘kon interfeysida asosiy to‘q ko‘k rang foydalanuvchida qanday hissiyot uyg‘otadi?",
       "options": {
         "A": "Shoshilinchlik, xavf va darhol ogohlantirish hissini",
         "B": "Ishonch, barqarorlik va xavfsizlik hissini",
-        "C": "Zerikarli, eskirgan va qorong‘i muhit hissini",
-        "D": "Faqat chegirma va aksiyalar tugagani hissini"
+        "C": "Yengil o‘yin-kulgi va reklama aksiyalari hissini",
+        "D": "Faqat xatolik va tizim to‘xtab qolgani hissini"
       },
       "correct": "B",
-      "explanation": "#10355b to‘q ko‘k rangi foydalanuvchida ishonch, barqarorlik va xavfsizlik hissini uyg‘otib, xarid va to‘lovda psixologik ishonchni oshiradi.",
+      "explanation": "Asosiy to‘q ko‘k rang (#10355b) foydalanuvchida ishonch, barqarorlik va xavfsizlik hissini uyg‘otib, xarid va to‘lov jarayonlarida psixologik ishonchni oshiradi.",
       "source": "III bob, 3.1 (#10355b)"
     },
     {
@@ -42,7 +42,7 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "medium",
-      "question": "Palitradagi #7d7d7d rangi asosan qaysi matn elementlari uchun mo‘ljallangan?",
+      "question": "Interfeysdagi ikkinchi darajali kulrang matn rangi asosan qaysi elementlar uchun mo‘ljallangan?",
       "options": {
         "A": "Bosh sahifadagi eng katta aksent sarlavhalar uchun",
         "B": "To‘lovni tasdiqlaydigan asosiy tugma yozuvlari uchun",
@@ -50,7 +50,7 @@
         "D": "Xatolik va ogohlantirish xabarlari sarlavhalari uchun"
       },
       "correct": "C",
-      "explanation": "#7d7d7d ikkinchi darajali matn rangi bo‘lib, tavsiflar, meta ma’lumotlar va yordamchi matnlarda qo‘llanadi; ko‘zni charchatmay o‘qishga qulay.",
+      "explanation": "Ikkinchi darajali matn rangi (#7d7d7d) tavsiflar, meta ma’lumotlar va yordamchi matnlarda qo‘llanadi; u asosiy sarlavhadan e’tiborni tortmaydi va ko‘zni charchatmaydi.",
       "source": "III bob, 3.1 (#7d7d7d)"
     },
     {
@@ -58,15 +58,15 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "medium",
-      "question": "Yumshoq fon rangi bo‘lgan #ececec ning sahifadagi asosiy afzalligi nimada?",
+      "question": "Yumshoq och fon rangining sahifadagi asosiy afzalligi nimada?",
       "options": {
         "A": "Chegirmalar va aksiyalarga shoshilinchlik hissini berishida",
-        "B": "Barcha kartalar chegarasini qora chiziq bilan ajratishida",
-        "C": "To‘lov formasidagi xatolik xabarlarini qizil rangda berishida",
+        "B": "Barcha kartalar chegarasini keskin qora chiziq bilan ajratishida",
+        "C": "To‘lov formasidagi xatolik xabarlarini yorqin ko‘rsatishida",
         "D": "Sahifani toza ko‘rsatib, rasm va matnni aniq ajratishida"
       },
       "correct": "D",
-      "explanation": "#ececec yumshoq fon rangi sahifani toza va yengil ko‘rsatadi, mahsulot rasmlari va matnlarni aniq ajratib, ko‘zga qulay muhit yaratadi.",
+      "explanation": "Yumshoq fon rangi (#ececec) sahifani toza va yengil ko‘rsatadi, mahsulot rasmlari va matnlarni aniq ajratib, ko‘zga qulay muhit yaratadi.",
       "source": "III bob, 3.1 (#ececec)"
     },
     {
@@ -74,7 +74,7 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "hard",
-      "question": "#d10000 (aksent va ogohlantirish rangi) qaysi talab bilan ishlatilishi lozim?",
+      "question": "Qizil aksent va ogohlantirish rangi qaysi talab bilan ishlatilishi lozim?",
       "options": {
         "A": "Cheklangan va maqsadli qo‘llanishi dizayn muvozanatini saqlaydi",
         "B": "Barcha sahifa foni va asosiy matnlarni to‘liq qizil qilish kerak",
@@ -82,7 +82,7 @@
         "D": "Ko‘zni dam oldirish uchun butun tavsif matnlarida ishlatiladi"
       },
       "correct": "A",
-      "explanation": "#d10000 chegirma, aksiya va xatolik xabarlarida shoshilinchlik uyg‘otadi; uning cheklangan va maqsadli qo‘llanishi dizayn muvozanatini saqlaydi.",
+      "explanation": "Qizil rang (#d10000) chegirma, aksiya va xatolik xabarlarida shoshilinchlik uyg‘otadi; uning cheklangan va maqsadli qo‘llanishi dizayn muvozanatini saqlaydi.",
       "source": "III bob, 3.1 (#d10000)"
     },
     {
@@ -90,15 +90,15 @@
       "variant": 1,
       "type": "comparison",
       "difficulty": "easy",
-      "question": "#10355b (asosiy) va #67bfff (qo‘llab-quvvatlovchi) ranglarining vazifasi qanday farqlanadi?",
+      "question": "Asosiy to‘q ko‘k rang bilan qo‘llab-quvvatlovchi och ko‘k rangning interfeysdagi vazifasi qanday farqlanadi?",
       "options": {
-        "A": "#10355b faqat chegirma uchun, #67bfff esa xatolik xabari uchun ishlatiladi",
-        "B": "#10355b asosiy navigatsiya va muhim tugmada, #67bfff hover va ikkilamchida",
-        "C": "#10355b sahifa fonini to‘ldiradi, #67bfff esa yordamchi matnlarda yoziladi",
+        "A": "To‘q ko‘k faqat chegirma uchun, och ko‘k xatolik xabari uchun ishlatiladi",
+        "B": "To‘q ko‘k navigatsiya va muhim tugmada, och ko‘k hover va ikkilamchida",
+        "C": "To‘q ko‘k sahifa fonini to‘ldiradi, och ko‘k yordamchi matnlarda yoziladi",
         "D": "Ikkala rang ham faqat kartalar orasidagi passiv chegara chizig‘iga beriladi"
       },
       "correct": "B",
-      "explanation": "#10355b asosiy navigatsiya, muhim tugma va aktiv elementlarda; #67bfff esa ikkinchi darajali tugma, hover holat va yengil urg‘ularda qo‘llanadi.",
+      "explanation": "To‘q ko‘k (#10355b) asosiy navigatsiya, muhim tugma va aktiv elementlarda; och ko‘k (#67bfff) esa ikkinchi darajali tugma, hover holat va yengil urg‘ularda qo‘llanadi.",
       "source": "III bob, 3.1 (#10355b, #67bfff)"
     },
     {
@@ -106,15 +106,15 @@
       "variant": 1,
       "type": "comparison",
       "difficulty": "medium",
-      "question": "#7d7d7d va #c5c5c5 ranglari interfeysdagi o‘rni bilan qanday ajralib turadi?",
+      "question": "Ikkinchi darajali matn rangi bilan chegara va passiv elementlar rangi nimasi bilan ajralib turadi?",
       "options": {
-        "A": "#7d7d7d aksent tugmalarida, #c5c5c5 esa bosh sahifa sarlavhalarida ishlatiladi",
-        "B": "#7d7d7d xatolik xabarlarida, #c5c5c5 esa asosiy navigatsiyada qo‘llaniladi",
-        "C": "#7d7d7d qo‘shimcha matnda, #c5c5c5 chegara va passiv elementlarda ishlatiladi",
-        "D": "Ikkala rang ham faqat mahsulot aksiyalariga e’tibor tortish uchun tanlangan"
+        "A": "Matn rangi aksent tugmalarida, chegara rangi bosh sahifa sarlavhasida turadi",
+        "B": "Matn rangi xatolik xabarlarida, chegara rangi asosiy navigatsiyada qo‘llanadi",
+        "C": "Matn rangi tavsif/izohda, chegara rangi karta va input ajratishda ishlatiladi",
+        "D": "Ikkala rang ham faqat mahsulot aksiyalariga e’tibor tortish uchun tanlanadi"
       },
       "correct": "C",
-      "explanation": "#7d7d7d ikkinchi darajali matn (tavsif, meta ma’lumot), #c5c5c5 esa chegara va passiv elementlar (karta, input, bo‘lim ajratish) uchun xizmat qiladi.",
+      "explanation": "Ikkinchi darajali matn rangi (#7d7d7d) tavsif va meta ma’lumotlar uchun, chegara rangi (#c5c5c5) esa kartalar, input maydonlari va bo‘limlarni vizual ajratish uchun xizmat qiladi.",
       "source": "III bob, 3.1 (#7d7d7d, #c5c5c5)"
     },
     {
@@ -122,15 +122,15 @@
       "variant": 1,
       "type": "comparison",
       "difficulty": "hard",
-      "question": "Yumshoq fon (#ececec) bilan aksent/ogohlantirish (#d10000) ranglari psixologik ta’siri bilan qanday farqlanadi?",
+      "question": "Yumshoq och fon rangi bilan qizil aksent/ogohlantirish rangi psixologik ta’siri bo‘yicha qanday farqlanadi?",
       "options": {
-        "A": "#ececec shoshilinchlik uyg‘otadi, #d10000 esa ko‘zni uzoq vaqt tinchlantiradi",
-        "B": "#ececec savdoni faollashtiradi, #d10000 esa mahsulot rasmini fonda yashiradi",
-        "C": "#ececec asosiy tugma rangi, #d10000 esa kartalar chegarasini chizuvchi rangdir",
-        "D": "#ececec qulaylik va sokinlik beradi, #d10000 tez e’tibor va shoshilinchlik"
+        "A": "Och fon shoshilinchlik uyg‘otadi, qizil rang esa ko‘zni uzoq tinchlantiradi",
+        "B": "Och fon savdoni faollashtiradi, qizil rang mahsulot rasmini fonda yashiradi",
+        "C": "Och fon asosiy tugma rangi, qizil rang kartalar chegarasini chizuvchi rangdir",
+        "D": "Och fon qulaylik va sokinlik beradi, qizil rang tez e’tibor va shoshilinchlik"
       },
       "correct": "D",
-      "explanation": "#ececec ko‘z uchun qulay yumshoq fon yaratib sahifada uzoqroq qolishga yordam bersa, #d10000 tez e’tibor jalb qilib shoshilinchlik hissini uyg‘otadi.",
+      "explanation": "Yumshoq fon (#ececec) ko‘z uchun qulay muhit yaratib sahifada uzoqroq qolishga yordam bersa, qizil rang (#d10000) tez e’tibor jalb qilib shoshilinchlik hissini uyg‘otadi.",
       "source": "III bob, 3.1 (#ececec, #d10000)"
     },
     {
@@ -138,15 +138,15 @@
       "variant": 1,
       "type": "case",
       "difficulty": "medium",
-      "question": "Dizayner asosiy kontentdan chalg‘itmasdan kartalar, input maydonlari va bo‘limlarni vizual ajratmoqchi. Palitradan qaysi rang eng mos?",
+      "question": "Dizayner asosiy kontentdan chalg‘itmasdan kartalar, input maydonlari va bo‘limlarni vizual ajratmoqchi. Qaysi rang roli eng mos?",
       "options": {
-        "A": "#c5c5c5 — chegara va passiv elementlar rangi",
-        "B": "#d10000 — aksent va ogohlantirish qizil rangi",
-        "C": "#10355b — asosiy navigatsiya to‘q ko‘k rangi",
-        "D": "#67bfff — hover holatdagi och ko‘k rang"
+        "A": "Chegara va passiv elementlar uchun neytral kulrang",
+        "B": "Aksent va ogohlantirish uchun yorqin qizil rang",
+        "C": "Asosiy navigatsiya uchun to‘q ko‘k rang",
+        "D": "Hover holatlari uchun qo‘llab-quvvatlovchi och ko‘k rang"
       },
       "correct": "A",
-      "explanation": "Matnga ko‘ra, #c5c5c5 kartalar, input maydonlari va bo‘limlar orasidagi vizual ajratishni ta’minlab, e’tiborni asosiy kontentdan chalg‘itmaydi.",
+      "explanation": "Chegara va passiv elementlar rangi (#c5c5c5) kartalar, input maydonlari va bo‘limlar orasidagi vizual ajratishni ta’minlab, e’tiborni asosiy kontentdan chalg‘itmaydi.",
       "source": "III bob, 3.1 (#c5c5c5)"
     },
     {
@@ -154,15 +154,15 @@
       "variant": 1,
       "type": "case",
       "difficulty": "hard",
-      "question": "Onlayn do‘konning to‘lov va asosiy navigatsiya qismlarida xaridor ishonchini oshirish kerak. Palitradagi qaysi rangni tanlash to‘g‘ri?",
+      "question": "Onlayn do‘konning to‘lov va asosiy navigatsiya qismlarida xaridor ishonchini oshirish kerak. Qaysi rang yechimi eng to‘g‘ri?",
       "options": {
-        "A": "#ececec yumshoq fon rangini asosiy tugmalarga qo‘yish",
-        "B": "#10355b to‘q ko‘k rangini asosiy tugma va navigatsiyada ishlatish",
-        "C": "#d10000 qizil rangini butun to‘lov sahifasi foni qilib qo‘yish",
-        "D": "#7d7d7d kulrangini barcha muhim harakat tugmalariga berish"
+        "A": "Yumshoq och fon rangini asosiy harakat tugmalariga qo‘yish",
+        "B": "To‘q ko‘k asosiy rangni navigatsiya va muhim tugmalarda ishlatish",
+        "C": "Yorqin qizil rangni butun to‘lov sahifasi foni qilib qo‘yish",
+        "D": "Ikkinchi darajali matn kulrangini muhim tugmalarga berish"
       },
       "correct": "B",
-      "explanation": "#10355b xarid va to‘lov jarayonida psixologik ishonch, barqarorlik va xavfsizlik hissini uyg‘otib, asosiy navigatsiya va muhim tugmalarda qo‘llaniladi.",
+      "explanation": "To‘q ko‘k rang (#10355b) xarid va to‘lov jarayonida psixologik ishonch, barqarorlik va xavfsizlik hissini uyg‘otib, asosiy navigatsiya va muhim tugmalarda qo‘llaniladi.",
       "source": "III bob, 3.1 (#10355b)"
     },
     {
@@ -170,7 +170,7 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "easy",
-      "question": "3-bob umumiy ma’lumotiga ko‘ra, UI elementlari noto‘g‘ri joylashsa foydalanuvchida qanday holat yuzaga keladi?",
+      "question": "UI dizayn elementlari noto‘g‘ri joylashsa yoki vizual tartib buzilsa, foydalanuvchida qanday holat yuzaga keladi?",
       "options": {
         "A": "Chalkashlik, noto‘g‘ri qaror va ilovadan chiqib ketish",
         "B": "Axborotni tezroq qabul qilish va ishonch ortib borishi",
@@ -178,7 +178,7 @@
         "D": "Barcha elementlar avtomatik ravishda tartibga kelishi"
       },
       "correct": "A",
-      "explanation": "Matnda UI dizayn elementlarining noto‘g‘ri joylashuvi chalkashlik, noto‘g‘ri qaror qabul qilish yoki ilovani tark etishga olib kelishi ko‘rsatilgan.",
+      "explanation": "UI dizayn elementlarining noto‘g‘ri joylashuvi yoki vizual tartibning buzilishi chalkashlik, noto‘g‘ri qaror qabul qilish yoki ilovani tark etishga olib keladi.",
       "source": "III bob, 3.1 (Umumiy ma’lumot)"
     },
     {
@@ -186,15 +186,15 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "easy",
-      "question": "Vizual ierarxiyani yaratishda qaysi omillar muhim rol o‘ynashi ko‘rsatilgan?",
+      "question": "Interfeysda vizual ierarxiyani yaratishda qaysi omillar muhim rol o‘ynaydi?",
       "options": {
-        "A": "Server xotirasi, domen nomi, parol uzunligi va API kodi",
+        "A": "Sahifadagi bannerlar soni, narx va yetkazish muddati",
         "B": "O‘lchamlar farqi, rang kontrasti, tipografiya, joylashuv, urg‘ular",
-        "C": "Faqat rasm hajmi, kuryer tezligi, narx va soliq foizi",
-        "D": "Dastur versiyasi, kesh miqdori va brauzer kengaytmalari"
+        "C": "Mahsulot rasmlarining formati, fayl nomi va olingan sanasi",
+        "D": "Foydalanuvchining yoshi, kasbi va internetdan foydalanish vaqti"
       },
       "correct": "B",
-      "explanation": "3-bob umumiy ma’lumotida vizual ierarxiyada o‘lchamlar farqi, rang kontrasti, tipografiya, joylashuv va vizual urg‘ular muhim rol o‘ynashi yozilgan.",
+      "explanation": "Vizual ierarxiyani yaratishda o‘lchamlar farqi, rang kontrasti, tipografiya, joylashuv va vizual urg‘ular muhim rol o‘ynaydi.",
       "source": "III bob, 3.1 (Umumiy ma’lumot)"
     },
     {
@@ -202,15 +202,15 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "medium",
-      "question": "#67bfff (och ko‘k) qo‘llab-quvvatlovchi rangining asosiy vazifasi qaysi javobda to‘g‘ri?",
+      "question": "Qo‘llab-quvvatlovchi och ko‘k rangning interfeysdagi asosiy psixologik vazifasi qaysi?",
       "options": {
-        "A": "Xatolik xabarlarini qizil rang o‘rnida ko‘rsatishga xizmat qiladi",
-        "B": "Kartalar orasidagi chegara chiziqlarini chizishda qo‘llaniladi",
-        "C": "Asosiy rang jiddiyligini yumshatib, do‘stona muhit yaratadi",
-        "D": "Bosh sahifa fonini to‘liq qoplab mahsulot rasmini yashiradi"
+        "A": "Xatolik xabarlarini qizil rang o‘rnida keskin ko‘rsatishga xizmat qiladi",
+        "B": "Kartalar orasidagi passiv chegara chiziqlarini chizishda qo‘llaniladi",
+        "C": "Asosiy rang jiddiyligini yumshatib, yengil va do‘stona muhit yaratadi",
+        "D": "Bosh sahifa fonini to‘liq qoplab mahsulot rasmlarini ajratib beradi"
       },
       "correct": "C",
-      "explanation": "#67bfff interfeysga yengillik va zamonaviylik berib, asosiy rangning jiddiyligini muvozanatlashtiradi va do‘stona muhit yaratadi.",
+      "explanation": "Och ko‘k rang (#67bfff) interfeysga yengillik va zamonaviylik olib kirib, asosiy to‘q ko‘k rang jiddiyligini muvozanatlashtiradi va do‘stona muhit yaratadi.",
       "source": "III bob, 3.1 (#67bfff)"
     },
     {
@@ -218,15 +218,15 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "medium",
-      "question": "Ranglar psixologiyasi va tipografiya bo‘yicha 3.1-mavzu oxirida qaysi uchta vazifa belgilangan?",
+      "question": "Loyiha uchun vizual uslubni shakllantirishda ranglar palitrasi bilan birga yana qaysi muhim ishlar bajariladi?",
       "options": {
-        "A": "Server sozlash, SQL jadval tuzish va saytni xostingga yuklash",
+        "A": "Server sozlash, jadval tuzish va saytni internetga yuklash",
         "B": "Intervyu o‘tkazish, persona yozish va empatiya xaritasi chizish",
-        "C": "Mobil ilova kodi yozish, animatsiya qo‘shish va test o‘tkazish",
-        "D": "Ranglar palitrasi tanlash, tipografiya tizimi, psixologik tahlil"
+        "C": "Buyurtma kuzatish oynasi va kuryer xaritasini ishlab chiqish",
+        "D": "Tipografiya tizimini yaratish va ranglar psixologiyasini tahlil qilish"
       },
       "correct": "D",
-      "explanation": "Amaliy topshiriqlar: 1) ranglar palitrasini tanlash, 2) tipografiya tizimini yaratish, 3) ranglarning psixologik ma’nosini tahlil qilish.",
+      "explanation": "Vizual uslubni shakllantirishda ranglar palitrasini tanlash, tipografiya tizimini yaratish va ranglarning psixologik ma’nosini tahlil qilish asosiy vazifalardir.",
       "source": "III bob, 3.1 (Amaliy topshiriqlar)"
     },
     {
@@ -234,15 +234,15 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "hard",
-      "question": "Palitradagi #c5c5c5 rangining interfeys tuzilmasidagi aniq roli nima?",
+      "question": "Chegara va passiv elementlar uchun tanlangan och kulrangning interfeys tuzilmasidagi aniq roli nima?",
       "options": {
         "A": "Sotuvni tezlatish uchun aksiya va chegirma belgilarida qo‘llanadi",
         "B": "Asosiy navigatsiya menyusi va muhim to‘lov tugmalarida ishlatiladi",
-        "C": "Hover holatlarida och ko‘k urg‘u sifatida foydalanuvchiga ko‘rinadi",
+        "C": "Hover holatlarida yengil urg‘u sifatida foydalanuvchiga ko‘rinadi",
         "D": "Karta, input va bo‘limlar orasini tartibli vizual ajratib turadi"
       },
       "correct": "D",
-      "explanation": "#c5c5c5 chegara va passiv elementlar rangi bo‘lib, kartalar, input maydonlari va bo‘limlar orasidagi vizual ajratishni ta’minlaydi.",
+      "explanation": "Chegara va passiv elementlar rangi (#c5c5c5) kartalar, input maydonlari va bo‘limlar orasidagi vizual ajratishni ta’minlab, tartib va soddalikni saqlaydi.",
       "source": "III bob, 3.1 (#c5c5c5)"
     },
     {
@@ -250,15 +250,15 @@
       "variant": 2,
       "type": "comparison",
       "difficulty": "easy",
-      "question": "#67bfff bilan #d10000 ranglarining qo‘llanilish o‘rni qanday farqlanadi?",
+      "question": "Qo‘llab-quvvatlovchi och ko‘k rang bilan qizil aksent rangining qo‘llanilish o‘rni qanday farqlanadi?",
       "options": {
-        "A": "#67bfff asosiy matnda, #d10000 esa yumshoq fon sifatida ishlatiladi",
-        "B": "#67bfff kartalar chegarasida, #d10000 esa meta ma’lumotlarda beriladi",
-        "C": "#67bfff hover va ikkilamchida, #d10000 aksiya va xatolikda ishlatiladi",
+        "A": "Och ko‘k asosiy matnda, qizil esa yumshoq fon sifatida ishlatiladi",
+        "B": "Och ko‘k kartalar chegarasida, qizil esa meta ma’lumotlarda beriladi",
+        "C": "Och ko‘k hover va ikkilamchida, qizil aksiya va xatolikda ishlatiladi",
         "D": "Ikkala rang ham faqat to‘lov jarayonida ishonch berish uchun qo‘llanadi"
       },
       "correct": "C",
-      "explanation": "#67bfff ikkinchi darajali tugmalar va hover holatlarda yengillik bersa, #d10000 chegirma, aksiya, xatolik va ogohlantirish xabarlarida ishlatiladi.",
+      "explanation": "Och ko‘k (#67bfff) ikkinchi darajali tugmalar va hover holatlarda yengillik bersa, qizil (#d10000) chegirma, aksiya, xatolik va ogohlantirish xabarlarida ishlatiladi.",
       "source": "III bob, 3.1 (#67bfff, #d10000)"
     },
     {
@@ -266,15 +266,15 @@
       "variant": 2,
       "type": "comparison",
       "difficulty": "medium",
-      "question": "#10355b va #7d7d7d ranglari matn va vizual urg‘u jihatidan nimasi bilan farqlanadi?",
+      "question": "Asosiy to‘q ko‘k rang va ikkinchi darajali matn rangi (kulrang) vizual urg‘u jihatidan nimasi bilan farqlanadi?",
       "options": {
-        "A": "#10355b asosiy identifikator/tugma, #7d7d7d izoh va yordamchi matndir",
-        "B": "#10355b passiv chiziq rangi, #7d7d7d esa aktiv tugmalar rangidir",
-        "C": "#10355b e’tiborni chalg‘itadi, #7d7d7d esa eng katta sarlavhaga beriladi",
+        "A": "To‘q ko‘k asosiy identifikator/tugma, kulrang izoh va yordamchi matndir",
+        "B": "To‘q ko‘k passiv chiziq rangi, kulrang esa aktiv tugmalar rangidir",
+        "C": "To‘q ko‘k e’tiborni chalg‘itadi, kulrang esa eng katta sarlavhaga beriladi",
         "D": "Ikkala rang ham faqat ogohlantirish va xatolik xabarlariga mos keladi"
       },
       "correct": "A",
-      "explanation": "#10355b asosiy vizual identifikator, navigatsiya va muhim tugmalarda; #7d7d7d esa asosiy sarlavhadan e’tibor tortmaydigan ikkinchi darajali matnlarda qo‘llanadi.",
+      "explanation": "To‘q ko‘k (#10355b) asosiy vizual identifikator, navigatsiya va muhim tugmalarda; kulrang (#7d7d7d) esa asosiy sarlavhadan e’tibor tortmaydigan yordamchi matnlarda qo‘llanadi.",
       "source": "III bob, 3.1 (#10355b, #7d7d7d)"
     },
     {
@@ -284,13 +284,13 @@
       "difficulty": "hard",
       "question": "To‘g‘ri tashkil etilgan vizual ierarxiya bilan buzilgan vizual tartibning oqibati qanday farqlanadi?",
       "options": {
-        "A": "To‘g‘ri tartib sahifani og‘irlashtiradi, buzilgan tartib esa tezlashtiradi",
-        "B": "To‘g‘ri ierarxiya rasm hajmini oshiradi, buzilgani esa shriftni yashiradi",
+        "A": "To‘g‘ri tartib sahifani og‘irlashtiradi, buzilgan tartib tezlashtiradi",
+        "B": "To‘g‘ri ierarxiya rasm hajmini oshiradi, buzilgani shriftni yashiradi",
         "C": "Ikkala holat ham foydalanuvchining qaror qabul qilishiga ta’sir qilmaydi",
         "D": "To‘g‘risi harakatga yo‘naltiradi, buzilgani chalkashlik va tark etish beradi"
       },
       "correct": "D",
-      "explanation": "3-bob umumiy ma’lumotiga ko‘ra, to‘g‘ri vizual ierarxiya mantiqiy harakatga yo‘naltiradi, buzilgan tartib esa chalkashlik, xato qaror yoki ilovani tark etishga olib keladi.",
+      "explanation": "To‘g‘ri vizual ierarxiya foydalanuvchini mantiqiy harakatga yo‘naltiradi; buzilgan tartib esa chalkashlik, xato qaror yoki ilovani tark etishga olib keladi.",
       "source": "III bob, 3.1 (Umumiy ma’lumot)"
     },
     {
@@ -300,13 +300,13 @@
       "difficulty": "medium",
       "question": "Do‘konda muddati tugayotgan aksiya va formadagi xatolik xabariga tez e’tibor tortish kerak. Qaysi rang va yondashuv to‘g‘ri?",
       "options": {
-        "A": "#ececec rangini butun karta matniga katta shrift bilan qo‘llash",
-        "B": "#d10000 qizil rangini cheklangan va maqsadli holda qo‘llash",
-        "C": "#c5c5c5 rangini aksiya yorlig‘i va xatolik matniga berish",
-        "D": "#7d7d7d rangini barcha ogohlantirish belgilariga asosiy qilish"
+        "A": "Yumshoq fon rangini butun karta matniga katta shrift bilan qo‘llash",
+        "B": "Qizil aksent rangini cheklangan va maqsadli holda qo‘llash",
+        "C": "Passiv chegara kulrangini aksiya yorlig‘i va xatolik matniga berish",
+        "D": "Yordamchi matn rangini barcha ogohlantirish belgilariga asosiy qilish"
       },
       "correct": "B",
-      "explanation": "#d10000 chegirma, aksiya va xatolik xabarlari uchun mo‘ljallangan bo‘lib, muvozanatni saqlash uchun cheklangan va maqsadli qo‘llanilishi kerak.",
+      "explanation": "Qizil aksent rangi (#d10000) chegirma, aksiya va xatolik xabarlari uchun mo‘ljallangan bo‘lib, muvozanatni saqlash uchun cheklangan va maqsadli qo‘llanilishi kerak.",
       "source": "III bob, 3.1 (#d10000)"
     },
     {
@@ -316,14 +316,142 @@
       "difficulty": "hard",
       "question": "Mahsulot sahifasidagi uzun tavsif va meta ma’lumotlar asosiy sarlavhadan e’tiborni tortmasligi hamda ko‘zni charchatmasligi kerak. Qaysi rang tanlanadi?",
       "options": {
-        "A": "#d10000 — barcha qo‘shimcha izohlar tezroq ko‘rinishi uchun",
-        "B": "#10355b — barcha tavsiflar asosiy tugma bilan bir xil bo‘lishi uchun",
-        "C": "#7d7d7d — ikkinchi darajali va yordamchi matn rangi sifatida",
-        "D": "#ececec — yordamchi matnlarni fon rangiga butunlay singdirish uchun"
+        "A": "Qizil aksent — barcha qo‘shimcha izohlar tezroq ko‘rinishi uchun",
+        "B": "To‘q ko‘k — barcha tavsiflar asosiy tugma bilan bir xil bo‘lishi uchun",
+        "C": "Sokin kulrang — ikkinchi darajali va yordamchi matn rangi sifatida",
+        "D": "Yumshoq fon — yordamchi matnlarni fonga butunlay singdirish uchun"
       },
       "correct": "C",
-      "explanation": "#7d7d7d qo‘shimcha va izoh matnlar uchun mo‘ljallangan: asosiy sarlavhadan e’tiborni tortmaydi va ko‘zni charchatmasdan o‘qish imkonini beradi.",
+      "explanation": "Ikkinchi darajali matn rangi (#7d7d7d) tavsiflar va meta ma’lumotlar uchun mo‘ljallangan: u asosiy sarlavhadan e’tibor tortmaydi va ko‘zni charchatmaydi.",
       "source": "III bob, 3.1 (#7d7d7d)"
+    },
+    {
+      "id": "b3-t3.1-v3-01",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "UX/UI dizaynda tipografiya tushunchasi qaysi amaliyotni anglatadi?",
+      "options": {
+        "A": "Matnni o‘qilishi oson va qulay tarzda tartibga solishni",
+        "B": "Rasmlarni siqib, fayl hajmini kichraytirish jarayonini",
+        "C": "Ilovaning server tezligini doimiy oshirib borishni",
+        "D": "Tugmalarni faqat rang g‘ildiragiga qarab joylashtirishni"
+      },
+      "correct": "A",
+      "explanation": "Tipografiya (shrift san’ati) interfeys matnlarini o‘qilishi oson, chiroyli va foydalanuvchi uchun qulay tarzda tartibga solish amaliyotidir.",
+      "source": "AXV 9-sinf, 10-dars"
+    },
+    {
+      "id": "b3-t3.1-v3-02",
+      "variant": 3,
+      "type": "comparison",
+      "difficulty": "easy",
+      "question": "«Typeface» va «Font» tushunchalari o‘zaro nimasi bilan farqlanadi?",
+      "options": {
+        "A": "Typeface faqat bosma kitobda, Font esa veb-saytda ishlaydi",
+        "B": "Typeface butun shrift oilasi, Font uning aniq ko‘rinishidir",
+        "C": "Typeface satr oralig‘ini, Font esa matn rangini belgilaydi",
+        "D": "Ikkala atama ham faqat dekorativ sarlavhalar uchun ishlatiladi"
+      },
+      "correct": "B",
+      "explanation": "Typeface — butun shrift oilasining nomi (masalan, Roboto), Font esa shu oila ichidagi aniq o‘zgarish va qalinlikdir (masalan, Roboto Bold).",
+      "source": "AXV 9-sinf, 10-dars"
+    },
+    {
+      "id": "b3-t3.1-v3-03",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "Matnni o‘qishni osonlashtirish uchun satrlar orasidagi masofa (Line Height) qancha bo‘lishi tavsiya etiladi?",
+      "options": {
+        "A": "Matn balandligining atigi 50–60 foizi oralig‘ida",
+        "B": "Matn balandligining qat’iy 90–100 foizi oralig‘ida",
+        "C": "Matn balandligining taxminan 140–150 foizi oralig‘ida",
+        "D": "Matn balandligining kamida 250–300 foizi oralig‘ida"
+      },
+      "correct": "C",
+      "explanation": "Satrlar orasidagi masofa (Line Height) matn balandligining 140–150% bo‘lishi satrlarni bir-biridan qulay ajratib, o‘qishni osonlashtiradi.",
+      "source": "AXV 9-sinf, 10-dars"
+    },
+    {
+      "id": "b3-t3.1-v3-04",
+      "variant": 3,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Mobil maqola asosiy matniga dekorativ shrift 12px qilib berilgan. O‘qishni qulay qilish uchun qaysi tuzatish eng to‘g‘ri?",
+      "options": {
+        "A": "Skript shriftga o‘tkazib, o‘lchamni 10px ga tushirish",
+        "B": "Dekorativ shriftni saqlab, faqat qalinligini oshirish",
+        "C": "Serif shriftni tanlab, satr oralig‘ini 100% ga tushirish",
+        "D": "Sans serif shriftga o‘tib, o‘lchamni 14–16px qilish"
+      },
+      "correct": "D",
+      "explanation": "Dekorativ shrift uzun asosiy matnga mos emas, 12px esa mobil uchun kichik. Asosiy matnda sans serif shrift va 14–16px o‘lcham ishlatiladi.",
+      "source": "AXV 9-sinf, 10-dars"
+    },
+    {
+      "id": "b3-t3.1-v3-05",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "Ranglar muvozanatini saqlovchi 60-30-10 qoidasida har bir ulush nimaga beriladi?",
+      "options": {
+        "A": "60% aksent tugma, 30% asosiy fon, 10% ikkilamchi rangga",
+        "B": "60% dominant fon, 30% ikkilamchi, 10% aksent rangga",
+        "C": "60% rasm maydoni, 30% qora matn, 10% chegara chizig‘iga",
+        "D": "60% ogohlantirish, 30% hover holat, 10% fon rangiga"
+      },
+      "correct": "B",
+      "explanation": "60-30-10 qoidasiga ko‘ra, 60% — dominant fon rangi, 30% — ikkilamchi struktura rangi va 10% — yorqin aksent (CTA tugma) rangi uchun ajratiladi.",
+      "source": "AXV 9-sinf, 11-dars"
+    },
+    {
+      "id": "b3-t3.1-v3-06",
+      "variant": 3,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "Rang g‘ildiragidagi monoxromatik va analog palitralar bir-biridan qanday farqlanadi?",
+      "options": {
+        "A": "Monoxromatik bitta rang tuslari, analog yonma-yon ranglar",
+        "B": "Monoxromatik qarama-qarshi, analog teng masofadagi 3 rang",
+        "C": "Monoxromatik 3 xil rang, analog faqat oq-qora ranglardir",
+        "D": "Ikkala palitra ham faqat maksimal kontrast ranglardan tuziladi"
+      },
+      "correct": "A",
+      "explanation": "Monoxromatik palitra bitta rangning och va to‘q tuslaridan iborat bo‘lsa, analog palitra g‘ildirakda yonma-yon turgan ranglarni birlashtiradi.",
+      "source": "AXV 9-sinf, 11-dars"
+    },
+    {
+      "id": "b3-t3.1-v3-07",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "WCAG qulaylik standarti bo‘yicha oddiy matn va yirik sarlavhalar uchun minimal kontrast nisbati qancha?",
+      "options": {
+        "A": "Oddiy matnda 2:1, yirik sarlavhalarda esa kamida 1.5:1",
+        "B": "Oddiy matnda 3:1, yirik sarlavhalarda esa kamida 4.5:1",
+        "C": "Har ikkala matn turida bir xil kamida 7:1 bo‘lishi shart",
+        "D": "Oddiy matnda 4.5:1, yirik sarlavhalarda esa kamida 3:1"
+      },
+      "correct": "D",
+      "explanation": "WCAG standartiga ko‘ra, matn va fon orasidagi minimal kontrast nisbati oddiy matn uchun 4.5:1, yirik sarlavhalar uchun esa 3:1 bo‘lishi shart.",
+      "source": "AXV 9-sinf, 11-dars"
+    },
+    {
+      "id": "b3-t3.1-v3-08",
+      "variant": 3,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Rang ajrata olmaslik (daltonizm) xususiyatiga ega foydalanuvchilar ham muhim xabarni tushunishi uchun qanday yechim qo‘llaniladi?",
+      "options": {
+        "A": "Xabarni faqat yorqin qizil va yashil ranglar bilan berish",
+        "B": "Ekrandagi barcha matnlarni olib tashlab rangli katak qoldirish",
+        "C": "Rang bilan birga aniq matn yoki belgi qo‘shib ifodalash",
+        "D": "Barcha holatlarni bir xil kulrang fonda rangsiz yashirish"
+      },
+      "correct": "C",
+      "explanation": "Daltonizm tufayli muhim ma’lumotlarni faqat rang bilan emas, qo‘shimcha matn yoki belgi (ikonka) yordamida ham ifodalash zarur.",
+      "source": "AXV 9-sinf, 11-dars"
     }
   ]
 }

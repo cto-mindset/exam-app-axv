@@ -10,7 +10,7 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "easy",
-      "question": "4.4-mavzudagi «Kerakli vositalar» ro‘yxatida qaysi vositalar to‘plami berilgan?",
+      "question": "Mobil ilova prototipini tayyorlash va tekshirish uchun qaysi vositalar to‘plami eng mos?",
       "options": {
         "A": "Kompyuter, internet, Figma/Sketch, brauzer, komponentlar, telefon",
         "B": "Printer, skaner, proyektor, mikrofon va qog‘oz bloknotlar",
@@ -18,7 +18,7 @@
         "D": "Photoshop, Illustrator, Premiere Pro va After Effects"
       },
       "correct": "A",
-      "explanation": "4.4-mavzu vositalari: kompyuter/noutbuk, internet aloqasi, Figma yoki Sketch, veb-brauzer, tayyor ikonka/komponentlar va mobil telefon.",
+      "explanation": "Mobil prototip tayyorlash uchun kompyuter/noutbuk, internet, Figma yoki Sketch, veb-brauzer, tayyor ikonka/komponentlar va tekshirish uchun mobil telefon kerak.",
       "source": "IV bob, 4.4 (Kerakli vositalar)"
     },
     {
@@ -26,15 +26,15 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "easy",
-      "question": "16.1-rasmdagi mobil ilova bosh sahifa prototipida qaysi asosiy elementlar joylashtirilgan?",
+      "question": "Mobil ilovaning bosh sahifa prototipida qaysi asosiy elementlar joylashtiriladi?",
       "options": {
         "A": "Faqat to‘lov oynasi, bank kartasi maydoni va tasdiqlash kodi",
         "B": "Asosiy mahsulotlar, qidiruv imkoniyati va navigatsiya elementlari",
         "C": "Buyurtmani tasdiqlash xabari va kuryer telefon raqami",
-        "D": "Foydalanuvchining eski xaridlar tarixi va soliq hujjatlari"
+        "D": "Foydalanuvchining eski xaridlar tarixi va to‘lov cheklari"
       },
       "correct": "B",
-      "explanation": "16.1-rasm tavsifida bosh sahifa ilovaga kirganda birinchi ko‘rinadigan ekran bo‘lib, asosiy mahsulotlar, qidiruv imkoniyati va navigatsiya elementlari joylashgani yozilgan.",
+      "explanation": "Bosh sahifa ilovaga kirganda birinchi ko‘rinadigan ekran bo‘lib, unda asosiy mahsulotlar, qidiruv imkoniyati va navigatsiya elementlari joylashtiriladi.",
       "source": "IV bob, 4.4 (16.1-rasm)"
     },
     {
@@ -42,7 +42,7 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "medium",
-      "question": "16.3-rasmdagi savat sahifasi prototipida foydalanuvchi qaysi uchta amalni bajarishi mumkin?",
+      "question": "Mobil ilovaning savat sahifasi prototipida foydalanuvchi qaysi uchta amalni bajarishi mumkin?",
       "options": {
         "A": "Ilova rangini o‘zgartirish, shrift tanlash, reklama o‘chirish",
         "B": "To‘lov turini belgilash, kuryer chaqirish, kodni tasdiqlash",
@@ -50,7 +50,7 @@
         "D": "Mahsulot qo‘shish, sharh yozish, buyurtma raqamini kuzatish"
       },
       "correct": "C",
-      "explanation": "16.3-rasm tavsifida savat sahifasida tanlangan mahsulotlarni ko‘rish, ularning sonini o‘zgartirish va umumiy buyurtma summasi bilan tanishish mumkinligi yozilgan.",
+      "explanation": "Savat sahifasida foydalanuvchi tanlangan mahsulotlarni ko‘rishi, ularning sonini o‘zgartirishi va umumiy buyurtma summasi bilan tanishishi mumkin.",
       "source": "IV bob, 4.4 (16.3-rasm)"
     },
     {
@@ -58,7 +58,7 @@
       "variant": 1,
       "type": "theory",
       "difficulty": "medium",
-      "question": "16.5-rasmdagi «To‘lovni tasdiqlash» sahifasi xarid jarayonida qanday bosqichni ifodalaydi?",
+      "question": "Mobil ilovadagi «To‘lovni tasdiqlash» sahifasi xarid jarayonida qanday bosqichni ifodalaydi?",
       "options": {
         "A": "Mahsulot qidirish va solishtirishning boshlang‘ich bosqichini",
         "B": "Buyurtma berishdan oldingi foydalanuvchini tanlash bosqichini",
@@ -66,7 +66,7 @@
         "D": "Buyurtma muvaffaqiyatli amalga oshganini bildiruvchi yakuniy bosqich"
       },
       "correct": "D",
-      "explanation": "16.5-rasmda buyurtmani tasdiqlash sahifasi buyurtma muvaffaqiyatli amalga oshirilganini bildirishi hamda xarid jarayonining yakuniy bosqichini ifodalashi yozilgan.",
+      "explanation": "Buyurtmani tasdiqlash sahifasi buyurtma muvaffaqiyatli amalga oshirilganini bildiradi hamda xarid jarayonining yakuniy bosqichini ifodalaydi.",
       "source": "IV bob, 4.4 (16.5-rasm)"
     },
     {
@@ -74,7 +74,7 @@
       "variant": 1,
       "type": "comparison",
       "difficulty": "medium",
-      "question": "Mobil ilovaning Bosh sahifasi (16.1-rasm) bilan Mahsulotlar ro‘yxati sahifasi (16.2-rasm) qanday farqlanadi?",
+      "question": "Mobil ilovaning Bosh sahifasi bilan Mahsulotlar ro‘yxati sahifasi qanday farqlanadi?",
       "options": {
         "A": "Bosh sahifa kirish/qidiruv/navigatsiyani, ro‘yxat esa solishtirish va tanlashni beradi",
         "B": "Bosh sahifa to‘lovni tasdiqlaydi, ro‘yxat esa yetkazish manzilini kiritadi",
@@ -90,7 +90,7 @@
       "variant": 1,
       "type": "comparison",
       "difficulty": "hard",
-      "question": "Savat sahifasi (16.3-rasm) va Buyurtma berish sahifasi (16.4-rasm) vazifasi nimasi bilan ajralib turadi?",
+      "question": "Mobil ilovadagi Savat sahifasi va Buyurtma berish sahifasi vazifasi nimasi bilan ajralib turadi?",
       "options": {
         "A": "Savatda to‘lov qilinadi, buyurtma sahifasida mahsulotlar solishtiriladi",
         "B": "Savatda son/summa ko‘riladi, buyurtmada yetkazish va to‘lov bajariladi",
@@ -108,13 +108,13 @@
       "difficulty": "easy",
       "question": "Xaridor tanlagan mahsulotlar sonini o‘zgartirib, umumiy summani ko‘rmoqchi. U mobil ilovaning qaysi ekraniga o‘tadi?",
       "options": {
-        "A": "Bosh sahifa prototipiga (16.1-rasm)",
-        "B": "Mahsulotlar ro‘yxati sahifasiga (16.2-rasm)",
-        "C": "Savat sahifasi prototipiga (16.3-rasm)",
-        "D": "To‘lovni tasdiqlash sahifasiga (16.5-rasm)"
+        "A": "Bosh sahifa prototipiga",
+        "B": "Mahsulotlar ro‘yxati sahifasiga",
+        "C": "Savat sahifasi prototipiga",
+        "D": "To‘lovni tasdiqlash sahifasiga"
       },
       "correct": "C",
-      "explanation": "16.3-rasmga ko‘ra, tanlangan mahsulotlarni ko‘rish, sonini o‘zgartirish va umumiy summa bilan tanishish Savat sahifasida amalga oshiriladi.",
+      "explanation": "Tanlangan mahsulotlarni ko‘rish, sonini o‘zgartirish va umumiy buyurtma summasi bilan tanishish Savat sahifasida amalga oshiriladi.",
       "source": "IV bob, 4.4 (16.3-rasm)"
     },
     {
@@ -127,10 +127,10 @@
         "A": "Bosh sahifa — qidiruv va navigatsiya oynasi",
         "B": "Mahsulotlar ro‘yxati — solishtirish ekrani",
         "C": "Savat sahifasi — son va summa ekrani",
-        "D": "Buyurtma berish va to‘lov sahifasi (16.4-rasm)"
+        "D": "Buyurtma berish va to‘lov sahifasi"
       },
       "correct": "D",
-      "explanation": "16.4-rasm tavsifida buyurtma berish va to‘lov sahifasida foydalanuvchi yetkazib berish ma’lumotlarini kiritishi va to‘lovni amalga oshirishi yozilgan.",
+      "explanation": "Buyurtma berish va to‘lov sahifasida foydalanuvchi yetkazib berish ma’lumotlarini kiritadi va to‘lov jarayonini amalga oshiradi.",
       "source": "IV bob, 4.4 (16.4-rasm)"
     },
     {
@@ -138,15 +138,15 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "easy",
-      "question": "16.2-rasmdagi «Mahsulotlar ro‘yxati» mobil sahifasida foydalanuvchi qaysi amallarni bajarishi mumkin?",
+      "question": "Xaridor mavjud tovarlarni bir ekranda ko‘zdan kechirish, solishtirish va tanlash uchun qaysi mobil sahifadan foydalanadi?",
       "options": {
-        "A": "Mahsulotlarni ko‘rish, solishtirish va keraklisini tanlash",
-        "B": "Yetkazish manzilini kiritish va bank kartasidan to‘lash",
-        "C": "Buyurtma raqamini kuzatish va tasdiq xabarini o‘qish",
-        "D": "Savatdagi umumiy summani to‘lovga yuborib yakunlash"
+        "A": "Mahsulotlar ro‘yxati sahifasidan",
+        "B": "Buyurtma berish va to‘lov sahifasidan",
+        "C": "To‘lovni tasdiqlash ekranidan",
+        "D": "Savatdagi summa tekshiruvi oynasidan"
       },
       "correct": "A",
-      "explanation": "16.2-rasm tavsifida foydalanuvchi mavjud mahsulotlarni ko‘rishi, solishtirishi va kerakli mahsulotni tanlashi mumkinligi ko‘rsatilgan.",
+      "explanation": "Mahsulotlar ro‘yxati sahifasida foydalanuvchi mavjud mahsulotlarni ko‘rishi, solishtirishi va kerakli mahsulotni tanlashi mumkin.",
       "source": "IV bob, 4.4 (16.2-rasm)"
     },
     {
@@ -154,7 +154,7 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "easy",
-      "question": "Savat sahifasi (16.3-rasm) foydalanuvchini qaysi keyingi bosqichga tayyorlaydi?",
+      "question": "Mobil ilovadagi Savat sahifasi foydalanuvchini qaysi keyingi bosqichga tayyorlaydi?",
       "options": {
         "A": "Ilova uchun yangi ikonka va komponentlar tanlash bosqichiga",
         "B": "Buyurtmani rasmiylashtirish bosqichiga tayyorlaydi",
@@ -162,7 +162,7 @@
         "D": "Mahsulotlarni dastlabki qog‘oz eskizda chizish bosqichiga"
       },
       "correct": "B",
-      "explanation": "16.3-rasm tavsifida «Ushbu sahifa foydalanuvchini buyurtmani rasmiylashtirish bosqichiga tayyorlaydi» deyilgan.",
+      "explanation": "Savat sahifasi tanlangan mahsulotlar va umumiy summani ko‘rsatib, foydalanuvchini buyurtmani rasmiylashtirish bosqichiga tayyorlaydi.",
       "source": "IV bob, 4.4 (16.3-rasm)"
     },
     {
@@ -170,7 +170,7 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "medium",
-      "question": "4.4-mavzudagi 5 ta mobil prototip ekranining to‘g‘ri ketma-ketligini belgilang.",
+      "question": "Online do‘kon mobil ilovasidagi 5 ta asosiy prototip ekranining to‘g‘ri ketma-ketligini belgilang.",
       "options": {
         "A": "Savat → Bosh sahifa → Ro‘yxat → Tasdiqlash → Buyurtma",
         "B": "Ro‘yxat → Bosh sahifa → Buyurtma → Savat → Tasdiqlash",
@@ -178,7 +178,7 @@
         "D": "Bosh sahifa → Buyurtma → Ro‘yxat → Tasdiqlash → Savat"
       },
       "correct": "C",
-      "explanation": "4.4-mavzudagi 5 ekran (16.1–16.5-rasmlar): Bosh sahifa → Mahsulotlar ro‘yxati → Savat → Buyurtma berish va to‘lov → To‘lovni tasdiqlash.",
+      "explanation": "To‘g‘ri tartib: Bosh sahifa → Mahsulotlar ro‘yxati → Savat → Buyurtma berish va to‘lov → To‘lovni tasdiqlash.",
       "source": "IV bob, 4.4 (16.1–16.5-rasmlar)"
     },
     {
@@ -186,7 +186,7 @@
       "variant": 2,
       "type": "theory",
       "difficulty": "medium",
-      "question": "16.4-rasmdagi buyurtma berish va to‘lov sahifasida qaysi ikki asosiy amal bajariladi?",
+      "question": "Mobil ilovaning buyurtma berish va to‘lov sahifasida qaysi ikki asosiy amal bajariladi?",
       "options": {
         "A": "Qidiruv so‘zini yozish va saralash filtrini yoqish",
         "B": "Mahsulotlarni solishtirish va reytinglarini tekshirish",
@@ -194,7 +194,7 @@
         "D": "Yetkazib berish ma’lumotini kiritish va to‘lovni bajarish"
       },
       "correct": "D",
-      "explanation": "16.4-rasm tavsifida foydalanuvchi yetkazib berish ma’lumotlarini kiritishi va to‘lov jarayonini amalga oshirishi yozilgan.",
+      "explanation": "Buyurtma berish va to‘lov sahifasida foydalanuvchi yetkazib berish ma’lumotlarini kiritadi va to‘lov jarayonini amalga oshiradi.",
       "source": "IV bob, 4.4 (16.4-rasm)"
     },
     {
@@ -202,7 +202,7 @@
       "variant": 2,
       "type": "comparison",
       "difficulty": "medium",
-      "question": "Mahsulotlar ro‘yxati (16.2-rasm) va Savat sahifasi (16.3-rasm) o‘rtasidagi farq nimada?",
+      "question": "Mobil ilovaning Mahsulotlar ro‘yxati va Savat sahifalari o‘rtasidagi asosiy farq nimada?",
       "options": {
         "A": "Ro‘yxatda ko‘rib solishtiriladi, savatda son va summa tekshiriladi",
         "B": "Ro‘yxatda to‘lov qilinadi, savatda qidiruv paneli joylashtiriladi",
@@ -218,15 +218,15 @@
       "variant": 2,
       "type": "comparison",
       "difficulty": "hard",
-      "question": "Buyurtma berish va to‘lov (16.4-rasm) bilan To‘lovni tasdiqlash (16.5-rasm) sahifalari qanday farqlanadi?",
+      "question": "Buyurtma berish va to‘lov sahifasi bilan To‘lovni tasdiqlash sahifasi qanday farqlanadi?",
       "options": {
-        "A": "16.4 yakuniy xabarni beradi, 16.5 esa to‘lov ma’lumotini kiritadi",
-        "B": "16.4 ma’lumot va to‘lovni qabul qiladi, 16.5 yakunlanganini bildiradi",
-        "C": "16.4 mahsulot sonini o‘zgartiradi, 16.5 esa qidiruv natijasini beradi",
+        "A": "Buyurtma sahifasi yakuniy xabarni beradi, tasdiqlash to‘lovni kiritadi",
+        "B": "Buyurtma ma’lumot va to‘lovni oladi, tasdiqlash yakunlanganini bildiradi",
+        "C": "Buyurtma mahsulot sonini o‘zgartiradi, tasdiqlash qidiruv natijasini beradi",
         "D": "Ikkala ekran ham foydalanuvchi kirganda birinchi ko‘radigan sahifadir"
       },
       "correct": "B",
-      "explanation": "16.4-rasmda yetkazish ma’lumotlari kiritilib to‘lov bajariladi; 16.5-rasmda esa buyurtma muvaffaqiyatli yakunlangani foydalanuvchiga bildiriladi.",
+      "explanation": "Buyurtma berish sahifasida yetkazish ma’lumotlari kiritilib to‘lov bajariladi; tasdiqlash sahifasida esa buyurtma muvaffaqiyatli yakunlangani bildiriladi.",
       "source": "IV bob, 4.4 (16.4–16.5-rasmlar)"
     },
     {
@@ -236,13 +236,13 @@
       "difficulty": "easy",
       "question": "Foydalanuvchi mobil ilovani ochganda eng birinchi ko‘radigan, qidiruv va navigatsiya joylashgan ekran qaysi?",
       "options": {
-        "A": "Savat sahifasi prototipi (16.3-rasm)",
-        "B": "Buyurtma berish va to‘lov sahifasi (16.4-rasm)",
-        "C": "Bosh sahifa prototipi (16.1-rasm)",
-        "D": "To‘lovni tasdiqlash sahifasi (16.5-rasm)"
+        "A": "Savat sahifasi prototipi",
+        "B": "Buyurtma berish va to‘lov sahifasi",
+        "C": "Bosh sahifa prototipi",
+        "D": "To‘lovni tasdiqlash sahifasi"
       },
       "correct": "C",
-      "explanation": "16.1-rasm tavsifida bosh sahifa ilovaga kirganda birinchi ko‘rinadigan ekran bo‘lib, qidiruv va navigatsiya elementlari joylashgani yozilgan.",
+      "explanation": "Bosh sahifa foydalanuvchi ilovaga kirganda birinchi ko‘radigan ekran bo‘lib, unda asosiy mahsulotlar, qidiruv va navigatsiya elementlari joylashadi.",
       "source": "IV bob, 4.4 (16.1-rasm)"
     },
     {
@@ -252,14 +252,142 @@
       "difficulty": "hard",
       "question": "To‘lov tugagach xaridor buyurtma muvaffaqiyatli qabul qilinganiga ishonch hosil qilishi kerak. Bunga qaysi mobil ekran javob beradi?",
       "options": {
-        "A": "Bosh sahifa prototipi (16.1-rasm)",
-        "B": "Mahsulotlar ro‘yxati sahifasi (16.2-rasm)",
-        "C": "Savat sahifasi prototipi (16.3-rasm)",
-        "D": "To‘lovni tasdiqlash sahifasi (16.5-rasm)"
+        "A": "Bosh sahifa prototipi",
+        "B": "Mahsulotlar ro‘yxati sahifasi",
+        "C": "Savat sahifasi prototipi",
+        "D": "To‘lovni tasdiqlash sahifasi"
       },
       "correct": "D",
-      "explanation": "16.5-rasmdagi tasdiqlash sahifasi foydalanuvchiga buyurtma muvaffaqiyatli amalga oshirilganini bildirib, xarid jarayonining yakuniy bosqichini ko‘rsatadi.",
+      "explanation": "To‘lovni (buyurtmani) tasdiqlash sahifasi foydalanuvchiga buyurtma muvaffaqiyatli amalga oshirilganini bildiradi va xarid jarayonini yakunlaydi.",
       "source": "IV bob, 4.4 (16.5-rasm)"
+    },
+    {
+      "id": "b4-t4.4-v3-01",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "Figma’dagi Auto layout funksiyasi qaysi CSS texnologiyasiga mantiqan mos keladi?",
+      "options": {
+        "A": "CSS Grid qatorlarini yashirish qoidalariga",
+        "B": "SVG vektor chizmalarining qalinlik sozlamasiga",
+        "C": "HTML hujjatidagi meta teglar ro‘yxatiga",
+        "D": "CSS Flexbox (yo‘nalish, gap va padding)"
+      },
+      "correct": "D",
+      "explanation": "Auto layout elementlarni avtomatik joylashtirib, yo‘nalish, gap va padding qiymatlari orqali CSS Flexbox (display: flex; gap; padding) bilan mos ishlaydi.",
+      "source": "AXV 9-sinf, 17-dars"
+    },
+    {
+      "id": "b4-t4.4-v3-02",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "easy",
+      "question": "Figma’da loyiha faylini ulashishda «eng kam ruxsat» qoidasi nimani anglatadi?",
+      "options": {
+        "A": "Har bir ishtirokchiga faqat ishiga zarur bo‘lgan ruxsatni berish",
+        "B": "Hamma mijozlarga avtomatik ravishda Can edit ruxsatini ochish",
+        "C": "Loyiha faylini hech kimga ulashmasdan faqat o‘z kompyuterida saqlash",
+        "D": "Barcha sharhlarni o‘chirib, versiya tarixini to‘liq yopib qo‘yish"
+      },
+      "correct": "A",
+      "explanation": "Figma’da Can view va Can edit ruxsatlari bor; «eng kam ruxsat» qoidasiga ko‘ra har kimga faqat o‘z vazifasiga kerakli daraja beriladi.",
+      "source": "AXV 9-sinf, 18-dars"
+    },
+    {
+      "id": "b4-t4.4-v3-03",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "Figma’da bitta komponent nusxasidagi (Instance) «Override» xususiyati qaysi imkoniyatni beradi?",
+      "options": {
+        "A": "Barcha sahifalardagi rang tokenlarini bir tugma bilan butunlay o‘chirib tashlashni",
+        "B": "Asosiy komponentni buzmasdan faqat shu nusxaning matni yoki ikonkasini moslashni",
+        "C": "Bitta faylni internetga ulamasdan turib dasturchiga avtomatik yuborishni",
+        "D": "Ekran o‘lchamini mobil telefondan ish stoli monitoriga qarab uzaytirib berishni"
+      },
+      "correct": "B",
+      "explanation": "Override yordamida asosiy komponent tuzilmasi saqlangan holda alohida nusxaning matni, ikonkasi yoki ma’lum xossasini boshqa nusxalarga ta’sir qilmasdan o‘zgartirish mumkin.",
+      "source": "AXV 9-sinf, 17-dars"
+    },
+    {
+      "id": "b4-t4.4-v3-04",
+      "variant": 3,
+      "type": "theory",
+      "difficulty": "medium",
+      "question": "Figma’dagi Dev Mode (dasturchi ko‘rinishi) loyihani topshirishda qaysi ma’lumotlarni ko‘rishga yordam beradi?",
+      "options": {
+        "A": "Foydalanuvchilar bilan o‘tkazilgan intervyu audio yozuvlari va jadvallarini",
+        "B": "Kompaniyaning marketing rejalari va ijtimoiy tarmoq reklama budjetini",
+        "C": "Element o‘lchami, masofasi, rangi, shrifti, CSS kodi va eksport fayllarini",
+        "D": "Balsamiq’dagi qalamaki eskizlarning dastlabki qog‘oz nusxalari tarixini"
+      },
+      "correct": "C",
+      "explanation": "Dev Mode (Shift+D) dasturchiga elementlarning o‘lchami, masofasi, rangi, shrifti, CSS kodi va eksport qilinadigan fayllarini qulay ko‘rsatadi.",
+      "source": "AXV 9-sinf, 18-dars"
+    },
+    {
+      "id": "b4-t4.4-v3-05",
+      "variant": 3,
+      "type": "comparison",
+      "difficulty": "medium",
+      "question": "Auto layout’dagi Gap va Padding qiymatlari o‘rtasidagi asosiy farq qaysi javobda to‘g‘ri berilgan?",
+      "options": {
+        "A": "Gap tashqi chekka rangini, Padding esa shrift qalinligini belgilaydi",
+        "B": "Gap burchak aylanasini, Padding esa soyalar yo‘nalishini boshqaradi",
+        "C": "Gap faqat vertikal qatlamga, Padding esa faqat ikonkaga qo‘llanadi",
+        "D": "Gap elementlar orasidagi masofa, Padding esa konteyner ichki masofasi"
+      },
+      "correct": "D",
+      "explanation": "Auto layout’da Gap qo‘shni elementlar orasidagi oraliqni, Padding esa konteyner chegarasidan ichki elementlargacha bo‘lgan masofani belgilaydi.",
+      "source": "AXV 9-sinf, 17-dars"
+    },
+    {
+      "id": "b4-t4.4-v3-06",
+      "variant": 3,
+      "type": "comparison",
+      "difficulty": "hard",
+      "question": "Auto layout’da «Hug» va «Fill» o‘lcham rejimlarining asosiy farqi nimada?",
+      "options": {
+        "A": "Hug ichki mazmunga moslashadi, Fill mavjud bo‘sh joyni egallaydi",
+        "B": "Hug o‘lchamni qotirib qo‘yadi, Fill elementni ekrandan yashiradi",
+        "C": "Hug faqat rasmlar uchun, Fill esa faqat oddiy matn uchun ishlatiladi",
+        "D": "Hug barcha nusxalarni bog‘laydi, Fill versiya tarixini saqlab boradi"
+      },
+      "correct": "A",
+      "explanation": "Auto layout o‘lcham rejimlarida Hug elementni ichki mazmuniga moslaydi, Fill mavjud bo‘sh joyga yoyadi, Fixed esa o‘lchamni qotirib qo‘yadi.",
+      "source": "AXV 9-sinf, 17-dars"
+    },
+    {
+      "id": "b4-t4.4-v3-07",
+      "variant": 3,
+      "type": "case",
+      "difficulty": "hard",
+      "question": "Jamoa a’zosi dizayndagi noaniq tugma yuzasidan foydali sharh qoldirib, dizayner uni tuzatib bo‘ldi. Jamoada to‘g‘ri hamkorlik tartibi qaysi?",
+      "options": {
+        "A": "Sharhni javobsiz o‘chirib tashlab, faylga barcha uchun Can edit berish",
+        "B": "Aniq taklifli sharh yozish, tuzatilgach Resolve qilish va nomli versiya saqlash",
+        "C": "Fayl nusxasini alohida PDF qilib yuborish va eski versiyalarni tozalash",
+        "D": "Sharh qoldirmasdan, dasturchiga faqat og‘zaki ravishda o‘zgarishni aytish"
+      },
+      "correct": "B",
+      "explanation": "Sharhlar aniq, muloyim va taklif bilan yoziladi; masala hal bo‘lgach Resolve qilinadi va muhim bosqichda keyin qaytish oson bo‘lishi uchun nomli versiya saqlanadi.",
+      "source": "AXV 9-sinf, 18-dars"
+    },
+    {
+      "id": "b4-t4.4-v3-08",
+      "variant": 3,
+      "type": "case",
+      "difficulty": "easy",
+      "question": "Dasturchi Dev Mode’dan tugma holatlari va CSS kodini oldi. Figma bergan kodga qanday munosabatda bo‘lish eng to‘g‘ri?",
+      "options": {
+        "A": "Hech o‘zgartirmasdan to‘g‘ridan-to‘g‘ri tayyor yakuniy loyiha kodiga nusxalash",
+        "B": "Butunlay e’tiborsiz qoldirib, barcha rang va o‘lchamlarni taxminan yozish",
+        "C": "Boshlang‘ich nuqta sifatida olib, loyiha qoidalari va responsivlikka moslash",
+        "D": "Faqat hover holatini qoldirib, oddiy va bosilgan holatlarni o‘chirish"
+      },
+      "correct": "C",
+      "explanation": "Figma’dan olingan CSS kodi faqat boshlang‘ich nuqtadir; uni loyiha qoidalari va responsiv o‘lchamlarga (masalan, px o‘rniga max-width va rem) moslash zarur.",
+      "source": "AXV 9-sinf, 17-dars, 18-dars"
     }
   ]
 }
